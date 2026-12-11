@@ -1,0 +1,587 @@
+{
+  "fecha": "2026-12-02 20:38 (Guatemala)",
+  "titulares": [
+    "La NSA pide pasar «de inmediato» a la criptografía poscuántica tras descubrimientos de laboratorios de IA; el criptógrafo Filippo Valsorda cree que las curvas elípticas de 256 bits (P-256, X25519, Ed25519) podrían estar rotas o debilitadas.",
+    "El jefe jurídico de NVIDIA declaró que Alice Huang, sospechosa de espiar para China, pidió trabajo a Jensen Huang; el CEO, de vuelta en el cargo, declara en público el jueves ante el Senado.",
+    "Wall Street cierra mixto (Dow +0,7 %, S&P 500 plano, Nasdaq −0,4 %) y el VIX se reduce a la mitad en seis sesiones; Salesforce cae un 10 % y Snowflake sube un 10 % fuera de horario.",
+    "Bitcoin sigue atascado bajo los 60.000 $ (59.260 $ a las 20:34) mientras Adam Back niega que el aviso de la NSA sea una amenaza nueva para su curva secp256k1.",
+    "NVIDIA y SpaceX presentan Kyber Galaxy, un rack de 72 GPU Rubin pensado para centros de datos en órbita que despegará en 2027."
+  ],
+  "temas": [
+    {
+      "tema": "IA",
+      "clase": "ia",
+      "noticias": [
+        {
+          "titulo": "La NSA ordena acelerar «de inmediato» la criptografía poscuántica por descubrimientos de laboratorios de IA",
+          "resumen": "La NSA recomendó a los sistemas de seguridad nacional pasar «inmediatamente» a la criptografía poscuántica (ML-KEM y ML-DSA). Un comunicado conjunto de la Casa Blanca (ONCD), la NSA y CISA explica que «empresas de SI» (superinteligencia, el término que usa el Gobierno) les comunicaron de forma responsable descubrimientos que afectan a criptografía en uso hoy, aunque aseguran que no hay una amenaza «inmediata y generalizada». El criptógrafo Filippo Valsorda, leyendo entre líneas, concluye que las curvas elípticas de 256 bits (P-256 y Curve25519/X25519/Ed25519) probablemente están rotas o son más débiles de lo pensado, y que RSA y P-384 solo sirven como solución temporal. Llega dos días después de que Anthropic publicara cuatro artículos teóricos sobre retículos (encontrados con Claude y verificados en Lean) que, según la propia empresa y criptógrafos independientes, no rompen ML-KEM con parámetros reales. Fue el hilo más comentado del día en Hacker News (1.661 puntos, 877 comentarios), donde muchos dudan por falta de detalles técnicos.",
+          "conclusion": "Es la señal más fuerte hasta ahora de que la IA ya está cambiando la criptografía: aunque no hay un ataque público, el mensaje práctico es adelantar años la migración a ML-KEM/ML-DSA y priorizar el riesgo de «guardar ahora, descifrar después».",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "NSA",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            },
+            {
+              "nombre": "HN (1.661 pts)",
+              "url": "https://news.ycombinator.com/item?id=50730738"
+            },
+            {
+              "nombre": "Filippo Valsorda",
+              "url": "https://words.filippo.io/nsa-advisory/"
+            },
+            {
+              "nombre": "HN: análisis de Filippo",
+              "url": "https://news.ycombinator.com/item?id=50734452"
+            },
+            {
+              "nombre": "CNBC: NSA",
+              "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+            },
+            {
+              "nombre": "CNBC: Anthropic",
+              "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+            },
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat"
+            },
+            {
+              "nombre": "Tenable (FAQ artículos de Anthropic)",
+              "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+            }
+          ]
+        },
+        {
+          "titulo": "NVIDIA y SpaceX diseñan Kyber Galaxy, un rack de IA para centros de datos en órbita",
+          "resumen": "En su conferencia GTC DC, NVIDIA presentó Kyber Galaxy, una versión de un tercio de tamaño de su rack Vera Rubin NVL72 (72 GPU Rubin y 32 CPU Vera) diseñada junto con SpaceX para el espacio. Despegará en 2027 en los satélites solares Starmind de SpaceX y será la base de una nueva plataforma de computación espacial con herramientas CUDA para datos geoespaciales. Jensen Huang apareció por sorpresa en el evento y bromeó: «Extrañé NVIDIA como dos semanas», en referencia a su renuncia del 12 de noviembre y su regreso 11 días después. En Hacker News (969 comentarios) domina el escepticismo: en el vacío solo se enfría por radiación y, según un cálculo citado, 1 GW de cómputo necesitaría unos 2 km² de radiadores.",
+          "conclusion": "La presión por energía y la oposición local a los centros de datos empujan la IA hacia el espacio, pero la refrigeración y el costo por kilo lanzado siguen sin resolverse; por ahora es más apuesta estratégica que capacidad real.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "The Next Platform",
+              "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50730556"
+            },
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+            }
+          ]
+        },
+        {
+          "titulo": "Debate: ¿deben Anthropic y OpenAI publicar sus modelos internos secretos?",
+          "resumen": "Dwarkesh Patel defiende que los laboratorios no deberían mantener una brecha entre los modelos que usan por dentro y los que ofrecen al público, y los describe como empresas de «automejora recursiva» que atienden usuarios por el camino. En Hacker News (553 puntos) el comentario más votado señala el riesgo de una enorme asimetría de poder entre quienes construyen los modelos y el resto; otros piden directamente pesos abiertos y algunos responden que eso quitaría el incentivo para invertir en la frontera. El mismo día, OpenAI publicó un estudio: los usuarios empresariales envían el triple de solicitudes a sus modelos de razonamiento que hace siete meses, sobre todo en puestos técnicos.",
+          "conclusion": "Con el aviso de la NSA de fondo, la pregunta de quién accede primero a las capacidades más avanzadas deja de ser filosófica: los laboratorios ya entregan descubrimientos al Gobierno antes que al público.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Dwarkesh Patel",
+              "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50735572"
+            },
+            {
+              "nombre": "OpenAI Economic Research",
+              "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+            }
+          ]
+        },
+        {
+          "titulo": "Alexandr Wang difunde acusaciones sin verificar contra Mercor; Scale AI ficha a un ex-CFO de Spotify",
+          "resumen": "Alexandr Wang, jefe de IA de Meta y fundador de Scale AI, compartió con un «bastante preocupante» una acusación de una cuenta anónima que se presenta como empleada de Mercor: que esa empresa de datos vendió a laboratorios chinos trazas de modelos de OpenAI, Anthropic y Google. No hay confirmación independiente ni respuesta de Mercor en las fuentes revisadas. Wang también anunció la llegada de Paul Vogel, ex-CFO de Spotify, como CFO de Scale AI, competidora directa de Mercor. Mark Zuckerberg siguió promocionando el colgante Muse Charm, y Meta lanzó además una app llamada IRL.",
+          "conclusion": "La fuga de datos de entrenamiento hacia China es un tema sensible en Washington, pero esta acusación viene de una cuenta anónima difundida por un competidor: conviene tratarla como rumor hasta que haya pruebas.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@alexandr_wang",
+              "url": "https://x.com/alexandr_wang"
+            },
+            {
+              "nombre": "@finkd",
+              "url": "https://x.com/finkd"
+            },
+            {
+              "nombre": "HN: Meta IRL",
+              "url": "https://news.ycombinator.com/item?id=50732953"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa de valores",
+      "clase": "bolsa",
+      "noticias": [
+        {
+          "titulo": "Cierre mixto: el Dow sube, el Nasdaq baja y el VIX se reduce a la mitad en seis sesiones",
+          "resumen": "Wall Street cerró el miércoles con rotación fuera de la tecnología: el Dow Jones subió alrededor de 0,7 % (unos 51.300 puntos), el S&P 500 quedó prácticamente plano (unos 7.405) y el Nasdaq cayó entre 0,3 % y 0,45 % (unos 24.700), lastrado por NVIDIA. Las cifras exactas varían unos puntos entre medios secundarios. El índice de volatilidad VIX, que tocó 40 el 20 de noviembre, bajó de 19 tras seis sesiones seguidas de caídas: es solo la segunda vez en la historia que se reduce a la mitad tan rápido. Según datos desde 1990, tras las 25 mayores caídas de seis días del VIX el S&P 500 subió de media 4,1 % en los tres meses siguientes, frente al 3 % habitual.",
+          "conclusion": "El pánico de noviembre se disipa rápido, pero el bono a 10 años sobre el 5 % y las apuestas a una subida de tipos de la Fed siguen frenando a la tecnología; lo histórico del VIX describe el pasado y no garantiza lo que venga.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "24/7 Wall St.",
+              "url": "https://247wallst.com/cards/money-rotated-inside-the-market-the-dow-added-364-points-wh-gspc-market-bell-01m8w95bej9pdr49dcrybjgv7q"
+            },
+            {
+              "nombre": "Business Upturn",
+              "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-mixed-at-close-as-dow-rises-while-nasdaq-slips/"
+            },
+            {
+              "nombre": "CNBC: VIX",
+              "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+            },
+            {
+              "nombre": "CoinDesk",
+              "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
+            }
+          ]
+        },
+        {
+          "titulo": "NVIDIA: su jefe jurídico declara que una presunta espía china pidió trabajo a Huang",
+          "resumen": "Tim Teter, jefe jurídico de NVIDIA, declaró a puerta cerrada que Alice Huang, ejecutiva de Megaspeed sospechosa de espiar para China, pidió a Jensen Huang un puesto de relaciones gubernamentales durante un viaje del CEO con Trump a China, según el congresista Gregory Meeks. Meeks añadió que, según Teter, en NVIDIA no había «una persona real a cargo» del cumplimiento de las normas de exportación. La senadora Warren y el senador Wyden preguntan si NVIDIA cambió su contabilidad para ocultar ventas ligadas al contrabando de chips. Huang declara en público el jueves ante el Comité Bancario del Senado, y el secretario de Comercio Lutnick aceptó una audiencia pública el 17 de diciembre: «No tengo nada que ocultar».",
+          "conclusion": "El caso pasa de los chips desviados a la gobernanza de NVIDIA, la empresa más ligada al auge de la IA; la audiencia pública del jueves es el siguiente punto de riesgo para la acción.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CNBC: Teter",
+              "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+            },
+            {
+              "nombre": "CNBC: Warren y Wyden",
+              "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+            },
+            {
+              "nombre": "CNBC: Lutnick",
+              "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+            },
+            {
+              "nombre": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e"
+            },
+            {
+              "nombre": "@BillAckman (vía Semafor)",
+              "url": "https://x.com/BillAckman"
+            }
+          ]
+        },
+        {
+          "titulo": "Software tras el cierre: Salesforce cae un 10 %, Snowflake sube un 10 %",
+          "resumen": "Salesforce superó lo esperado en ingresos (+13 % interanual) y beneficio, pero su previsión para el cuarto trimestre (ingresos de 12.140 a 12.290 M$, crecimiento de 8 % a 10 %, y BPA de 3,39 a 3,41 $ frente a 3,55 $ esperado) hundió la acción un 10 % fuera de horario. Snowflake, en cambio, subió alrededor de un 10 %: aceleró por cuarto trimestre seguido el crecimiento de ingresos por producto y dio una previsión fuerte, aunque las cargas de IA, menos rentables, pesaron en su beneficio. Además llevará su software a la nube de Oracle.",
+          "conclusion": "El mercado premia a quien muestra que la IA acelera sus ventas y castiga a quien depende de adquisiciones para crecer: el temor a que la IA erosione el software tradicional sigue vivo.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC: Salesforce",
+              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+            },
+            {
+              "nombre": "CNBC: Snowflake",
+              "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html"
+            },
+            {
+              "nombre": "MarketWatch: Salesforce",
+              "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438"
+            },
+            {
+              "nombre": "MarketWatch: Snowflake",
+              "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
+            }
+          ]
+        },
+        {
+          "titulo": "Berkshire después de Buffett: la acción baja y se especula con un primer dividendo",
+          "resumen": "La acción de Berkshire Hathaway siguió a la baja, aunque Buffett llegó a decir que subiría a su muerte porque los inversionistas especularían con dividir el conglomerado. Analistas apuntan a que el mayor cambio con Greg Abel podría ser repartir por primera vez un dividendo con su enorme caja. Bill Ackman, Roberto Chamorro y Andrés Olea le dedicaron mensajes, y la NYSE le rindió homenaje en su programa diario. Además, SharkNinja celebró en la NYSE su entrada al S&P 500.",
+          "conclusion": "Sin Buffett, la pregunta pasa a ser cómo usará Berkshire su liquidez; un dividendo marcaría un cambio de filosofía histórico.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "MarketWatch: la acción",
+              "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf"
+            },
+            {
+              "nombre": "MarketWatch: la caja",
+              "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51"
+            },
+            {
+              "nombre": "@BillAckman",
+              "url": "https://x.com/BillAckman"
+            },
+            {
+              "nombre": "@robchamo",
+              "url": "https://x.com/robchamo"
+            },
+            {
+              "nombre": "@cometaolea",
+              "url": "https://x.com/cometaolea"
+            },
+            {
+              "nombre": "@NYSE",
+              "url": "https://x.com/NYSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bitcoin",
+      "clase": "btc",
+      "noticias": [
+        {
+          "titulo": "Bitcoin sigue bajo los 60.000 $ y los ETF alargan su racha de salidas",
+          "resumen": "Bitcoin cotizaba a 59.260 $ a las 20:34 (Guatemala), según Coinbase, con una caída de 0,7 % en 24 horas, prácticamente el mismo precio que en el resumen de la mañana. Los ETF al contado suman 10 días seguidos de salidas, y cada vez que el precio supera los 60.000 $ falta demanda que lo sostenga. CoinShares, en su perspectiva para 2027, cree que bitcoin se moverá entre 60.000 $ y 90.000 $ hasta que la inflación baje con claridad, y que solo recortes de la Fed o nuevas compras de grandes tenedores devolverían los máximos históricos.",
+          "conclusion": "Bitcoin sigue respondiendo a los tipos de interés más que a sus propias noticias: mientras el bono a 10 años siga sobre el 5 %, el rango bajo de los 60.000 $ es la referencia.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CoinDesk: ETF",
+              "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+            },
+            {
+              "nombre": "CoinDesk: en vivo",
+              "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise"
+            },
+            {
+              "nombre": "Bitcoin Magazine: CoinShares",
+              "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin"
+            }
+          ]
+        },
+        {
+          "titulo": "¿Afecta a bitcoin el aviso de la NSA? Adam Back dice que no hay amenaza nueva",
+          "resumen": "Bitcoin firma sus transacciones con la curva elíptica secp256k1, de 256 bits, la misma familia que, según Filippo Valsorda, podría haberse debilitado. Algunos medios señalaron que el aviso de la NSA excluye todas las curvas salvo P-384 y P-521. Adam Back (Blockstream) respondió que esa tabla viene de 2016, que el documento no menciona bitcoin ni ningún ataque nuevo, y que el gran riesgo teórico sigue siendo un computador cuántico grande. En Hacker News, un usuario propuso como «alarma» vigilar si empiezan a moverse los ~1,7 millones de BTC de la era de Satoshi cuya clave pública está expuesta.",
+          "conclusion": "No hay evidencia pública de un ataque contra secp256k1, pero el debate sobre migrar bitcoin a firmas poscuánticas, que exige un cambio de protocolo lento y consensuado, gana urgencia.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "BeInCrypto",
+              "url": "https://beincrypto.com/adam-back-nsa-advisory-bitcoin-quantum/"
+            },
+            {
+              "nombre": "TFTC",
+              "url": "https://www.tftc.io/post-quantum-cryptography-nsa-cnsa2-anthropic-lattice-bitcoin"
+            },
+            {
+              "nombre": "HN: comentarios",
+              "url": "https://news.ycombinator.com/item?id=50734452"
+            }
+          ]
+        },
+        {
+          "titulo": "El CEO de Binance pide perdón por el hackeo norcoreano de 6.300 M$",
+          "resumen": "Richard Teng se disculpó públicamente por el robo de 6.300 millones de dólares atribuido a Corea del Norte. Binance dice que ya repuso los activos y restableció los retiros, pero su fondo de emergencia SAFU sigue por debajo de su objetivo de 1.000 M$ y no dio fecha para rellenarlo. Por otra parte, el administrador de la stablecoin USD1, ligada a la familia Trump, movió 28 M$ congelados de la billetera del atacante a una dirección de Binance usando controles que no necesitan la clave del titular.",
+          "conclusion": "Que un emisor de stablecoins pueda mover fondos sin la clave del dueño ayuda a recuperar lo robado, pero recuerda que esos tokens no son dinero «al portador» como bitcoin.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CoinDesk: Teng",
+              "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+            },
+            {
+              "nombre": "CoinDesk: USD1",
+              "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"
+            }
+          ]
+        },
+        {
+          "titulo": "Regulación y empresas: Corea del Sur vigilará envíos a billeteras propias; Saylor presume de STRC",
+          "resumen": "Desde el 3 de diciembre, los exchanges surcoreanos deberán informar al Banco de Corea de los envíos de bitcoin a exchanges extranjeros y a billeteras personales, y esos datos se compartirán con Hacienda y Aduanas. En EE. UU., la intermediaria FalconX estudia captar capital antes de salir a bolsa, B2C2 (respaldada por SBI) obtuvo licencia en Nueva York, Alpaca recibió aprobación de FINRA para manejar acciones tokenizadas, y California demandó a Kalshi por considerarla apuestas ilegales. Michael Saylor destacó que STRC, el «crédito digital» de Strategy, rindió 14,4 % en un año en que bitcoin cayó 30,6 %.",
+          "conclusion": "La vigilancia estatal sobre las billeteras propias avanza en Asia mientras Wall Street sigue integrando cripto con licencias y tokenización; el discurso de Strategy se apoya cada vez más en sus productos de renta y menos en el precio de BTC.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine: Corea",
+              "url": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal"
+            },
+            {
+              "nombre": "CoinDesk: FalconX",
+              "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing"
+            },
+            {
+              "nombre": "CoinDesk: B2C2",
+              "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
+            },
+            {
+              "nombre": "CoinDesk: Alpaca",
+              "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs"
+            },
+            {
+              "nombre": "CoinDesk: Kalshi",
+              "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+            },
+            {
+              "nombre": "@saylor",
+              "url": "https://x.com/saylor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Programación",
+      "clase": "prog",
+      "noticias": [
+        {
+          "titulo": "OpenSSH y WireGuard responden: claves poscuánticas, avisos y una WireGuard v2",
+          "resumen": "Tras el aviso de la NSA, la página de OpenSSH sobre criptografía poscuántica llegó a la portada de Hacker News: OpenSSH usa por defecto el intercambio híbrido mlkem768x25519-sha256 desde la versión 10.0 y desde la 10.1 avisa cuando una conexión no es poscuántica. Jason Donenfeld, creador de WireGuard, publicó un mensaje sobre WireGuard poscuántico y una futura v2, y recordó que la clave precompartida (PSK) ya protege si se distribuye por un medio seguro. En los comentarios, ingenieros de operaciones se quejan de que aún no hay certificados TLS poscuánticos de Let's Encrypt ni llaves de hardware SSH con ML-DSA.",
+          "conclusion": "El intercambio de claves poscuántico ya está disponible y por defecto en herramientas comunes; el cuello de botella ahora es la autenticación (certificados y llaves físicas).",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "OpenSSH",
+              "url": "https://www.openssh.org/pq.html"
+            },
+            {
+              "nombre": "HN: OpenSSH",
+              "url": "https://news.ycombinator.com/item?id=50734745"
+            },
+            {
+              "nombre": "Lista de WireGuard",
+              "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+            },
+            {
+              "nombre": "HN: WireGuard",
+              "url": "https://news.ycombinator.com/item?id=50736464"
+            }
+          ]
+        },
+        {
+          "titulo": "Moab deja su CI en menos de un minuto con millones de líneas de código",
+          "resumen": "La empresa de software de gestión Moab cuenta cómo pasó su CI (Python, pytest, Postgres) de superar las 3 horas a una mediana de menos de un minuto, manteniéndola así mientras sumaba pruebas. Las claves: repartir las pruebas entre máquinas según su duración en corridas anteriores, discos persistentes con un espejo de git e imágenes Docker, una copia de la base de datos en S3 en vez de crear el esquema cada vez, y máquinas que arrancan en 8-12 segundos. Decidieron no ejecutar solo las pruebas «afectadas»: siempre corren todas.",
+          "conclusion": "Con agentes que abren decenas de cambios al día, el tiempo de CI se vuelve el cuello de botella real; optimizarlo exige entender cada capa de la plataforma.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Moab Engineering",
+              "url": "https://engineering.moab.com/posts/subminute-ci/"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50732761"
+            }
+          ]
+        },
+        {
+          "titulo": "Laravel llega a Go, Truss apuesta por código escrito por agentes y npm supera el billón de descargas",
+          "resumen": "El equipo de Laravel publicó Laravel para Go, con rutas, middleware, sesiones, cookies cifradas y una plantilla con Inertia, React y TypeScript. Truss, un nuevo lenguaje, parte de que el código lo escribirán agentes: optimiza la verificación por humanos y la corrección en vez de la comodidad al escribir. Un análisis muestra que el registro de npm superó en septiembre el billón (1T) de descargas mensuales. Además, Zig mejoró su conversión de números decimales, GameMaker adoptó la política de Godot sobre contribuciones hechas con IA y un informe de Datadog muestra que el 80 % de los servicios Java ya usan Java 17 o superior.",
+          "conclusion": "Los ecosistemas se reacomodan alrededor de los agentes: frameworks familiares en nuevos lenguajes, lenguajes pensados para que la máquina escriba y el humano revise, y reglas sobre qué código generado aceptar.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Laravel Go (GitHub)",
+              "url": "https://github.com/laravel/go"
+            },
+            {
+              "nombre": "HN: Laravel Go",
+              "url": "https://news.ycombinator.com/item?id=50733083"
+            },
+            {
+              "nombre": "Truss (GitHub)",
+              "url": "https://github.com/finiteloop/truss"
+            },
+            {
+              "nombre": "HN: Truss",
+              "url": "https://news.ycombinator.com/item?id=50733838"
+            },
+            {
+              "nombre": "npm: tendencia",
+              "url": "https://jonchurch.com/npm-global-trend/"
+            },
+            {
+              "nombre": "InfoQ: Java",
+              "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/"
+            },
+            {
+              "nombre": "GameMaker",
+              "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+            }
+          ]
+        },
+        {
+          "titulo": "Uber conecta sus viajes con los aeropuertos con IRIS; AWS Context ya está disponible",
+          "resumen": "Uber Engineering presentó IRIS, una plataforma de streaming basada en configuración que conecta datos de viajes en tiempo real con los distintos sistemas de acceso de cada aeropuerto y, según la empresa, redujo un 90 % el código de integración. AWS hizo disponible AWS Context, un servicio que construye un grafo compartido de qué significan los datos, términos y reglas de una organización para que los agentes lo consulten vía MCP, respetando los permisos de IAM. En GitHub dominan los paquetes de «skills» para agentes (obra/superpowers, Claude-BugHunter) y minimind, que entrena un modelo de 64M parámetros en dos horas.",
+          "conclusion": "Configuración en vez de código a medida y contexto estructurado en vez de prompts largos: dos formas de reducir el trabajo repetitivo en integraciones y agentes.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@UberEng",
+              "url": "https://x.com/UberEng"
+            },
+            {
+              "nombre": "InfoQ: AWS Context",
+              "url": "https://www.infoq.com/news/2026/12/aws-context-ga/"
+            },
+            {
+              "nombre": "GitHub Trending",
+              "url": "https://github.com/trending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Otros relevantes",
+      "clase": "otro",
+      "noticias": [
+        {
+          "titulo": "Washington: reforma de permisos, cuentas Trump y ley Epstein",
+          "resumen": "La Casa Blanca celebra la reforma de permisos BAAJA como «la mayor victoria bipartidista en décadas», y el Gobierno indicó que dejará de bloquear proyectos de energía renovable tras su aprobación. También anunció que las «cuentas Trump» para niños superan los 9.000 M$. El Senado aprobó por unanimidad una ley ampliada de transparencia sobre los archivos de Epstein, que pasa a la firma de Trump, y el Congreso votará cerrar el mercado de EE. UU. a los fabricantes chinos de autos. La Casa Blanca destacó además 100 días de la «Operación Economic Outcast» contra Irán.",
+          "conclusion": "La reforma de permisos sigue siendo lo más relevante para mercados: abarata la construcción de energía para centros de datos, mineros y renovables.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "Casa Blanca: permisos",
+              "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+            },
+            {
+              "nombre": "Casa Blanca: cuentas Trump",
+              "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+            },
+            {
+              "nombre": "@WhiteHouse",
+              "url": "https://x.com/WhiteHouse"
+            },
+            {
+              "nombre": "CNBC: renovables",
+              "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
+            },
+            {
+              "nombre": "CNBC: Epstein",
+              "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+            },
+            {
+              "nombre": "CNBC: autos chinos",
+              "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+            }
+          ]
+        },
+        {
+          "titulo": "Ackman deja las batallas en consejos y critica al de NVIDIA; Musk habla de «conciencia»",
+          "resumen": "En una entrevista con Semafor, Bill Ackman dijo que ya no hará más batallas por el control de consejos de administración, que el consejo de NVIDIA «no creció con la empresa» y habló de la salida a bolsa de Anthropic. También desmintió una publicación viral sobre la policía de Nueva York que él mismo había difundido. Elon Musk publicó poco con información nueva: frases sobre «maximizar el cono de luz de la conciencia» y un video del Robotaxi de Tesla. Por otra parte, Rubio advirtió a la OTAN que la guerra en Ucrania se está «extendiendo» por Europa, mientras Estonia cerró pasos fronterizos con Rusia.",
+          "conclusion": "Que un inversionista activista critique el consejo de NVIDIA en plena crisis de gobernanza suma presión sobre la empresa antes de la audiencia del jueves.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@BillAckman",
+              "url": "https://x.com/BillAckman"
+            },
+            {
+              "nombre": "@elonmusk",
+              "url": "https://x.com/elonmusk"
+            },
+            {
+              "nombre": "CNBC: Rubio",
+              "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "aprender": [
+    {
+      "id": "2026-12-02-pm-1",
+      "titulo": "Migrar a criptografía poscuántica: intercambio híbrido ML-KEM + X25519 y agilidad criptográfica",
+      "tema": "Programación",
+      "por_que": "El aviso de la NSA convierte en urgente lo que era un plan a 2029-2030. Lo práctico para un desarrollador: hacer inventario de qué algoritmos usa cada sistema para intercambio de claves y firmas; activar ya el intercambio híbrido X25519MLKEM768 en TLS y mlkem768x25519-sha256 en SSH (OpenSSH 10 lo trae por defecto); y diseñar el código para poder cambiar de algoritmo sin reescribirlo (agilidad criptográfica). En HN advierten el costo: las claves y firmas poscuánticas son mucho más grandes (de 2 a 4 KB extra por solicitud), algo a medir en sistemas de alto volumen. La autenticación poscuántica (ML-DSA) aún no tiene buen soporte en certificados públicos ni llaves físicas.",
+      "buscar": [
+        "X25519MLKEM768 TLS configuration nginx OpenSSL",
+        "crypto agility inventory post-quantum migration",
+        "ML-DSA certificates support 2026"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Filippo Valsorda",
+          "url": "https://words.filippo.io/nsa-advisory/"
+        },
+        {
+          "nombre": "OpenSSH PQ",
+          "url": "https://www.openssh.org/pq.html"
+        },
+        {
+          "nombre": "HN: NSA",
+          "url": "https://news.ycombinator.com/item?id=50730738"
+        },
+        {
+          "nombre": "HN: WireGuard",
+          "url": "https://news.ycombinator.com/item?id=50736464"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-pm-2",
+      "titulo": "CI de menos de un minuto: reparto por tiempos históricos, cachés en disco y snapshots de la base de datos",
+      "tema": "Programación",
+      "por_que": "El caso de Moab es una receta reproducible: (1) repartir las pruebas entre máquinas según cuánto tardaron en corridas anteriores y, dentro de cada máquina, con la heurística LPT (asignar primero las pruebas más largas); (2) inicializar la app una vez y hacer fork por cada CPU; (3) discos persistentes con espejo de git e imágenes Docker para evitar descargas; (4) cargar una copia de la base de datos desde S3 en vez de crear el esquema y los datos de prueba cada vez; (5) separar cada verificación en un job independiente para acortar el camino crítico. En HN se sugiere además cachear resultados con un grafo de compilación (Bazel, Buck2).",
+      "buscar": [
+        "Longest Processing Time scheduling test sharding",
+        "pytest-xdist timing based test distribution",
+        "Bazel remote cache test results"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Moab Engineering",
+          "url": "https://engineering.moab.com/posts/subminute-ci/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50732761"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-pm-3",
+      "titulo": "Darle a los agentes un mapa del dominio en vez de prompts largos: grafos de contexto y lenguajes que facilitan verificar",
+      "tema": "IA",
+      "por_que": "Dos piezas del día apuntan a lo mismo: muchos fallos de los agentes vienen del contexto, no del modelo. AWS Context propone un grafo con el significado de campos, métricas y reglas del negocio que los agentes consultan por MCP con los permisos del usuario; Truss propone un lenguaje donde el agente gasta más esfuerzo al escribir para que el humano solo tenga que verificar. La idea aplicable sin esas herramientas: documentar en un formato consultable (glosario, esquema, reglas) qué significa cada dato y exigir al agente que cite su fuente.",
+      "buscar": [
+        "semantic layer for AI agents MCP",
+        "AWS Context knowledge graph agents",
+        "programming language designed for AI agents verification"
+      ],
+      "enlaces": [
+        {
+          "nombre": "InfoQ: AWS Context",
+          "url": "https://www.infoq.com/news/2026/12/aws-context-ga/"
+        },
+        {
+          "nombre": "Truss",
+          "url": "https://github.com/finiteloop/truss"
+        },
+        {
+          "nombre": "HN: Truss",
+          "url": "https://news.ycombinator.com/item?id=50733838"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-pm-4",
+      "titulo": "Si trabajas con Java, Java 8 y 11 ya son legado: planea el salto a 21 o 25",
+      "tema": "Programación",
+      "por_que": "El informe de Datadog, basado en datos reales de producción y no en encuestas, muestra que el 80 % de los servicios Java usan Java 17 o superior y que hay más Java 25 que Java 8 entre sus clientes (con el sesgo de que solo son clientes de Datadog). Para un desarrollador significa que las librerías y empleadores asumen versiones modernas: hilos virtuales, records, pattern matching y mejores recolectores de basura.",
+      "buscar": [
+        "Datadog State of Java 2026",
+        "migrate Java 11 to Java 21 virtual threads",
+        "Java 25 LTS new features"
+      ],
+      "enlaces": [
+        {
+          "nombre": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/"
+        }
+      ]
+    }
+  ],
+  "fuentes_no_disponibles": [
+    "X sin sesión iniciada en el navegador integrado: los perfiles se leyeron en la vista pública limitada (solo las publicaciones más recientes)",
+    "Blog de Uber Engineering (406 Not Acceptable); el post de IRIS se resumió a partir de la publicación de @UberEng en X",
+    "@NetflixEng en X no tiene publicaciones; Netflix TechBlog sin entradas nuevas (última: 30 de noviembre)",
+    "The Pragmatic Engineer sin entradas nuevas (última: 19 de noviembre); la página de noticias de Anthropic no mostró anuncios nuevos identificables",
+    "Las cifras de cierre de los índices vienen de medios secundarios que difieren en unos puntos; no se consultó una fuente oficial de la bolsa"
+  ]
+}

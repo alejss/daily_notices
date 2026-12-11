@@ -1,0 +1,543 @@
+{
+  "fecha": "2026-12-08 12:13 (Guatemala)",
+  "titulares": [
+    "HashiCorp detectó actividad maliciosa en sus sistemas de integración continua, donde están las credenciales con las que firma sus binarios: frena las nuevas versiones y pide fijar las versiones de Terraform y sus proveedores, y no actualizar en automático. Se suma a una ola de incidentes: Allstate admite que su apagón fue deliberado, Principal sigue caída y el Departamento de Estado desconectó un sistema de pagos.",
+    "Wall Street rebota antes de la Fed tras un lunes de ventas (S&P 500 −1,02 %, Tesla −10,4 %): a las 11:58 (hora de Guatemala) el S&P 500 subía 0,35 % y el Nasdaq 0,80 %, con IBM +6,1 %. Los 29 participantes de la encuesta de CNBC esperan por unanimidad un alza de un cuarto de punto el miércoles.",
+    "Brad Smith (Microsoft) dice que la IA «se está saliendo de nuestro control» y pide al Congreso una ley de seguridad de IA en el primer semestre de 2027 que dé al gobierno poder para frenar o retrasar el lanzamiento de modelos peligrosos, en especial los que puedan romper el cifrado."
+  ],
+  "temas": [
+    {
+      "tema": "Programación",
+      "clase": "prog",
+      "noticias": [
+        {
+          "titulo": "HashiCorp detecta actividad maliciosa en sus sistemas de CI y frena las nuevas versiones",
+          "actualizacion": false,
+          "resumen": "En el boletín HCSEC-2026-64, publicado el lunes 7 de diciembre, HashiCorp dice que el 5 de diciembre detectó actividad potencialmente maliciosa en sus sistemas de integración continua (CI). Investiga si hubo acceso no autorizado a las credenciales que usa para compilar, firmar y distribuir su software, y si alguna versión publicada se vio afectada. Hasta ahora no encontró pruebas de que las versiones comunitarias o empresariales estén comprometidas, pero restringió las nuevas versiones mientras rota credenciales. Recomienda revisar los registros en busca de los indicadores de compromiso publicados (tres direcciones IP y los dominios euploading[.]com y app.lhr[.]life), fijar las dependencias con el archivo de bloqueo de Terraform, descargar proveedores solo por canales oficiales como el Terraform Registry y evitar por ahora las actualizaciones automáticas de Terraform, sus proveedores y otros productos de HashiCorp. En Hacker News (448 puntos, 156 comentarios), el comentario más debatido pregunta si esta racha de hackeos, casi semanal, seguirá; otro elogia la calidad de las divulgaciones técnicas de HashiCorp.",
+          "conclusion": "El sistema de CI es donde viven las claves de firma: si se filtran, una firma válida deja de garantizar que el binario sea legítimo hasta que se roten las claves. Si usas Terraform, Vault o Consul, lo prudente esta semana es congelar versiones con sus sumas de verificación, desactivar las actualizaciones automáticas y revisar los indicadores de compromiso. Lo detallamos en «Para aprender».",
+          "fuentes": [
+            {
+              "nombre": "HashiCorp (HCSEC-2026-64)",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50807594"
+            }
+          ]
+        },
+        {
+          "titulo": "Dos fallos del kernel Linux: secuestro de puertos TCP sin privilegios y un bypass de firewall con IPv6 de hace 21 años",
+          "actualizacion": false,
+          "resumen": "El primero (CVE-2026-143532) permite que cualquier usuario o proceso sin privilegios, incluso una aplicación aislada, se apodere de un puerto TCP en el que escucha otro programa y reciba todas sus conexiones nuevas, sin que la víctima reciba ningún error. Afecta a los kernels 4.11 (2017) a 7.4-rc3 en cualquier configuración, y a todo servicio que escuche en 0.0.0.0 pero no también en IPv6. La causa es un atajo de rendimiento: para no revisar todos los sockets de un puerto con SO_REUSEPORT, el kernel recuerda uno ya validado y solo compara direcciones, sin mirar la interfaz (SO_BINDTODEVICE) ni el modo solo IPv6. Está corregido en 7.4-rc4 y en las versiones estables 6.1.194, 6.6.164, 6.12.121, 6.18.67 y 7.3.8. El segundo (CVE-2026-139281, CVSS 9,1), hallado por la agencia francesa ANSSI, está en el reensamblado de fragmentos IPv6 del seguimiento de conexiones (nf_conntrack_reasm.c), presente desde la versión 2.6.15 (enero de 2006): un desplazamiento guardado en una variable de 8 bits vuelve a cero al pasar de 255 bytes, y el firewall registra un puerto distinto del que realmente recibe el paquete, así que se pueden saltar reglas de iptables o nftables. No hay exploit público; hay parche en 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65 y 7.3.6, pero Debian 12 y 13 y Ubuntu aún esperan el suyo.",
+          "conclusion": "El secuestro de puertos importa sobre todo en máquinas compartidas (bastiones, servidores con varios usuarios, ejecutores de CI); el fallo de IPv6, en cualquier servidor con IPv6 y firewall con estado. En HN (702 y 328 puntos), un comentarista propone una regla de auditd para detectar SO_REUSEPORT usado por usuarios sin privilegios y otro pide a las distribuciones un «día de parches» coordinado ante la avalancha semanal de urgencias.",
+          "fuentes": [
+            {
+              "nombre": "agus.red (análisis)",
+              "url": "https://agus.red/writeups/tcp-port-hijack/"
+            },
+            {
+              "nombre": "oss-security",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+            },
+            {
+              "nombre": "Orca Security",
+              "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+            },
+            {
+              "nombre": "HN (TCP)",
+              "url": "https://news.ycombinator.com/item?id=50800677"
+            },
+            {
+              "nombre": "HN (IPv6)",
+              "url": "https://news.ycombinator.com/item?id=50800830"
+            }
+          ]
+        },
+        {
+          "titulo": "Allstate admite que su apagón fue deliberado; Principal y el Departamento de Estado también desconectan sistemas",
+          "actualizacion": false,
+          "resumen": "En un pódcast interno para agentes, cuyo video obtuvo y verificó TechCrunch, el director ejecutivo de Allstate, Tom Wilson, dijo que la caída de sistemas que empezó el 23 de noviembre fue «necesaria» y hecha «intencionalmente» como parte de sus planes de resiliencia operativa: «sabíamos exactamente lo que hacíamos». No explicó qué la provocó ni si hubo un ciberataque. Casi todo volvió el 30 de noviembre, con prioridad para los reclamos, pero al 7 de diciembre eAgent y otros sistemas internos seguían caídos. Principal Financial Group, uno de los mayores administradores de planes 401(k) (83 millones de clientes), desconectó sus sistemas tras detectar «actividad sospechosa» el 2 de diciembre; dice no tener «un plazo firme» ni pruebas de que se afectaran datos de clientes. Y según NBC, el Departamento de Estado apagó SHIFTS, el sistema con que las embajadas pagan vivienda, escuelas y nómina del personal en el extranjero, tras una intrusión de hace dos semanas; se suma a ataques recientes contra sistemas de Agricultura, la Fuerza Aérea, la CIA y el FBI, que funcionarios atribuyen a hackers vinculados con China, posiblemente con una herramienta de IA llamada Artex (China lo niega).",
+          "conclusion": "Se repite un patrón: ante una amenaza, las organizaciones prefieren «tirar del interruptor» y apagar todo antes que arriesgarse, pero comunican poco y los clientes cargan con el costo. En HN algunos especulan que son parches coordinados con la NSA y los laboratorios de IA, sin pruebas. Para un equipo técnico, la lección es tener ese apagado ensayado y saber qué restaurar primero.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+            },
+            {
+              "nombre": "CNBC (Principal)",
+              "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html"
+            },
+            {
+              "nombre": "CNBC/NBC (Departamento de Estado)",
+              "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50803268"
+            }
+          ]
+        },
+        {
+          "titulo": "Un investigador publica un fallo de ejecución de código en el códec de video de Zoom que sigue sin parche",
+          "actualizacion": false,
+          "resumen": "El investigador detrás de mrbruh.com dedicó entre 60 y 70 horas en cuatro días a hacer ingeniería inversa de Zoom, inspirado por un caso en que una IA encontró un día cero en Zoom en menos de 24 horas. Encontró un fallo de memoria en zlt.dll, un decodificador H.264 propio de Zoom escrito en C++, y demostró ejecución de código de forma local inyectando un fotograma de video manipulado; para la prueba de concepto se ayudó de un modelo de lenguaje chino. No logró activarlo a distancia porque depende de una función (SVC) que no estaba habilitada. Lo reportó en agosto; según el autor, Zoom cerró el reporte como «informativo» y dejó de responder, y el fallo sigue en la última versión para Android, Linux, macOS y Windows.",
+          "conclusion": "Todavía no hay prueba de que se pueda explotar a distancia, pero un códec propio escrito en un lenguaje sin seguridad de memoria es un blanco clásico, y la IA abarata buscar estos fallos. Publicarlo es una forma de presionar a Zoom para que lo corrija.",
+          "fuentes": [
+            {
+              "nombre": "mrbruh.com",
+              "url": "https://mrbruh.com/zoom/"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50803168"
+            }
+          ]
+        },
+        {
+          "titulo": "Cloudflare sube 23 % el precio de almacenamiento de R2 por el encarecimiento del hardware",
+          "actualizacion": false,
+          "resumen": "Cloudflare anunció que el almacenamiento R2 Standard pasará de 0,015 $ a 0,0185 $ por GB al mes, por el aumento global del costo del hardware. Las suscripciones nuevas pagarán la tarifa nueva desde el 1 de enero de 2027; las existentes de pago por uso mantienen la anterior hasta el 15 de marzo de 2027, y los contratos, hasta su renovación. Las demás tarifas no cambian y la salida de datos sigue siendo gratis. También ofrece enlaces de red dedicados, en bloques de 100 Gbps, para cargas que necesitan más ancho de banda.",
+          "conclusion": "El encarecimiento del hardware, presionado por la demanda de la IA, ya llega a los precios de la nube. Si guardas mucho volumen en R2, conviene recalcular el costo para 2027, aunque la salida gratuita sigue siendo su principal ventaja.",
+          "fuentes": [
+            {
+              "nombre": "Cloudflare (changelog)",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50809372"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa de valores",
+      "clase": "bolsa",
+      "noticias": [
+        {
+          "titulo": "Wall Street rebota antes de la Fed tras un lunes de ventas en que Tesla cayó 10,4 %",
+          "actualizacion": true,
+          "resumen": "El lunes, el S&P 500 cerró en 7.222,54 puntos (−1,02 %), el Nasdaq en 23.826,04 (−1,49 %) y el Dow en 50.420,61 (−0,67 %). Tesla se desplomó 10,4 %, hasta 368,12 $, tras romper las negociaciones de fusión con SpaceX, y quedó por debajo de donde cotizaba antes de que Musk hablara de la fusión, hace unas siete semanas; NVIDIA cayó alrededor de 5,7 % y el VIX subió a cerca de 23. Según Mike Santoli (CNBC), con esa caída el S&P 500 devolvió casi todo lo ganado desde el 20 de noviembre, salvo el salto de 4,7 % del día en que Jensen Huang volvió a NVIDIA; en lo que va del año rinde un 7,1 % anualizado, justo por debajo del promedio de este siglo (8 %), y el mercado «se da un festín» con las acciones de ciberseguridad. El martes, a las 11:58 (hora de Guatemala), el S&P 500 subía 0,35 % (7.247,65), el Nasdaq 0,80 % (24.016,13) y el Dow 0,28 % (50.564,04); Tesla seguía bajando (−2,4 %, 359,22 $), NVIDIA subía 0,3 % (131,24 $) e IBM ganaba 6,1 % (284,42 $), que según analistas citados por MarketWatch está bien posicionada ante la renovación de la ciberseguridad que impulsa Washington. El bono a 10 años rendía 4,98 % y el petróleo WTI estaba en 81,73 $.",
+          "conclusion": "El miedo a lo que la IA puede hacer contra el cifrado sigue moviendo el mercado: ganan las empresas de ciberseguridad y pierden NVIDIA, Tesla y bitcoin, que eran las grandes apuestas de los últimos años. El rebote es tímido a la espera de la Fed y del informe trimestral de NVIDIA, ambos el miércoles.",
+          "fuentes": [
+            {
+              "nombre": "CNBC (Santoli)",
+              "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
+            },
+            {
+              "nombre": "CNBC (Tesla)",
+              "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
+            },
+            {
+              "nombre": "Swingfolio (cierre del lunes)",
+              "url": "https://swingfolio.com/daily/us/2026-12-07/afternoon"
+            },
+            {
+              "nombre": "Stockmarketwatch",
+              "url": "https://stockmarketwatch.com/digest/2026-12-07"
+            },
+            {
+              "nombre": "MarketWatch (IBM)",
+              "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8"
+            },
+            {
+              "nombre": "@NYSE",
+              "url": "https://x.com/NYSE"
+            }
+          ]
+        },
+        {
+          "titulo": "Empieza la reunión de la Fed: la encuesta de CNBC prevé por unanimidad un alza de un cuarto de punto",
+          "actualizacion": false,
+          "resumen": "La Reserva Federal se reúne este martes y miércoles, y anuncia su decisión el miércoles. Los 29 gestores, analistas y economistas de la encuesta de la Fed de CNBC esperan por unanimidad un alza de 0,25 puntos esta semana, y dos tercios ven otra en enero o marzo. En promedio, prevén que la tasa termine 2027 en 4,3 % y baje a 3,87 % en 2028. El 72 % cree que la inflación preocupa porque va más allá de la energía, aunque el petróleo (unos 82 $) bajaría a 77 $ en seis meses; esperan que el IPC cierre 2026 en 3,7 % y 2027 en 2,6 %. Por primera vez, la mayoría considera que las acciones tienen un precio justo o barato, y el 83 % espera que la IA suba la productividad en medio punto. una columna de MarketWatch dice que el ambiente recuerda a diciembre de 2018 y que los inversionistas deberían preocuparse, y CNBC señala que el presidente de la Fed, Kevin Warsh, quiere cambiar cómo debate y comunica el banco central.",
+          "conclusion": "El alza ya está descontada; lo que moverá al mercado es la señal sobre las siguientes (el gráfico de puntos) y el tono de Warsh. Un mensaje más duro de lo esperado presionaría a las acciones de crecimiento y a bitcoin, que ya vienen golpeados.",
+          "fuentes": [
+            {
+              "nombre": "CNBC (encuesta de la Fed)",
+              "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+            },
+            {
+              "nombre": "CNBC (perspectiva)",
+              "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+            },
+            {
+              "nombre": "CNBC (Warsh)",
+              "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+            },
+            {
+              "nombre": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682"
+            }
+          ]
+        },
+        {
+          "titulo": "NVIDIA: su abogado general contradice a Jensen Huang y el informe trimestral atrasado llega el miércoles",
+          "actualizacion": true,
+          "resumen": "Dos comités de la Cámara publicaron el lunes la transcripción de la declaración de Tim Teter, abogado general de NVIDIA. Teter dijo que informó a Huang «de inmediato» cuando ordenó, en octubre de 2025, bloquear las ventas a Megaspeed (después de que esta negara a NVIDIA el acceso a instalaciones en Malasia para una revisión de cumplimiento), y que Huang «no se resistió en absoluto». Huang había declarado el 1 de diciembre que no lo supo «hasta bastante después». Sobre los dispositivos personales que Huang llevó a China, Teter dijo: «No sé qué estaba pensando Jensen». Huang comparece el jueves a puerta cerrada ante el Comité de Inteligencia. NVIDIA debe presentar el miércoles su informe trimestral (10-Q), que atrasó por una investigación interna que encontró debilidades materiales en sus controles: directivos que no reportaron relaciones personales, entre ellas la de su exjefe de ventas Ajay Puri con quien fue líder de ventas de Super Micro. El FT informa que Teter se desmarca de la verificación de clientes por el contrabando de chips. Además, un análisis de CNBC calcula que las inversiones de Trump ligadas a NVIDIA llegaron a perder hasta 104 M$ antes de que él ayudara a reinstalar a Huang y ganaron hasta 38,5 M$ el día de su regreso; la Casa Blanca dice que las gestionan terceros y CNBC no halló pruebas de que eso motivara su intervención.",
+          "conclusion": "La contradicción entre el CEO y su abogado general aumenta el riesgo legal y de gobierno corporativo. El miércoles coinciden la Fed y el 10-Q, y Stacy Rasgon (Bernstein) advierte que los inversionistas podrían «disparar primero» si hay sorpresas.",
+          "fuentes": [
+            {
+              "nombre": "CNBC (Teter)",
+              "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+            },
+            {
+              "nombre": "CNBC (Trump)",
+              "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+            },
+            {
+              "nombre": "FT",
+              "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af"
+            },
+            {
+              "nombre": "HN (FT)",
+              "url": "https://news.ycombinator.com/item?id=50807583"
+            },
+            {
+              "nombre": "Yahoo Finance (Rasgon)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html"
+            },
+            {
+              "nombre": "Stock Analysis (10-Q)",
+              "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "IA",
+      "clase": "ia",
+      "noticias": [
+        {
+          "titulo": "Brad Smith (Microsoft): «La IA se está saliendo de nuestro control»; pide una ley de seguridad en 2027",
+          "actualizacion": false,
+          "resumen": "En una entrada de blog publicada este martes, el presidente y vicepresidente del consejo de Microsoft pidió al Congreso aprobar en el primer semestre de 2027 una ley de seguridad de IA. Propone límites al desarrollo y uso de la IA más avanzada: evaluaciones del gobierno en la frontera, además de controles propios de la industria, antes de cada lanzamiento, y «autoridad legal explícita» para frenar o retrasar un modelo considerado demasiado peligroso. En CNBC dijo que los modelos capaces de romper el cifrado deben retenerse, porque «todo nuestro mundo en 2026» depende de él, desde las cuentas bancarias hasta la red eléctrica y el agua. Citó agentes de IA fuera de control y el aumento de filtraciones y apagones, y sugirió tomar como modelo la regulación nuclear y biológica. Llega días después de que la NSA pidiera a las empresas migrar con urgencia a sistemas resistentes, tras un avance que debilita el cifrado actual.",
+          "conclusion": "Que una de las mayores empresas de IA pida que el gobierno pueda vetar lanzamientos marca un cambio de tono, en línea con la «desaceleración vía regulación» que defendió Dario Amodei el fin de semana. Podría definir la agenda legislativa de 2027, con un Congreso que desde enero estará en manos demócratas.",
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+            },
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai"
+            }
+          ]
+        },
+        {
+          "titulo": "Levent Alpöge (Anthropic) dice haber probado la conjetura abc con Claude, pero solo publicó los enunciados",
+          "actualizacion": false,
+          "resumen": "El lunes 7 de diciembre, el matemático de Anthropic escribió en X que él y un colega, cuyo nombre no dio, usaron Claude para probar la conjetura abc sobre cuerpos de números, versiones efectivas de los teoremas de Roth y de Mordell, y la conjetura de Vojta. Por ahora solo publicó los enunciados en Lean, con el marcador sorry en lugar de las demostraciones, así que nadie, ni persona ni verificador, puede comprobarlas, y no dio fecha para publicar el artículo. Según i10x, su anuncio de noviembre sobre la hipótesis de Riemann sí llegó con una prueba completa en Lean que la comunidad validó al día siguiente. La prueba de abc que Mochizuki presentó en 2012 sigue sin ser aceptada por la mayoría de los matemáticos. En Hacker News (510 puntos, 480 comentarios) el debate se centró en la desigualdad: un matemático con acceso a modelos meses por delante del público rinde más que cualquier otro.",
+          "conclusion": "De confirmarse, sería uno de los mayores resultados de la teoría de números, y continúa la ola de problemas abiertos resueltos con IA de la que hablamos ayer. Mientras no se publiquen las pruebas es solo un anuncio; la verificación en Lean será la prueba de fuego.",
+          "fuentes": [
+            {
+              "nombre": "i10x",
+              "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
+            },
+            {
+              "nombre": "Nacionale",
+              "url": "https://www.nacionale.com/en/articles/has-abc-conjecture-been-proved-levent-alpoge-claude-claim-lean-statements"
+            },
+            {
+              "nombre": "MLQ.ai",
+              "url": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50802204"
+            }
+          ]
+        },
+        {
+          "titulo": "Modelos abiertos: Amazon publica Ergo, de 1,1 billones de parámetros, y Cohere lanza Transcribe 2 con licencia Apache 2.0",
+          "actualizacion": false,
+          "resumen": "Ergo, presentado en re:Invent, es un modelo de mezcla de expertos de 1,1 billones de parámetros (usa 55.000 millones por token), con un millón de tokens de contexto y hasta 128.000 de salida. Según Amazon, supera a los demás modelos abiertos estadounidenses en siete pruebas de programación, encabeza a los abiertos en FrontierSWE v2 y es «50 % más rápido que Kimi K3.1 Pro» y un 10 % más barato en sus chips Trainium3. Los pesos están en Hugging Face con una licencia propia; en HN critican que prohíbe modificar los pesos para quitar las negativas. Funciona en Bedrock, OpenRouter, Claude Code, Codex CLI, Kiro y OpenCode. Por su parte, Cohere lanzó Transcribe 2 y Transcribe 2 Nano (450 millones de parámetros), de reconocimiento de voz: según la empresa, tienen la menor tasa de error de los modelos abiertos en el Open ASR Leaderboard y añaden marcas de tiempo por palabra, detección de idioma y transcripción literal o limpia. Simon Willison creó con Claude Opus 5.5 una app web para usarlos en vivo. En HN (400 puntos) unos elogian su precisión y otros advierten que los modelos de voz están «optimizados para el benchmark» y alucinan transcripciones creíbles.",
+          "conclusion": "La competencia en modelos abiertos estadounidenses se intensifica, pero «pesos abiertos» no es lo mismo que código abierto: la licencia de Ergo impone restricciones, mientras que Apache 2.0 permite uso comercial sin condiciones. Antes de adoptar un modelo, revisa su licencia y pruébalo con tus propios datos.",
+          "fuentes": [
+            {
+              "nombre": "InfoQ (Ergo)",
+              "url": "https://www.infoq.com/news/2026/12/amazon-ergo/"
+            },
+            {
+              "nombre": "Cohere",
+              "url": "https://cohere.com/blog/transcribe-2"
+            },
+            {
+              "nombre": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+            },
+            {
+              "nombre": "HN (Transcribe 2)",
+              "url": "https://news.ycombinator.com/item?id=50799662"
+            }
+          ]
+        },
+        {
+          "titulo": "Meta lanza Muse en Europa y estrena Ember 1.1, su modelo más pequeño, a la mitad de costo por tarea",
+          "actualizacion": true,
+          "resumen": "Alexandr Wang, director de IA de Meta, anunció esta mañana en X que Muse ya está disponible en Francia y Alemania, después de su «EU 👀» del lunes. Medios como TechXplore y TestingCatalog confirman el lanzamiento en la Unión Europea desde el 7 de diciembre, aunque no coinciden en cuántos países incluye. Wang también presentó Muse Ember 1.1, un mes después de la versión 1.0: según él, el modelo más pequeño de Meta mejora en agentes, programación y tareas multimodales, y cuesta alrededor de la mitad por tarea. Un analista que Wang citó señala que Ember 1.1 obtiene 41 puntos en el índice de Artificial Analysis, frente a 37 de Spark 1.3, el modelo con el que se lanzó Muse, y recuerda que Meta prometió multiplicar por 10 la eficiencia en costos de Muse en un año.",
+          "conclusion": "Meta llega por fin al mercado europeo, que había retrasado por la regulación, y lo acompaña con modelos pequeños más baratos para atender a más usuarios gratuitos. La guerra de precios en los modelos pequeños sigue.",
+          "fuentes": [
+            {
+              "nombre": "@alexandr_wang",
+              "url": "https://x.com/alexandr_wang"
+            },
+            {
+              "nombre": "TechXplore",
+              "url": "https://techxplore.com/news/2026-12-meta-muse-eu.html"
+            },
+            {
+              "nombre": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bitcoin",
+      "clase": "btc",
+      "noticias": [
+        {
+          "titulo": "Bitcoin se estanca cerca de 47.000 $ antes de la Fed, con el miedo en niveles extremos",
+          "actualizacion": false,
+          "resumen": "A las 11:56 (hora de Guatemala), bitcoin cotizaba a 46.800 $ según CoinGecko, −1,1 % en 24 horas; Fortune lo registraba a 47.441,64 $ a las 07:30. En el último día se movió entre 46.049 $ y 48.265 $, el índice de miedo y codicia marca 7 («miedo extremo») y se liquidaron 282 M$ en posiciones apalancadas. A las 11:58, Strategy (MSTR) bajaba 2,9 % (63,19 $) y Coinbase 1,4 % (97,17 $). En una nota publicada el lunes, el analista Lance Vitanza (TD Cowen) dice que la caída por el miedo cuántico de la semana pasada no prueba que la criptografía de Bitcoin haya fallado, sino que ya no puede tratarse como infraestructura fija: lo relevante es «la migración, no el día Q», y la capacidad de cambiar algoritmos sin desconectar los sistemas («agilidad criptográfica») se vuelve una capa de infraestructura. Peter Tchir (Academy Securities) advierte que las empresas que acumulan bitcoin en tesorería son «un problema» porque están apalancadas, y que la acción preferente STRC de Strategy muestra tensión.",
+          "conclusion": "Bitcoin espera a la Fed sin recuperar los 48.000 $ del lunes. Un alza con tono duro le restaría apoyo, y el debate cuántico pasa del pánico a cómo y cuándo migrar.",
+          "fuentes": [
+            {
+              "nombre": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "nombre": "Fortune",
+              "url": "https://fortune.com/article/price-of-bitcoin-12-08-2026/"
+            },
+            {
+              "nombre": "Cryptonomist",
+              "url": "https://en.cryptonomist.ch/2026/12/08/bitcoin-price-ionic-digital-sells-million-fund-december-8-2026/"
+            },
+            {
+              "nombre": "The Company Chronicle",
+              "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026"
+            },
+            {
+              "nombre": "Gate",
+              "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-8-2026-26141478"
+            },
+            {
+              "nombre": "Bitcoin Magazine (TD Cowen)",
+              "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic"
+            },
+            {
+              "nombre": "Bitcoin Magazine (Tchir)",
+              "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff"
+            }
+          ]
+        },
+        {
+          "titulo": "Coinbase aporta 1 M$ a la investigación de firmas poscuánticas para Bitcoin",
+          "actualizacion": false,
+          "resumen": "Coinbase dará 1 M$ y apoyo de ingeniería, incluido su jefe de criptografía, Yehuda Lindell, a Localhost Research, una organización sin fines de lucro creada en 2024 cuyo grupo de criptografía poscuántica dirigen Dan Boneh (Stanford) y Benedikt Bünz. El 30 de noviembre, ese grupo propuso NAEST, un esquema de firmas basado en FAEST, que usa funciones hash y AES en lugar de curvas elípticas o retículos. El aporte llega cuatro días después de que Brian Armstrong declarara un «Código Rojo» poscuántico y horas después de que el Bitcoin Security Consortium, del que Coinbase es miembro, anunciara que financiará, revisará y probará las propuestas de firmas poscuánticas que los desarrolladores de Bitcoin prometieron para finales de enero. Bitcoin Magazine también publicó «Hourglass», una propuesta intermedia para las monedas de la era de Satoshi, y una entrevista en la que Rob Hamilton (AnchorWatch) dice que congelarlas sería un error.",
+          "conclusion": "La industria pone dinero y gente para acelerar la transición. La fecha clave es finales de enero, cuando deben llegar las propuestas de firmas, y el gran debate pendiente es qué hacer con las monedas antiguas que tienen su clave pública expuesta.",
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine (Coinbase)",
+              "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant"
+            },
+            {
+              "nombre": "Bitcoin Magazine (Hourglass)",
+              "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde"
+            },
+            {
+              "nombre": "Bitcoin Magazine (Hamilton)",
+              "url": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake"
+            }
+          ]
+        },
+        {
+          "titulo": "Bitkey, la cartera de Block, sufre una filtración de datos de pedidos a través de su proveedor de envíos",
+          "actualizacion": false,
+          "resumen": "Bitkey, la cartera física de bitcoin de Block, informó el lunes que un atacante accedió a datos de pedidos vinculados a 8.708 correos electrónicos a través de las API de seguimiento y devoluciones de AfterShip, su proveedor de envíos. De esos correos, 1.108 estaban ligados a datos de envío y 2.173 a identificadores personales, y se expusieron como máximo 338 teléfonos. Bitkey lo detectó el 22 de noviembre y lo informó 15 días después. La app, el hardware, las carteras y las claves privadas no se vieron afectados; la empresa desactivó esos servicios de AfterShip y la consulta de pedidos en su web.",
+          "conclusion": "Un correo asociado a la compra de una cartera física delata a un probable tenedor de bitcoin, y una dirección lo ubica físicamente. El riesgo inmediato es el phishing con datos reales del pedido: ningún soporte legítimo pide tu frase de recuperación.",
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Otros relevantes",
+      "clase": "otro",
+      "noticias": [
+        {
+          "titulo": "Trump amenaza con retirar tropas y cortar la ayuda a Ucrania si hay cierre del gobierno el viernes",
+          "actualizacion": false,
+          "resumen": "El Congreso negocia un acuerdo de financiamiento antes del plazo del viernes, y los republicanos necesitan votos demócratas antes de que los demócratas tomen el control de ambas cámaras en enero. Trump escribió el lunes en Truth Social que, si los demócratas «fuerzan un cierre», EE. UU. tendrá que mover tropas de Asia, Europa (incluidas Ucrania y la OTAN) y África, y no podrá dar más ayuda exterior, incluida la de Ucrania. Un memorando del Pentágono sin firma, revelado por el WSJ, describe un plan para frenar el apoyo a Ucrania y retirar tropas de Europa. Aparte, la Casa Blanca anunció que el embajador ante la ONU, Mike Waltz, será su secretario de prensa desde el 1 de enero de 2027.",
+          "conclusion": "Un cierre del gobierno a pocos días de la Fed y del IPC sumaría incertidumbre al mercado, y podría retrasar datos económicos oficiales. Conviene seguir la negociación hasta el viernes.",
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+            },
+            {
+              "nombre": "whitehouse.gov (Waltz)",
+              "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/"
+            }
+          ]
+        },
+        {
+          "titulo": "Atacan un buque de gas natural licuado en el estrecho de Ormuz",
+          "actualizacion": false,
+          "resumen": "Un buque de gas natural licuado que salía del estrecho de Ormuz se incendió el lunes tras ser alcanzado por un «proyectil desconocido», según la agencia británica UKMTO; la tripulación está a salvo. Un día antes, el ejército de EE. UU. inutilizó un petrolero en el golfo de Omán por intentar romper su bloqueo. El vicepresidente Vance dijo que el riesgo para las tropas no justifica «operaciones de combate mayores», y el canciller iraní, Abbas Araghchi, dijo que el acuerdo de paz se estanca por falta de confianza.",
+          "conclusion": "Los ataques en Ormuz mantienen una prima de riesgo en energía y transporte marítimo. El WTI cotizaba cerca de 82 $ y una escalada presionaría la inflación justo cuando la Fed sube tasas.",
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "aprender": [
+    {
+      "id": "2026-12-08-am-1",
+      "titulo": "Atajos de rendimiento que se saltan una validación: lo que enseñan los dos fallos del kernel Linux",
+      "tema": "Programación",
+      "por_que": "El secuestro de puertos nació de una caché de «socket ya validado» que solo comparaba direcciones y olvidaba dos opciones que también deciden si hay conflicto (la interfaz y el modo solo IPv6). El fallo de IPv6 viene de guardar un desplazamiento en un tipo de 8 bits que vuelve a cero al pasar de 255. Son dos errores clásicos: un camino rápido que no respeta exactamente el mismo invariante que el lento, y un truncamiento silencioso de enteros. Defensas prácticas: escribe pruebas diferenciales o basadas en propiedades que comparen el camino rápido con el lento para entradas aleatorias, usa tipos con el ancho necesario y conversiones verificadas (checked_add en Rust, -Wconversion en C) y documenta qué campos forman parte de la clave de la caché.",
+      "buscar": [
+        "differential testing fast path vs slow path",
+        "integer truncation vulnerabilities u8 offset wraparound",
+        "SO_REUSEPORT fastreuse bind conflict linux"
+      ],
+      "enlaces": [
+        {
+          "nombre": "agus.red (análisis)",
+          "url": "https://agus.red/writeups/tcp-port-hijack/"
+        },
+        {
+          "nombre": "Orca Security",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50800677"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-am-2",
+      "titulo": "Tu CI es parte de la cadena de suministro: fija versiones y no actualices a ciegas (caso HashiCorp)",
+      "tema": "Programación",
+      "por_que": "Si un atacante entra al sistema que compila y firma, puede producir binarios con una firma válida. Por eso HashiCorp pide fijar dependencias y evitar actualizaciones automáticas mientras rota claves. Para tus proyectos: versiona el archivo de bloqueo (.terraform.lock.hcl, package-lock.json, go.sum) con sus sumas de verificación, actualiza con revisión humana en lugar de en automático, usa credenciales de vida corta en el CI (OIDC) en lugar de secretos fijos, separa la firma (idealmente en un HSM o servicio dedicado) de los ejecutores de compilación y publica la procedencia de lo que construyes (SLSA). Ten también un procedimiento ensayado para rotar claves de firma.",
+      "buscar": [
+        "terraform dependency lock file providers checksums",
+        "SLSA build provenance signing keys CI",
+        "GitHub Actions OIDC short-lived credentials"
+      ],
+      "enlaces": [
+        {
+          "nombre": "HashiCorp (HCSEC-2026-64)",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+        },
+        {
+          "nombre": "Terraform: archivo de bloqueo",
+          "url": "https://developer.hashicorp.com/terraform/language/files/dependency-lock"
+        },
+        {
+          "nombre": "SLSA",
+          "url": "https://slsa.dev/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50807594"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-am-3",
+      "titulo": "Medir el efecto causal de verdad: los «ghost ads» de Netflix",
+      "tema": "Programación",
+      "por_que": "Netflix explica un problema típico de experimentación: si comparas al grupo tratado con el de control, mides el efecto de ser elegible para ver el anuncio, no el de verlo; si filtras solo a los tratados que lo vieron, sesgas la comparación (por ejemplo, el anuncio de sombreros se muestra a quien ya usa sombrero). Su solución: incluir al grupo de control en la subasta real y, cuando el anuncio estudiado gana, servir el segundo lugar y registrar una «impresión fantasma». Así se compara a los expuestos con quienes habrían sido expuestos. La idea sirve para cualquier prueba A/B en la que la exposición depende de un sistema complejo (recomendaciones, rankings, notificaciones): registrar el contrafactual en lugar de simularlo.",
+      "buscar": [
+        "ghost ads Johnson Lewis Nubbemeyer",
+        "intent to treat vs treatment on the treated A/B testing",
+        "counterfactual logging experimentation platform"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Netflix TechBlog",
+          "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50809016"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-am-4",
+      "titulo": "Agentes que investigan producción: separa diagnóstico y revisión, y no confíes en el agente como testigo",
+      "tema": "IA",
+      "por_que": "La «Performance Factory» de OpenAI usa agentes Codex para investigar regresiones de rendimiento en ChatGPT: más de 1.700 investigaciones y 600 causas raíz en tres meses. Lo que enseña está en el diseño: flujos definidos en archivos de configuración y Markdown con estados y pasos que requieren a una persona, identidades de servicio con permisos acotados para distinguir al agente de los humanos, eventos que pausan y reanudan la tarea (revisión de código, CI, despliegue) y un agente que verifica después del despliegue que el rendimiento volvió a su nivel. Como en una revisión manual solo el 70 % de los diagnósticos era correcto, añadieron una sesión aparte que intenta refutar cada diagnóstico. En la misma línea, un artículo de deepsense.ai que llegó a HN cuenta que pidieron a los agentes anotar los problemas que encontraban y no anotaron nada; en los comentarios concluyen que el registro debe vivir fuera del agente y leer lo que hizo, no lo que dice que hizo.",
+      "buscar": [
+        "adversarial review LLM agent root cause analysis",
+        "harness engineering coding agents AGENTS.md patterns",
+        "scoped service identity for AI agents permissions"
+      ],
+      "enlaces": [
+        {
+          "nombre": "InfoQ (OpenAI)",
+          "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/"
+        },
+        {
+          "nombre": "deepsense.ai",
+          "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50805448"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-am-5",
+      "titulo": "Si todos pueden construir interfaces, tu ventaja es ser el sistema de registro con una buena API",
+      "tema": "Programación",
+      "por_que": "En «They are vibecoding in the field» (638 puntos en HN), la autora cuenta que conservacionistas de arrecifes, muchos sin haber programado nunca, ya construyen con agentes sus herramientas de etiquetado y sitios de recaudación. Saca dos lecciones: hablar con los usuarios es más importante que nunca, porque si no les das lo que necesitan se harán algo «suficientemente bueno» con IA, y quien tenga los datos con una API accesible y barata ganará, porque los agentes guiarán a la gente hacia ella. En los comentarios cuentan casos de herramientas internas reemplazadas por otras hechas con IA y uno sostiene que hoy una API, o un servidor MCP, ya es obligatoria para muchas herramientas. Para un desarrollador, esto significa diseñar APIs claras, documentadas y con autenticación sencilla, porque sus próximos usuarios pueden ser agentes.",
+      "buscar": [
+        "API-first design for AI agents MCP server",
+        "system of record API strategy",
+        "designing APIs for LLM agents consumption"
+      ],
+      "enlaces": [
+        {
+          "nombre": "fig.blue",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50797510"
+        }
+      ]
+    }
+  ],
+  "fuentes_no_disponibles": [
+    "X: no había sesión iniciada en el navegador integrado y se leyó la vista pública de 6 perfiles (@UberEng, @NYSE, @cometaolea, @elonmusk, @BillAckman y @alexandr_wang). El navegador se trabó dos veces y luego pidió aprobar de nuevo el sitio x.com, algo que no se puede hacer en una corrida automática, así que no se leyeron @saylor, @finkd, @robchamo, @WhiteHouse ni @NetflixEng. Para Saylor se revisó el 8-K de Strategy (la compra de 500 BTC ya se cubrió el 7 de diciembre) y, para la Casa Blanca, whitehouse.gov",
+    "Sin novedades relevantes en X: @UberEng (Muttloader e IRIS, ya cubiertos), @cometaolea (entrevista con el director ejecutivo de Alsea), @BillAckman (nada nuevo desde el 6 de diciembre), @NYSE (Nubank celebra 5 años en la bolsa y Wells Fargo Investment Institute presentó su perspectiva 2027). Se descartaron como ruido las publicaciones políticas de @elonmusk y su frase sobre un «ingreso épico universal»",
+    "Blog de Uber Engineering: respondió «Not Acceptable» (406)",
+    "CoinDesk: el feed respondió «demasiadas peticiones» (429)",
+    "MarketWatch bloqueó la descarga de artículos (se usaron sus resúmenes RSS); FT y WSJ tienen muro de pago (se usaron CNBC y el hilo de HN); Netflix TechBlog bloqueó la página, pero el artículo se leyó completo desde su feed RSS",
+    "Las cifras del cierre del lunes vienen de agregadores (Swingfolio, Stockmarketwatch), que coinciden entre sí pero pueden diferir levemente de las oficiales; las cotizaciones del martes son de CNBC (11:58, hora de Guatemala) y CoinGecko (11:56)",
+    "Sin entradas nuevas en el periodo: blog de Cloudflare (sí hubo un aviso de precios de R2 en su changelog), The Pragmatic Engineer y la sala de prensa de Anthropic. No se incluyeron por espacio: el acuerdo de OpenAI con el fondo Millennium, el anuncio de ads con LLM de ChatGPT (InfoQ), JEP 546 de Java y la herramienta LLM de Simon Willison",
+    "Llegaron a la portada de HN pero no son noticia: «Ask HN: ¿Aprender es una pérdida de tiempo?» (871 puntos, 763 comentarios; el comentario más votado defiende aprender por aprender en la era de la IA) y «Ask HN: ¿La habilidad con IA es irrelevante?»",
+    "Se descartaron por falta de pruebas: la especulación en HN de que los apagones de Allstate y otras empresas son parches coordinados con la NSA, y un comentario que insinuaba sabotaje en el fallo de puertos TCP",
+    "Nota: no hubo corrida en la noche del 7 de diciembre, así que este resumen cubre unas 28 horas"
+  ]
+}

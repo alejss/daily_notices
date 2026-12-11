@@ -1,0 +1,581 @@
+{
+ "fecha": "2026-12-10 00:51 (Guatemala)",
+ "titulares": [
+  "La Fed subió la tasa un cuarto de punto, a 4 %-4,25 %, por unanimidad (12-0), y casi todos sus funcionarios prevén dos o tres alzas más en 2027 (mediana de 4,6 %). Wall Street cerró plano: S&P 500 en 7.258,07 (+0,01 %), Nasdaq en 24.063,38 (+0,16 %) y Dow en 50.735,17 (−0,01 %), mientras Trump acusaba a la Fed de querer «matar» la economía.",
+  "NVIDIA presentó por fin su 10-Q: la SEC, el Departamento de Justicia y el de Comercio investigan asuntos ligados a Megaspeed, sus controles financieros siguen «sin ser confiables» y Jensen Huang cobrará 1 dólar al año. Broadcom, en cambio, vendió 22.300 M$ en chips de IA (+245 %) y espera duplicar sus ingresos.",
+  "Bitcoin rozó los 51.100 $ minutos antes de la Fed y volvió a perder los 50.000 $ (48.921 $ a las 22:56, hora de Guatemala). 83 empresas cripto prometen publicar planes poscuánticos y Ethereum adelanta al primer trimestre de 2027 la mejora que abrirá la puerta a firmas resistentes a cuánticos."
+ ],
+ "temas": [
+  {
+   "tema": "Bolsa de valores",
+   "clase": "bolsa",
+   "noticias": [
+    {
+     "titulo": "La Fed sube la tasa a 4 %-4,25 % y anticipa dos o tres alzas más en 2027; Wall Street cierra plano",
+     "resumen": "Como se esperaba, el comité de la Reserva Federal votó 12-0 por subir la tasa un cuarto de punto, a 4 %-4,25 %: es la segunda alza de 2026, tras la de septiembre. Lo que sorprendió fueron las proyecciones: de 18 funcionarios, nueve prevén dos alzas más en 2027 y ocho prevén tres (uno ve la tasa más baja); la mediana para fines de 2027 sube a 4,6 %, desde 4,1 % en septiembre, con inflación subyacente (PCE) de 2,7 % y recortes recién en 2028. Kevin Warsh describió el alza como retirar «una segunda dosis de estímulo», dijo que la Fed decide con independencia y, según Decrypt, que la mayor productividad por la IA no evitará más alzas en los próximos trimestres. Trump respondió desde la cuenta de la Casa Blanca en X: «La Reserva Federal está haciendo todo lo posible por matar la que podría ser la mejor economía de la historia». El Dow llegó a caer 0,9 % tras las proyecciones, pero los índices cerraron casi sin cambios: S&P 500 7.258,07 (+0,01 %), Dow 50.735,17 (−0,01 %) y Nasdaq 24.063,38 (+0,16 %); el Russell 2000 subió 0,68 % y el bono a 10 años cerró en 4,937 %. Jeffrey Gundlach (DoubleLine) advirtió de «señales clásicas de deterioro del crédito». El jueves a las 07:30 (hora de Guatemala) sale el IPC de noviembre: el consenso de Dow Jones espera 3,7 % anual.",
+     "conclusion": "El alza estaba descontada; el mensaje nuevo es que la Fed está dispuesta a llevar la tasa cerca de 4,6 % aunque el empleo se enfríe y la Casa Blanca presione. Eso mantiene caro el crédito (hipotecas cerca de 7,4 %) y hace que el IPC de mañana pese más de lo normal: una cifra alta reforzaría las tres alzas; una baja daría aire a las acciones y a bitcoin.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "@NYSE (Taking Stock)",
+       "url": "https://x.com/NYSE"
+      },
+      {
+       "nombre": "@WhiteHouse",
+       "url": "https://x.com/WhiteHouse"
+      },
+      {
+       "nombre": "Bitcoin Magazine (dot plot)",
+       "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points"
+      },
+      {
+       "nombre": "CNBC (claves de Warsh)",
+       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+      },
+      {
+       "nombre": "MarketWatch (hasta 3 alzas)",
+       "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87"
+      },
+      {
+       "nombre": "Decrypt (Warsh e IA)",
+       "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed"
+      },
+      {
+       "nombre": "Yahoo Finance (cierre)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+      },
+      {
+       "nombre": "CNBC (Gundlach)",
+       "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+      },
+      {
+       "nombre": "CNBC (IPC)",
+       "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+      }
+     ]
+    },
+    {
+     "titulo": "NVIDIA presenta su 10-Q: tres agencias investigan, 11 riesgos y Huang a 1 dólar al año",
+     "resumen": "NVIDIA presentó el miércoles, dentro del plazo extendido, el informe trimestral (10-Q) que había retrasado. Según CNBC, revela que la SEC, el Departamento de Justicia y el de Comercio investigan asuntos relacionados con Megaspeed (acusada de desviar chips a China) y otros. TechCrunch contó 11 advertencias de riesgo, frente a tres el trimestre anterior, y varias ya describen problemas actuales: la empresa repite que sus controles financieros internos «ya no deben considerarse confiables» y que podría tener que reexpresar resultados; ve «razonablemente posibles» multas importantes por exportaciones, en especial a Taiwán; sus socios de nube («neoclouds») ya tienen problemas para financiarse y NVIDIA se comprometió a comprar la capacidad que no vendan (acumula 118.000 M$ en garantías). Por primera vez dio la cifra de ventas de H200 a China, 2.400 M$, con un cargo de 400 M$ por inventario sobrante. También advierte que hay quien presiona al gobierno para restringir los modelos abiertos, lo que podría dañar a Hugging Face, cuya compra por 12.930 M$ está pendiente. Huang renunció a hasta 189 M$ en acciones al dimitir y cobrará 1 dólar al año tras volver. La acción cerró en 132,82 $ (+2,28 %) antes del informe.",
+     "conclusion": "El informe confirma que el riesgo de NVIDIA ya no es solo de demanda sino de gobierno corporativo y regulación: investigaciones abiertas, controles no confiables y garantías a clientes con problemas de financiación. Mientras no haya cuentas auditadas sin salvedades, la acción seguirá reaccionando más a titulares legales que a ventas.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "CNBC (10-Q)",
+       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+      },
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      },
+      {
+       "nombre": "CNBC (sueldo de Huang)",
+       "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      },
+      {
+       "nombre": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667"
+      },
+      {
+       "nombre": "@robchamo",
+       "url": "https://x.com/robchamo"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50831621"
+      }
+     ]
+    },
+    {
+     "titulo": "Broadcom vende 245 % más en chips de IA; Adobe y Microsoft arrastran al software",
+     "resumen": "Broadcom reportó para su cuarto trimestre fiscal (cerrado el 1 de noviembre) ingresos de 35.400 M$ (+97 %), de los que 22.300 M$ fueron chips de IA (+245 %), y una ganancia ajustada de 3,91 $ por acción (+100 %). Espera para el primer trimestre fiscal de 2027 ingresos de 38.700 M$, el doble que hace un año, con 26.000 M$ de IA, y subió el dividendo 11 % a 0,72 $; su acción subía después del cierre, según MarketWatch. Adobe, en cambio, caía 5,66 % fuera de horario (208,10 $) porque su previsión de ingresos y crecimiento decepcionó y aumentó el pesimismo sobre el software. Microsoft ya había caído 3,98 % en la sesión, a 457,89 $, su peor día desde junio, por temores de ciberseguridad y nuevas reglas de nube en Europa. Del lado de los chips, el ETF de semiconductores SOXX subió más de 3 % y Micron 11,13 % (739,08 $) tras terminar una restricción de recompras ligada a la ley CHIPS.",
+     "conclusion": "El mercado separa cada vez más a quien vende la infraestructura de la IA (chips, redes) de quien teme ser sustituido por ella (software por suscripción). Las cifras de Broadcom sostienen la tesis del gasto en centros de datos justo cuando NVIDIA publica sus riesgos; la caída de Adobe muestra que no basta con tener funciones de IA si el crecimiento se frena.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Broadcom (8-K en la SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      },
+      {
+       "nombre": "CNBC (Broadcom)",
+       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      },
+      {
+       "nombre": "MarketWatch (Broadcom)",
+       "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb"
+      },
+      {
+       "nombre": "MarketWatch (Adobe)",
+       "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
+      },
+      {
+       "nombre": "@robchamo (Adobe)",
+       "url": "https://x.com/robchamo"
+      },
+      {
+       "nombre": "MarketWatch (Microsoft)",
+       "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16"
+      },
+      {
+       "nombre": "Swingfolio (Micron)",
+       "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Bitcoin",
+   "clase": "btc",
+   "noticias": [
+    {
+     "titulo": "Bitcoin roza 51.100 $ y vuelve bajo 50.000 $ tras la Fed",
+     "resumen": "Bitcoin recuperó los 50.000 $ en la mañana y marcó un máximo de 51.081 $ a las 12:55 (hora de Guatemala), cinco minutos antes del anuncio de la Fed, según datos de Coinbase citados por Bitcoin Magazine. En los diez minutos siguientes bajó a 49.589 $, y la mayoría de las 20 mayores criptomonedas cedió entre 2 % y 3 %. A las 22:56 (hora de Guatemala) cotizaba a 48.921 $ (+2,9 % en 24 horas, según CoinGecko) y ether a 1.483 $ (+4,2 %). Las acciones cripto tuvieron un buen día: Coinbase subió cerca de 9 % y Strategy 8 %. La directora financiera de Coinbase, Alesia Haas, dijo que la caída se debió más a titulares que a problemas reales y que la mayoría de los bitcoins que custodian ya son «resilientes» a ataques cuánticos; K33 cree que el mínimo del ciclo ya se tocó el sábado (cerca de 40.800 $). Michael Saylor escribió en X: «La IA te quitará el trabajo mucho antes que tus bitcoins».",
+     "conclusion": "El rebote de 20 % desde el mínimo del sábado sigue en pie, pero la Fed le pone techo: tasas más altas por más tiempo pesan sobre un activo que no paga rendimiento. A corto plazo, bitcoin dependerá del IPC de mañana y de que siga el avance técnico contra el riesgo cuántico.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points"
+      },
+      {
+       "nombre": "The Block",
+       "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+      },
+      {
+       "nombre": "CoinGecko",
+       "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      {
+       "nombre": "MarketWatch (Coinbase)",
+       "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b"
+      },
+      {
+       "nombre": "CNBC (acciones cripto)",
+       "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+      },
+      {
+       "nombre": "The Block (K33)",
+       "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605"
+      },
+      {
+       "nombre": "@saylor",
+       "url": "https://x.com/saylor"
+      }
+     ]
+    },
+    {
+     "titulo": "83 empresas cripto prometen planes poscuánticos; Ethereum adelanta Hegotá y Solana arma un grupo de 60",
+     "resumen": "La Blockchain Association publicó una carta firmada por 83 organizaciones, entre ellas Coinbase, OKX, PayPal, Block, Ripple, BitGo, Grayscale y Chainalysis, con tres compromisos: apoyar la investigación abierta, basarse en los estándares poscuánticos del NIST y publicar hojas de ruta para sus productos. No fija plazos, no elige un esquema de firma y no menciona ninguna red. La Fundación Ethereum, en «modo guerra», quiere adelantar al primer trimestre de 2027 la mejora Hegotá (antes prevista para el segundo): traerá las «Frame Transactions», que dejan a cada cuenta definir cómo se verifican sus transacciones y así adoptar firmas poscuánticas; los usuarios tendrán que migrar sus cuentas y la capa de consenso aún no tiene propuesta completa. En septiembre la meta era diciembre de 2029. La Fundación Solana reunió a 60 exchanges, custodios y empresas de pagos (Coinbase, Mastercard, Stripe) con plazos en la red principal para 2027, y Starknet publicó el código de una capa base poscuántica que quiere lanzar a inicios de 2027.",
+     "conclusion": "La industria pasó en una semana de negar el problema a competir por resolverlo, pero la carta es una declaración de intenciones sin fechas. Lo que cuenta es quién publica código y plazos concretos: por ahora Ethereum, Solana y Starknet van por delante en calendario; en todas las redes, la parte lenta será que millones de usuarios muevan sus fondos.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Bitcoin Magazine (carta)",
+       "url": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto"
+      },
+      {
+       "nombre": "The Block (carta)",
+       "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+      },
+      {
+       "nombre": "Decrypt (Ethereum)",
+       "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
+      },
+      {
+       "nombre": "Decrypt (Solana)",
+       "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+      },
+      {
+       "nombre": "The Block (Starknet)",
+       "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637"
+      }
+     ]
+    },
+    {
+     "titulo": "Primer diseño de la mejora criptográfica de Bitcoin: firmas SHRINCS y la curva P-521 como opción",
+     "resumen": "Antoine Poinsot publicó el lunes por la noche en el foro Delving Bitcoin, en nombre de diez desarrolladores, un «Diseño para una mejora criptográfica de Bitcoin»: un nuevo tipo de salida parecido al de la propuesta BIP-360, basado en SHRINCS, un esquema de firmas basado en hashes, con la curva elíptica P-521 (más grande que la actual) como opción. Los autores no toman postura sobre congelar o quemar monedas vulnerables. Llega antes del plazo que nueve desarrolladores se fijaron el 3 de diciembre (borradores a fines de enero de 2027). Jack Mallers, director de Strike, lo elogió en Bitcoin Magazine, pidió que no obligue a renunciar a las garantías actuales y retó a los laboratorios: «Dario, dilo en la cara. Prueba que rompiste la criptografía o cállate». Contó que Strike no expone sus claves públicas y usa multifirma con claves repartidas geográficamente. CryptoQuant dijo que el panorama del precio dependerá de cuánto avancen la red y los usuarios hacia la resistencia cuántica.",
+     "conclusion": "Que haya un diseño concreto en menos de una semana reduce la incertidumbre que hundió el precio. Lo difícil viene ahora: lograr consenso para una bifurcación suave, decidir qué pasa con las monedas antiguas (incluidas las de Satoshi) y que exchanges y billeteras lo implementen.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Bitcoin Magazine (Mallers)",
+       "url": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove"
+      },
+      {
+       "nombre": "The Block (CryptoQuant)",
+       "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"
+      },
+      {
+       "nombre": "Bitcoin Magazine (Finney Foundation)",
+       "url": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown"
+      }
+     ]
+    },
+    {
+     "titulo": "Washington: la ley HOLD protegería a los accionistas de ETF ante una bifurcación y la SEC prioriza la autocustodia",
+     "resumen": "La senadora Cynthia Lummis, que deja el cargo el 3 de enero, presentó la ley HOLD: los ETP de una sola criptomoneda tendrían que publicar por adelantado reglas objetivas para elegir la cadena de referencia si la red se divide, y conservar para sus accionistas durante 180 días los activos de la cadena bifurcada (no podrían abandonarlos sin permiso de la SEC). Una bifurcación cuenta como significativa si vale al menos 10 % de la original durante 30 días seguidos. Apunta al prospecto del mayor ETF de bitcoin (IBIT, de BlackRock), que hoy deja al gestor elegir la cadena y abandonar los activos bifurcados, algo relevante si la migración poscuántica divide la red. Por su parte, Jamie Selway, director de Trading y Mercados de la SEC, dijo que su prioridad es un marco que distinga las billeteras de autocustodia de la actividad de intermediación. En Francia, en cambio, 26 diputados proponen hasta cinco años de cárcel por usar monedas de privacidad o mezcladores y declarar billeteras propias con más de 50.000 €.",
+     "conclusion": "La ley HOLD tiene poco tiempo y ningún padrino tras la salida de Lummis, pero pone sobre la mesa un riesgo real: que un solo gestor de ETF decida qué cadena «es» bitcoin en una bifurcación. El contraste entre la SEC y Francia muestra que la regulación de la autocustodia va en direcciones opuestas según el país.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Bitcoin Magazine (HOLD)",
+       "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"
+      },
+      {
+       "nombre": "The Block (Lummis)",
+       "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+      },
+      {
+       "nombre": "The Block (SEC)",
+       "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156"
+      },
+      {
+       "nombre": "Decrypt (Francia)",
+       "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "IA",
+   "clase": "ia",
+   "noticias": [
+    {
+     "titulo": "Demanda: Amodei habría aprobado descargar por torrent 5 millones de libros piratas",
+     "resumen": "En una tercera demanda enmendada presentada el 4 de diciembre en un tribunal federal de California, las editoras musicales UMPG, Concord y ABKCO afirman que Dario Amodei, director ejecutivo de Anthropic, aprobó personalmente en junio de 2021 descargar por torrent unos 5 millones de libros de LibGen, que su cofundador Benjamin Mann bajó después. Citan respuestas escritas del proceso en las que ambos reconocerían que Amodei «aprobó obtener LibGen por torrent», y documentos de OpenAI según los cuales, cuando trabajaba allí, subió un cambio de código llamado «register libgen». En noviembre la jueza Lee desestimó la acusación de infracción directa contra Amodei, pero permitió reformularla; las editoras reclaman hasta 150.000 $ por cada una de 714 obras (más de 107 M$) y deben recibir respuesta antes del 11 de enero. Anthropic ya pagó 1.500 M$ para cerrar la demanda de autores de libros y sostiene que no usó esos libros para entrenar sus modelos comerciales. La noticia llegó a Hacker News desde la sección de tendencias de X: en los comentarios se discute si alguien haría responsable a una persona común por lo mismo y si el derecho de autor tiene sentido para entrenar modelos.",
+     "conclusion": "El caso pasa de la responsabilidad de la empresa a la de su director, justo cuando Amodei pide al Congreso leyes de seguridad de IA, lo que tiene un costo de reputación aunque el monto sea pequeño para Anthropic. Las afirmaciones son de los demandantes y aún no hay respuesta de Anthropic.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "X (tendencias)",
+       "url": "https://x.com/i/trending/2130681329087906197"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50826766"
+      },
+      {
+       "nombre": "Music Business Worldwide",
+       "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/"
+      },
+      {
+       "nombre": "TorrentFreak",
+       "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
+      }
+     ]
+    },
+    {
+     "titulo": "AISI: un modelo abierto, Kimi K3.1 Pro, iguala a Claude Mythos 5 en ciberataques simulados",
+     "resumen": "El Instituto de Seguridad de IA del Reino Unido (AISI) informó que Kimi K3.1 Pro, de Moonshot AI (pesos abiertos desde noviembre), rinde de forma comparable a Claude Mythos 5 (junio de 2026) en tres nuevos campos de prueba de ciberataque, más difíciles que los anteriores: redes con antivirus en cada equipo, accesos endurecidos y, en el más duro, sin una ruta de ataque plantada. Es el primer modelo abierto que llega a ese nivel; ninguno de los dos completó el campo más difícil. Cada modelo tuvo 10 intentos de hasta 200 millones de tokens. Kimi no rechazó ninguna tarea ni hizo falta liberarlo. El AISI calcula que los modelos abiertos van entre 4 y 7 meses detrás de los cerrados, y aclara que Mythos 5 no es el modelo más capaz de Anthropic. En Hacker News (372 puntos) se discute si frenar a los laboratorios estadounidenses tiene sentido cuando un modelo abierto ya ofrece esa capacidad; el mismo día, NVIDIA advirtió en su 10-Q que hay presiones para restringir los modelos abiertos.",
+     "conclusion": "Lo que hace seis meses solo podía hacer un modelo cerrado con salvaguardas hoy lo puede descargar cualquiera, sin filtros. Para los defensores implica asumir que los atacantes ya tienen agentes capaces de moverse por redes medianamente protegidas, y alimenta el debate regulatorio sobre los modelos abiertos.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "AISI",
+       "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50826435"
+      },
+      {
+       "nombre": "TechCrunch (riesgo para modelos abiertos)",
+       "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      }
+     ]
+    },
+    {
+     "titulo": "OpenAI mide el agua y la electricidad de cada consulta: 0,33 Wh la típica",
+     "resumen": "OpenAI publicó un estudio con datos reales de julio de 2026 (algo más de un cuarto de su capacidad de inferencia) sobre lo que consume cada consulta en ChatGPT y Codex, incluido el agua que usan las centrales para generar la electricidad. La consulta mediana gasta 0,33 vatios-hora (lo que una TV en 15 segundos), 0,002 ml de agua en el centro de datos o 0,91 ml contando la de las centrales, y emite 0,15 g de CO₂. El promedio es mucho mayor porque unas pocas tareas largas de Codex consumen muchísimo; tanto que, según comentaristas de Hacker News, el promedio de electricidad (2,9 Wh) queda por encima del percentil 90 (2,7 Wh), algo que OpenAI explica en el texto. Las emisiones usan la red eléctrica local, sin descontar compras de energía renovable. En HN (221 puntos, 238 comentarios) se comparó con los campos de golf, se señaló que las herramientas que llaman los agentes también consumen energía, y se debatió si atribuir el consumo con el promedio de la red o con la central que entra en marcha por la demanda adicional.",
+     "conclusion": "Es la estimación más detallada publicada por un laboratorio, pero la hace la propia empresa con su propia muestra. Lo útil: la consulta típica gasta poco y el consumo real está en las tareas largas de agentes, que son justo las que más crecen.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50828791"
+      }
+     ]
+    },
+    {
+     "titulo": "Productos: Anthropic abre Explore, Google presenta los «minis» de Gemini y Meta lleva Muse a más países",
+     "resumen": "Anthropic lanzó Explore en beta: una página donde los equipos comparten los artifacts que hacen con Claude (paneles, calculadoras, rastreadores) y otros pueden usarlos o crear su propia versión con «Make your own». Las empresas en el plan Team tienen su propia página activada por defecto; en Enterprise hay que activarla, y la página pública no está disponible en la UE ni el Reino Unido. Klaviyo dice que sus equipos crearon más de 7.000 artifacts este año. En Hacker News (97 puntos) hubo escepticismo («una tienda de apps y más anuncios») y propuestas de un formato de archivo abierto para compartirlos. Google presentó los «minis» de Gemini, agentes que actúan como compañeros de trabajo en Microsoft 365 y Slack y admiten modelos de OpenAI y Anthropic además de los suyos. Alexandr Wang anunció en X el lanzamiento de Muse, el asistente de Meta, en Taiwán y Nueva Zelanda. Además, OpenAI añadió a ChatGPT, junto con la empresa Moonshot (especializada en prevenir la violencia), advertencias en el chat y pausas temporales de cuenta ante conversaciones que apunten a la violencia.",
+     "conclusion": "La competencia se mueve de los modelos a la distribución dentro de las empresas: compartir y reutilizar herramientas (Explore) y agentes que viven en el software de oficina de otros (minis). Para los equipos de TI, cada página así es también un nuevo lugar donde revisar qué datos y cuentas se conectan.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Anthropic (Explore)",
+       "url": "https://claude.com/resources/articles/explore-artifacts"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50829443"
+      },
+      {
+       "nombre": "CNBC (Gemini minis)",
+       "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+      },
+      {
+       "nombre": "@alexandr_wang",
+       "url": "https://x.com/alexandr_wang"
+      },
+      {
+       "nombre": "OpenAI (intervenciones)",
+       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Programación",
+   "clase": "prog",
+   "noticias": [
+    {
+     "titulo": "HashiCorp suspende HCP Terraform tras detectar acceso no autorizado",
+     "resumen": "En una actualización de su boletín HCSEC-2026-64 (16:13 UTC del 9 de diciembre), HashiCorp informó que detectó acceso no autorizado dentro de HCP Terraform (antes Terraform Cloud) y suspendió el servicio para contenerlo. Los productos autoalojados (Vault, Terraform, Packer, Boundary, Consul, Nomad) no están afectados, y verificó la autenticidad de las versiones publicadas y de los proveedores oficiales de AWS, Azure y GCP. El día anterior había concluido que su clave de firma Signore1 no fue robada y que no hubo firmas no autorizadas entre el 4 y el 8 de diciembre. En Hacker News (441 puntos), un cliente cuenta que no puede aplicar cambios, ver los registros de auditoría ni acceder al estado de Terraform guardado allí, que volvió a cambios manuales de emergencia y que migrará a AWS Secrets Manager y Spacelift; otros proponen alternativas autoalojadas (Terrakube, OTF, OpenTaco) y recuerdan que en el estado no debería haber secretos.",
+     "conclusion": "Lo que empezó como un incidente en la integración continua ya afecta la operación diaria de quienes dependen del servicio gestionado. Si guardas el estado de Terraform en HCP, conviene tener una copia y un procedimiento para operar sin la plataforma, y rotar cualquier secreto que haya quedado en el estado.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "HashiCorp (boletín)",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50825254"
+      }
+     ]
+    },
+    {
+     "titulo": "Tres fallos críticos explotados: Cisco Secure Email Gateway, Fortinet FortiManager y .NET Framework",
+     "resumen": "Cisco publicó un aviso crítico (CVE-2026-131530) para el motor antispam de AsyncOS en Secure Email Gateway: un atacante sin autenticarse puede ejecutar comandos como root enviando un correo con código escondido en ciertos encabezados SMTP. Es una cadena de fallos que por separado serían de gravedad media, se está explotando y no hay solución alternativa, solo actualizar. Fortinet confirmó que se explota un salto de autenticación en FortiManager (CVSS 9,6). Y Cloudflare Radar describió un fallo en el antiguo .NET Framework (ASP.NET sobre IIS) que permite ejecutar código sin autenticación; un comentarista de HN que trabaja con .NET señala que el NCSC británico ya ve explotación activa y que .NET Core y .NET 5 o posteriores no están afectados. No está claro si tiene relación con NemesIIS, la cadena en .NET que reportó OpenAI el 8 de diciembre.",
+     "conclusion": "Los equipos expuestos a internet (pasarelas de correo, consolas de gestión, servidores IIS heredados) siguen siendo la puerta de entrada favorita, y el tiempo entre aviso y explotación ya es de horas. Si administras alguno, parchea hoy y revisa registros; si mantienes aplicaciones en .NET Framework, es otro argumento para migrar.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Cisco",
+       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      },
+      {
+       "nombre": "Fortinet",
+       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+      },
+      {
+       "nombre": "Cloudflare Radar",
+       "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+      },
+      {
+       "nombre": "HN (Cisco)",
+       "url": "https://news.ycombinator.com/item?id=50831338"
+      },
+      {
+       "nombre": "HN (.NET)",
+       "url": "https://news.ycombinator.com/item?id=50828804"
+      },
+      {
+       "nombre": "HN (Fortinet)",
+       "url": "https://news.ycombinator.com/item?id=50831882"
+      }
+     ]
+    },
+    {
+     "titulo": "«Internet necesita cerraduras nuevas»: el ensayo más votado del día pide no dejar la elección a la NSA",
+     "resumen": "Christopher Soghoian sostiene que la NSA da pistas en vez de explicaciones sobre qué criptografía rompió la IA, que sus algoritmos recomendados no siempre son los más seguros y que ahora quiere mantener la investigación lejos del público: según el ensayo, Google, OpenAI y Anthropic pausaron su trabajo de criptografía con IA a pedido de la agencia, que estudiaría exigir autorizaciones de seguridad para esa investigación y ver primero los hallazgos importantes. Lo actualizó con un dato nuevo de The New York Times: investigadores de Anthropic calculan que el ataque costaría entre cientos de millones y miles de millones de dólares. Fue el hilo más votado del periodo en Hacker News (871 puntos). Allí Thomas Ptacek respondió que los criptógrafos que conoce desestiman las dudas sobre ML-KEM, otros explicaron por qué no basta con «usar claves enormes» (las claves poscuánticas ya no caben en un paquete de red, lo que complica protocolos como WireGuard) y alguien propuso a bitcoin como «canario» de la curva secp256k1. El director de Palo Alto Networks llamó a la migración poscuántica «un evento como el Y2K».",
+     "conclusion": "El costo estimado sugiere que, por ahora, solo un actor con muchos recursos podría ejecutar el ataque, lo que da algo de margen pero no elimina la urgencia. El debate de fondo para los desarrolladores es de confianza: seguir los estándares del NIST y la NSA o combinarlos (esquemas híbridos) con opciones que los criptógrafos independientes respaldan.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "Soghoian",
+       "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50826306"
+      },
+      {
+       "nombre": "CNBC (Palo Alto)",
+       "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Herramientas para agentes: Cloudflare renueva su auditor de seguridad y PayPal muestra su pasarela MCP",
+     "resumen": "Cloudflare liberó una nueva versión de su security-audit-skill, la skill de seguridad con más estrellas en GitHub (más de 80.000). Ahora es «un arnés que se hace pasar por skill»: divide el código en unidades, asigna a cada una un revisor de solo lectura que busca únicamente las clases de bugs que aplican, hace una pasada entre unidades y luego un verificador vuelve al código fuente para cada hallazgo y responde «no está claro» si no puede confirmarlo. Funciona con cualquier modelo de frontera y una auditoría típica cuesta entre 15 y 100 $. Por su parte, InfoQ detalló la pasarela MCP de PayPal: casi 200 servidores, 3.318 herramientas y más de 3,6 millones de llamadas, con identidad centralizada, permisos revisados antes de cada ejecución y solo dos herramientas visibles para el modelo (tool_search y execute_tool) para no llenar el contexto. Además, Hugging Face estrenó repositorios de contenedores (un registro OCI en cr.hf.co junto a los modelos) y Simon Willison publicó datasette-llama-server para usar modelos locales como Qwen dentro de Datasette.",
+     "conclusion": "Las empresas grandes convergen en el mismo patrón: el agente no decide solo; hay código determinista que reparte el trabajo, verifica resultados y aplica permisos. Son diseños que cualquier equipo puede copiar a menor escala.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "Cloudflare",
+       "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+      },
+      {
+       "nombre": "InfoQ (PayPal)",
+       "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"
+      },
+      {
+       "nombre": "InfoQ (Hugging Face)",
+       "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/"
+      },
+      {
+       "nombre": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Otros relevantes",
+   "clase": "otro",
+   "noticias": [
+    {
+     "titulo": "Congreso: avanza la prohibición de operar acciones y se acerca un cierre del gobierno el viernes",
+     "resumen": "La Cámara de Representantes hizo avanzar el proyecto que limitaría a los congresistas y otros funcionarios operar acciones, con pocos días legislativos antes de que los republicanos pierdan el control. El Senado, en cambio, tropezó con una propuesta de financiamiento: los fondos del gobierno vencen al final del viernes. La Cámara aprobó además prohibir los vehículos chinos en EE. UU. al menos hasta 2042, y la Casa Blanca pidió en X reautorizar la ley de vigilancia FISA, citando a 11 altos mandos militares.",
+     "conclusion": "Un cierre del gobierno retrasaría datos económicos justo cuando la Fed dice depender de ellos; para el mercado, el riesgo es más de ruido que de fondo, salvo que se prolongue.",
+     "actualizacion": true,
+     "fuentes": [
+      {
+       "nombre": "CNBC (acciones)",
+       "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html"
+      },
+      {
+       "nombre": "CNBC (cierre)",
+       "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+      },
+      {
+       "nombre": "CNBC (autos chinos)",
+       "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+      },
+      {
+       "nombre": "@WhiteHouse",
+       "url": "https://x.com/WhiteHouse"
+      }
+     ]
+    },
+    {
+     "titulo": "La venta de casas usadas cae casi 15 % en un año, al ritmo más bajo desde 2010",
+     "resumen": "Las ventas de viviendas usadas cayeron en noviembre 6,2 % frente a octubre, a un ritmo anual de 3,49 millones, el más lento desde 2010, y 14,7 % frente a hace un año. El precio mediano bajó por fin, a 409.400 $ desde 410.000 $. El economista jefe de la Asociación Nacional de Agentes Inmobiliarios, Lawrence Yun, dijo que 2026 será «sin duda» el peor año de ventas desde 1995. La hipoteca a 30 años promediaba cerca de 7,37 % antes de la decisión de la Fed.",
+     "conclusion": "Con la Fed anunciando más alzas, el mercado inmobiliario difícilmente se recupere en 2027; la caída de precios es mínima porque pocos propietarios quieren vender y perder su hipoteca barata.",
+     "actualizacion": false,
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+      },
+      {
+       "nombre": "VistaP Global (resumen del día)",
+       "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aprender": [
+  {
+   "id": "2026-12-09-pm-1",
+   "titulo": "Arregla el invariante, no el bug: auditorías con agentes que verifican cada hallazgo",
+   "tema": "Programación",
+   "por_que": "El equipo rojo de Cloudflare explica dos ideas que sirven aunque no uses su skill. Primera: cada bug «aceptable» del backlog depende de algo que hoy es verdad (quién llama a la función, una regla de firewall, un valor por defecto), y con agentes escribiendo código rápido esas suposiciones dejan de cumplirse sin que nadie relea el ticket. Por eso proponen escribir la regla que el código asume, por ejemplo «los datos de la petición nunca llegan al cargador de clases», y hacer que el código la imponga donde se usan los datos, en lugar de bloquear el único camino conocido (así se repitieron Spring4Shell y Log4Shell). Segunda: no confíes en que el modelo se autoevalúe. Su nueva versión mueve la orquestación a código: divide el repositorio, da a cada revisor solo las clases de bugs relevantes y usa un verificador independiente que vuelve a la fuente y responde «no está claro» si no puede probar quién controla la entrada. Contaron que un modelo afirmó haber «ejecutado con éxito» un exploit que nunca corrió, y otro lo aprobó.",
+   "buscar": [
+    "Cloudflare security-audit-skill GitHub",
+    "invariant-based fix Spring4Shell Log4Shell lessons",
+    "LLM vulnerability finding verification false positives harness"
+   ],
+   "enlaces": [
+    {
+     "nombre": "Cloudflare",
+     "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-pm-2",
+   "titulo": "Opera sin tu plataforma: lecciones de la suspensión de HCP Terraform",
+   "tema": "Programación",
+   "por_que": "Cuando HashiCorp suspendió HCP Terraform, los clientes que guardaban allí su estado se quedaron sin poder aplicar cambios ni consultar qué tenían desplegado. Lecciones concretas del hilo de HN y del boletín: (1) guarda o replica el estado en un backend que controles (por ejemplo, S3 con bloqueo) o al menos exporta copias periódicas; (2) no pongas secretos en el estado: usa referencias a un gestor de secretos, porque un incidente obliga a rotar todo lo que hubo ahí; (3) fija proveedores con el archivo .terraform.lock.hcl y descárgalos solo de canales oficiales, como recomienda HashiCorp; (4) escribe y ensaya un procedimiento de «romper el vidrio» para cambios manuales de emergencia con auditoría. Vale para cualquier SaaS que sea parte crítica del despliegue.",
+   "buscar": [
+    "terraform remote state backend S3 locking migration",
+    "terraform dependency lock file .terraform.lock.hcl",
+    "break glass procedure infrastructure as code outage"
+   ],
+   "enlaces": [
+    {
+     "nombre": "HashiCorp",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50825254"
+    },
+    {
+     "nombre": "Terraform (lock file)",
+     "url": "https://developer.hashicorp.com/terraform/language/files/dependency-lock"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-pm-3",
+   "titulo": "Miles de herramientas sin llenar el contexto: la pasarela MCP de PayPal",
+   "tema": "IA",
+   "por_que": "Si tu agente tiene acceso a cientos de herramientas, cargar todos sus esquemas al inicio gasta contexto y confunde al modelo. PayPal expone solo dos meta-herramientas: tool_search, que hace búsqueda semántica entre las herramientas que ese usuario puede usar, y execute_tool, que vuelve a comprobar la autorización antes de ejecutar. La identidad se fija una vez en la pasarela y viaja con cada petición (inicio de sesión único para personas, políticas más estrechas para agentes), y al registrar un servidor se revisan dependencias y descripciones de herramientas en busca de texto engañoso u oculto. Uber describió un diseño parecido con más de 800 servidores. Es un patrón aplicable desde que tienes más de unas decenas de herramientas.",
+   "buscar": [
+    "MCP gateway tool_search execute_tool pattern",
+    "MCP authorization specification OAuth",
+    "tool poisoning MCP tool description review"
+   ],
+   "enlaces": [
+    {
+     "nombre": "InfoQ (PayPal)",
+     "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"
+    },
+    {
+     "nombre": "Especificación MCP (autorización)",
+     "url": "https://modelcontextprotocol.io/specification/draft/basic/authorization"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-pm-4",
+   "titulo": "Por qué «usar claves más grandes» no basta: el tamaño de las claves poscuánticas y la red",
+   "tema": "Programación",
+   "por_que": "En el hilo del ensayo de Soghoian alguien preguntó por qué no usar siempre las claves más grandes posibles. La respuesta más útil: los paquetes de red rondan los 1.500 bytes y protocolos como Noise (base de WireGuard) completaban su saludo con un paquete por lado gracias a claves pequeñas; las claves y firmas poscuánticas no caben, así que el protocolo debe fragmentar o guardar estado antes de autenticar al otro lado, lo que abre otros riesgos (por ejemplo, ataques de denegación de servicio). Por eso el despliegue real usa intercambios híbridos (X25519 + ML-KEM) y diseños que reparten el costo. Si diseñas o configuras protocolos, revisa el MTU, la fragmentación y el tamaño de tus mensajes de saludo antes de activar algoritmos poscuánticos.",
+   "buscar": [
+    "X25519MLKEM768 hybrid key exchange TLS",
+    "post-quantum WireGuard handshake size Rosenpass",
+    "ML-KEM ML-DSA key and signature sizes MTU fragmentation"
+   ],
+   "enlaces": [
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50826306"
+    },
+    {
+     "nombre": "Soghoian",
+     "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+     "nombre": "IETF (ECDHE-MLKEM)",
+     "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/"
+    }
+   ]
+  }
+ ],
+ "fuentes_no_disponibles": [
+  "X: no había sesión iniciada en el navegador integrado; se leyó la vista pública de los 11 perfiles, que mostraba las publicaciones recientes sin pedir inicio de sesión",
+  "Sin novedades relevantes en X: @UberEng (su última publicación es del 3 de diciembre, ya cubierta), @cometaolea (nada nuevo desde el 7 de diciembre), @finkd (Muse Ember 1.1, ya cubierto) y @NetflixEng (la cuenta no ha publicado nada). Se descartaron como ruido las respuestas breves de @elonmusk («Well said», «Yes», «Yeah») y el documental sobre Neuralink que compartió; las publicaciones políticas de @BillAckman sobre el alcalde Mamdani y Marco Rubio y su pódcast; de @NYSE, el encendido de la menorá y los 140 años de Coca-Cola; y de @WhiteHouse, la campaña navideña de las «Trump Accounts» y la cifra del FBI de 17.000 M$ incautados a redes de estafas (sin detalle de fuente)",
+  "No confirmado: según @robchamo, Michael Burry compró acciones de Adobe y Booking; no se encontró otra fuente",
+  "Blog de Uber Engineering: respondió «Not Acceptable» (406)",
+  "CoinDesk: el feed respondió con una verificación de seguridad (429)",
+  "CNBC bloqueó la lectura de sus artículos (403), también desde el navegador integrado; se usaron los resúmenes de su RSS y otras fuentes. MarketWatch y Cloudflare Radar tampoco dejaron leer el texto completo; se usaron sus resúmenes y los comentarios de HN",
+  "Las cifras de cierre de los índices vienen de la tabla de Yahoo Finance y Swingfolio (cierre de las 15:00, hora de Guatemala); el detalle de Micron y de la venta de viviendas, de resúmenes de mercado de terceros; el precio de bitcoin, de CoinGecko (22:56)",
+  "Sin entradas nuevas en el periodo: Netflix TechBlog, The Pragmatic Engineer y la sala de prensa de Anthropic (su última publicación es del 8 de diciembre); whitehouse.gov solo publicó temas de política interna (orden de sucesión en el Departamento de Justicia, contratación federal y leyes firmadas)",
+  "No se incluyeron por espacio: Theta, un modelo entrenado directamente con pesos de redes neuronales (512 puntos en HN); Olo, un escritorio para Linux inspirado en BeOS (287); los purificadores de aire en escuelas de Oakland (462); el auge de LibreOffice en Europa (454); un píxel de seguimiento de Backblaze que enviaba nombres de archivos a LinkedIn (225); GPUI, el framework de interfaz de Zed, en repositorio propio (191); «Proofs for Free» del lenguaje Elm (191); Chewy +27,5 % y Lululemon −6 % tras resultados; la integración de Claude en Rivian; OpenAI y Mazda en diseño automotriz; el fallo de Binance que dejaba ver operaciones de usuarios (ya corregido); el acuerdo de Cboe y Ondo para acciones tokenizadas; y en tendencia en GitHub, context-mode, que saca la salida de las herramientas del contexto del agente"
+ ]
+}

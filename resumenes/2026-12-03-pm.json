@@ -1,0 +1,199 @@
+{
+  "fecha": "2026-12-03 15:10 (Guatemala)",
+  "titulares": [
+    "Bitcoin toca 50.910 $, su mínimo desde agosto de 2024, y cotizaba a 52.478 $ a las 14:59 (−12 % en 24 h); las liquidaciones superan los 2.200 M$ y Strategy (MSTR) llega a caer 17 %.",
+    "NVIDIA, en el centro de dos golpes: CNBC revela que sus chips A800 entrenaron la IA de un satélite chino que Irán usó para atacar bases de EE. UU., y Huang pasa 3,5 horas de interrogatorio hostil en el Senado («Usted vendió a su país»).",
+    "La reacción técnica al aviso poscuántico se acelera: Tailscale activa el intercambio de claves híbrido con ML-KEM-768, Coinbase declara un «Código Rojo» y Saylor responde «Preparados, no en pánico»; CrowdStrike (~+14 %) y Palo Alto (~+15 %) se disparan.",
+    "Trump firma la reforma de permisos BAAJA; la Casa Blanca dice que ahorrará unos 1.300 $ al año a cada familia.",
+    "OpenEuroLLM lanza Prelude 9B, un modelo base europeo totalmente abierto (datos, código, registros y puntos de control bajo Apache 2.0)."
+  ],
+  "temas": [
+    {"tema": "Bitcoin", "clase": "btc", "noticias": [
+      {"titulo": "Bitcoin perfora los 51.000 $ y las liquidaciones superan los 2.200 M$",
+       "resumen": "Bitcoin cotizaba a 52.478 $ a las 14:59 (Guatemala), según CoinGecko, con una caída de 12 % en 24 horas; durante la sesión llegó a 50.910 $, su nivel más bajo desde agosto de 2024, según Coin Metrics (CNBC). Las liquidaciones de posiciones apalancadas pasaron de 2.200 M$ en 24 horas (Coinglass), casi todas de traders que apostaban al alza. Ether bajaba a unos 1.613 $ (−3,5 %). James Butterfill, de CoinShares, atribuye la venta «en buena parte» al miedo criptográfico tras el aviso de la NSA, en un ánimo «ya frágil».",
+       "conclusion": "La caída se profundizó unos 1.000-2.500 $ desde la mañana: las liquidaciones en cascada amplifican el pánico más allá de cualquier riesgo técnico demostrado. Mientras no haya una hoja de ruta poscuántica concreta para bitcoin, el mercado seguirá vendiendo cada titular.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "CNBC: bitcoin −13 %", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"},
+         {"nombre": "Bitcoin Magazine: bajo 51.000 $", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears"},
+         {"nombre": "MarketWatch", "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"},
+         {"nombre": "CoinGecko", "url": "https://www.coingecko.com/en/coins/bitcoin"}
+       ]},
+      {"titulo": "La industria contraataca: «Código Rojo» en Coinbase, primera bóveda poscuántica y Saylor «preparado, no en pánico»",
+       "resumen": "Brian Armstrong dijo a sus empleados que Coinbase declara un «Código Rojo» para acelerar su trabajo poscuántico, aunque insiste en que no hay amenaza inmediata para bitcoin ni para los fondos de clientes. El Bitcoin Security Consortium anunció que acelera la investigación para hacer a bitcoin resistente a ataques cuánticos, y Michael Saylor lo compartió en X con un «Preparados, no en pánico». UTXO Management bloqueó bitcoin en la primera bóveda poscuántica de una gestora en la red principal, con la herramienta abierta PQB de Fireblocks y transacciones minadas por MARA. CoinDesk subraya que el aviso de la NSA nunca dijo qué sistemas están en riesgo, y Roberto Chamorro (@robchamo) difundió la frase del exdirector de ciberseguridad de la NSA, Rob Joyce: «No hay ruptura de RSA. La criptografía de curva elíptica sigue siendo sólida». En Hacker News resurgió un texto de Vitalik Buterin de 2024 sobre cómo hacer un «hard fork» para salvar los fondos en una emergencia cuántica.",
+       "conclusion": "El discurso pasa de «no hay riesgo» a «estamos migrando ya». Es la señal que el mercado necesita, pero bitcoin sigue sin propuesta de firmas poscuánticas aprobada, y las bóvedas privadas no resuelven el problema de las monedas que nadie mueva.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "Bitcoin Magazine: Coinbase «Code Red»", "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum"},
+         {"nombre": "@saylor", "url": "https://x.com/saylor"},
+         {"nombre": "Bitcoin Magazine: bóveda poscuántica", "url": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager"},
+         {"nombre": "CoinDesk: un aviso sin detalles", "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"},
+         {"nombre": "@robchamo (cita a Rob Joyce)", "url": "https://x.com/robchamo"},
+         {"nombre": "HN: Vitalik 2024", "url": "https://news.ycombinator.com/item?id=50751763"}
+       ]},
+      {"titulo": "Acciones cripto en caída libre: Strategy −17 %, Strive −20 %; Twenty One compra en la caída",
+       "resumen": "Strategy llegó a caer 17 % con bitcoin casi 30 % por debajo de su precio medio de compra; CNBC advierte que su ciclo de financiación (deuda, preferentes y emisión de acciones) podría entrar en «zona de peligro». Strive cayó entre 18 % y 20 %, Coinbase 11 %, Circle 10 %, Bullish 11 % y Robinhood solo 3 %. Mark Palmer (StoneX) dice que el mercado «confundió un ciclo de actualización cripto con un evento de extinción». A contracorriente, Twenty One Capital (XXI) compró 93,59 BTC por 5 M$ a unos 53.426 $ cada uno y ya suma unos 43.935 BTC.",
+       "conclusion": "Las tesorerías en bitcoin amplifican la caída: si el precio sigue bajo su costo, emitir capital se vuelve caro y crece el riesgo de ventas forzadas. Que unas compren y otras se hundan muestra que el mercado distingue por balance y deuda.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "CNBC: Strategy", "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"},
+         {"nombre": "Bitcoin Magazine: Strive −20 %", "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash"},
+         {"nombre": "Bitcoin Magazine: Twenty One", "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff"}
+       ]}
+    ]},
+    {"tema": "Bolsa de valores", "clase": "bolsa", "noticias": [
+      {"titulo": "Huang, 3,5 horas en el Senado: «Usted vendió a su país»; Lutnick declarará el 17 de diciembre",
+       "resumen": "El CEO de NVIDIA enfrentó preguntas hostiles de ambos partidos en el Comité Bancario del Senado sobre los controles para evitar que sus chips lleguen a China, su relación con una presunta espía y la falta de un plan de sucesión. «Usted vendió a su país… solo para mantener alta la bolsa», le dijo el senador Ruben Gallego. Huang admitió que la relación con Alice Huang siguió hasta «principios de 2026» y otra con una empleada de NVIDIA, aunque dijo no creer que ella fuera agente de inteligencia; contó que ahora el jefe de seguridad le reporta directamente. Dijo que Trump lo llamó dos veces tras su salida y negó que pidiera algo a cambio. El comité autorizó citar por la fuerza al secretario de Comercio, Howard Lutnick, si no se presenta el 17 de diciembre. Las acciones de NVIDIA llegaron a caer 3,7 % antes de estabilizarse.",
+       "conclusion": "La audiencia no cerró nada: los legisladores de ambos partidos ampliarán la investigación y el foco pasa a Lutnick y a los controles de exportación. Para NVIDIA el riesgo ya no es solo de imagen, sino de reglas más duras para vender fuera de EE. UU.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "CNBC: resumen de la audiencia", "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"},
+         {"nombre": "Engadget: 6 claves", "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"},
+         {"nombre": "OPB/NPR", "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"},
+         {"nombre": "Kiplinger", "url": "https://www.kiplinger.com/investing/tech-stocks/is-nvidia-ceo-jensen-huang-a-national-security-risk-key-takeaways-from-todays-hearing"},
+         {"nombre": "MarketWatch", "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"}
+       ]},
+      {"titulo": "Chips de NVIDIA entrenaron la IA de un satélite chino que Irán usó contra bases de EE. UU.",
+       "resumen": "Según documentos revisados por CNBC, chips A800 de NVIDIA se usaron para entrenar la IA de un satélite de la china Chang Guang que identifica objetivos militares en imágenes; el satélite se vendió a la Guardia Revolucionaria de Irán y se vinculó a ataques contra bases de EE. UU. en Arabia Saudita y Jordania (Chang Guang fue sancionada después). El A800 era legal en China para uso comercial durante partes de 2022 y 2023, pero no para usuarios militares. NVIDIA dice que es un producto de hace cuatro generaciones que no vende desde 2023 y que se entregó cumpliendo las reglas. En la audiencia, el senador Jim Banks le preguntó a Huang cómo se sentía: «Terrible, señor».",
+       "conclusion": "Es el argumento más concreto hasta ahora de los «halcones» sobre China: chips vendidos legalmente pueden terminar contra tropas de EE. UU. Aumenta la presión para endurecer controles y para exigir a NVIDIA saber quién usa sus chips.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "CNBC: exclusiva", "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"}
+       ]},
+      {"titulo": "Ciberseguridad y Anthropic en máximos; Wall Street mixto",
+       "resumen": "CrowdStrike subió cerca de 14 % y Palo Alto Networks unos 15 %, con Palo Alto en máximo histórico intradía, según el análisis de cierre de CNBC. La acción de Anthropic tocó un récord de 123,18 $ (había cerrado el miércoles en 111,78 $). A mediodía el Dow bajaba 0,3 %, el S&P 500 subía 0,1 % y el Nasdaq 0,4 %, con Salesforce y NVIDIA pesando sobre el Dow. MarketWatch calcula que unos 4 de cada 10 dólares del S&P 500 dependen directamente de la construcción de la IA.",
+       "conclusion": "El mercado sigue leyendo el aviso criptográfico como rotación: sale de cripto, entra en ciberseguridad y en quien hizo el hallazgo. La concentración en IA hace que el escándalo de NVIDIA pese sobre todo el índice.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "CNBC Investing Club", "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"},
+         {"nombre": "Benzinga: Anthropic récord", "url": "https://www.benzinga.com/markets/equities/26/12/63846208/stock-market-today-anthropic-record-cybersecurity-rally-bitcoin-post-quantum"},
+         {"nombre": "MarketWatch: Anthropic", "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories"},
+         {"nombre": "Yahoo Finance: en vivo", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"},
+         {"nombre": "MarketWatch: exposición a IA", "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"}
+       ]},
+      {"titulo": "Amazon compra 120 lanzamientos a Blue Origin; Tesla celebra hoy su junta en plena negociación con SpaceX",
+       "resumen": "Amazon encargó 120 lanzamientos más del cohete New Glenn de Blue Origin, desde 2029, para poner en órbita al menos 5.000 satélites de nueva generación de Leo, su rival de Starlink; ya lleva más de 400 satélites en órbita. Por otro lado, Tesla celebra este jueves su junta anual en Austin mientras sus comités negocian «acaloradamente» fusionarse con SpaceX antes de Navidad, según CNBC. Desde el 20 de octubre, SpaceX baja unos 6 % y Tesla sube 15 %.",
+       "conclusion": "La carrera espacial de Bezos y Musk se mueve en paralelo: Amazon asegura capacidad de lanzamiento a largo plazo, y la junta de Tesla puede dar pistas sobre los términos de la mayor fusión de la historia.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "CNBC: Amazon y Blue Origin", "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"},
+         {"nombre": "CNBC: Tesla y SpaceX", "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"}
+       ]}
+    ]},
+    {"tema": "IA", "clase": "ia", "noticias": [
+      {"titulo": "El hallazgo criptográfico de la IA, un «gran terremoto» para la ciberseguridad",
+       "resumen": "CNBC recoge que el hallazgo anunciado por Anthropic apuntaría a un posible avance para romper sistemas basados en retículos (lattices), la familia en la que muchos confiaban para la era poscuántica, según Amir Shavitt (Zafran Security), que lo llamó un «gran terremoto»; si se confirma, habría que volver a la mesa de diseño. El sector ya estaba desbordado: la unidad Unit 42 de Palo Alto ve cuatro veces más casos, cada vez más complejos por atacantes que usan IA, y el CEO de CrowdStrike, George Kurtz, dice que el panorama de amenazas es «probablemente el peor» de su carrera. MarketWatch, por su parte, explica a los consumidores qué hacer (y qué no) con sus cuentas bancarias.",
+       "conclusion": "Es una lectura de un investigador, no una confirmación oficial, pero si los algoritmos de retículos también quedaran en duda, la migración poscuántica sería más larga y cara. Conviene diseñar sistemas que puedan cambiar de algoritmo sin reescribirse.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "CNBC: «terremoto»", "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"},
+         {"nombre": "CNBC: explicación", "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"},
+         {"nombre": "MarketWatch: consumidores", "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories"}
+       ]},
+      {"titulo": "Prelude 9B: Europa publica un modelo totalmente abierto, datos incluidos",
+       "resumen": "El consorcio OpenEuroLLM lanzó Prelude 9B, un modelo base denso de solo texto que sigue la arquitectura de Qwen 3. Lo publica todo bajo Apache 2.0: pesos, puntos de control intermedios, datos de entrenamiento, código, configuración y registros. Se entrenó en el supercomputador europeo Leonardo con 1.024 GPU y unos 10 billones de tokens en 35 idiomas, con contexto ampliado a 256.000 tokens; aún no tiene versión de instrucciones ni filtros de seguridad. En Hacker News (466 puntos) celebraron la apertura de los datos, pero criticaron que se compare con Llama 3.1 8B, de hace casi dos años y medio.",
+       "conclusion": "No compite con los modelos de punta, pero es una de las pocas bases realmente reproducibles: útil para investigar, auditar datos o ajustar modelos en idiomas europeos, y una pieza de soberanía tecnológica para la UE.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "OpenEuroLLM", "url": "https://openeurollm.eu/blog/prelude-announcement"},
+         {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50749376"}
+       ]},
+      {"titulo": "«AI;DR»: ¿la IA está acabando con la cultura de escritura de Amazon?",
+       "resumen": "The Pragmatic Engineer recoge el testimonio de Steve Huynh, ingeniero principal de Amazon durante 18 años: los famosos documentos de seis páginas, con los que Amazon toma decisiones desde que Bezos prohibió PowerPoint, cada vez se escriben y se leen con IA. Internamente ya hay una abreviatura burlona, «AI;DR» (IA; no lo leí). Huynh advierte que eso erosiona la «cultura de pensar» que esos documentos creaban.",
+       "conclusion": "Escribir obliga a pensar; si la IA escribe y la IA resume, nadie piensa. Es un aviso para cualquier equipo que use documentos de diseño o RFC: la herramienta puede ayudar, pero el razonamiento tiene que ser del autor.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "The Pragmatic Engineer", "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"}
+       ]}
+    ]},
+    {"tema": "Programación", "clase": "prog", "noticias": [
+      {"titulo": "Tailscale 1.106 añade intercambio de claves poscuántico híbrido sobre WireGuard",
+       "resumen": "Desde la versión 1.106, dos dispositivos con Tailscale actualizado suman al saludo estándar de WireGuard un intercambio efímero con ML-KEM-768; las claves siguen seguras mientras uno de los dos esquemas resista. Si un extremo es antiguo, se usa WireGuard normal. El cambio fue revisado por la criptógrafa Deirdre Connolly y protege contra «cosechar ahora, descifrar después». En HN, Thomas Ptacek señaló que no da resistencia cuántica a todas las propiedades de WireGuard (la autenticación sigue siendo clásica), y Brad Fitzpatrick (Tailscale) aclaró que el lanzamiento ya estaba en marcha antes del aviso de la NSA.",
+       "conclusion": "Es el patrón que está adoptando la industria: híbrido primero (clásico + poscuántico) para proteger el tráfico grabado hoy, y dejar las firmas para después, porque no se pueden «cosechar» igual.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "Tailscale", "url": "https://tailscale.com/blog/pqc-key-exchange"},
+         {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50750276"}
+       ]},
+      {"titulo": "Rex, el terminal con multiplexor de Mitchell Hashimoto, ya está abierto a todos",
+       "resumen": "Superlogical, la empresa de Mitchell Hashimoto, quitó la lista de espera de Rex: un terminal nativo para macOS que trae un multiplexor propio (como tmux, pero integrado), con apps para iPhone y iPad y servidores para Linux, Windows y FreeBSD. Envió casi 140.000 invitaciones en dos meses de beta. En HN (373 puntos) muchos no entendían qué resuelve; la respuesta más votada: sesiones que sobreviven a cerrar la app o el portátil, en local o remoto por SSH/Tailscale, y poder responder desde el teléfono a un agente que espera.",
+       "conclusion": "Los agentes de programación que corren por horas están reviviendo el terminal y el multiplexor: el valor está en sesiones persistentes y accesibles desde cualquier dispositivo.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "Superlogical", "url": "https://www.superlogical.com/updates/rex-available-to-everyone"},
+         {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50749139"}
+       ]},
+      {"titulo": "NixOS 26.11 y el fin de las licencias «perpetuas» de Acrobat 2020",
+       "resumen": "Sale NixOS 26.11 con 8.000 paquetes nuevos, 25.000 actualizados y 3.000 retirados. En HN, el comentario más votado la llama «el sistema operativo más listo para la IA» porque los cambios se pueden revertir, aunque otros recuerdan que eso solo cubre la parte declarativa (no tus fotos) y preocupa actualizar dependencias tan a menudo en plena ola de ataques a la cadena de suministro. En paralelo, usuarios de Adobe Acrobat Pro 2020 con licencia perpetua reportan que ya no pueden activarlo; el soporte de Adobe responde que esas licencias «ya no tienen soporte».",
+       "conclusion": "Dos caras del mismo tema: controlar tu entorno (reproducible y reversible) frente a depender de un servidor de activación ajeno. Una licencia que necesita «llamar a casa» solo es tan perpetua como la voluntad del proveedor.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "NixOS", "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"},
+         {"nombre": "HN: NixOS", "url": "https://news.ycombinator.com/item?id=50751083"},
+         {"nombre": "Comunidad Adobe", "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"},
+         {"nombre": "HN: Acrobat", "url": "https://news.ycombinator.com/item?id=50747415"}
+       ]},
+      {"titulo": "Devframe: definir una herramienta de desarrollo una vez y entregarla como CLI, plugin o servidor MCP",
+       "resumen": "Anthony Fu presentó Devframe, una base neutral respecto al framework para escribir una herramienta de desarrollo una sola vez y publicarla mediante adaptadores: CLI, plugin de Vite DevTools, servidor MCP o informe estático. Vite DevTools y Nuxt DevTools son los primeros en usarla. En GitHub, la tendencia del día sigue dominada por «skills» y marcos para agentes (obra/superpowers, CLI-Anything, Claude-BugHunter, cursor/plugins).",
+       "conclusion": "Que un mismo devtool tenga salida MCP muestra hacia dónde va el ecosistema: las herramientas se diseñan para humanos y agentes a la vez.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "InfoQ", "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/"},
+         {"nombre": "GitHub Trending", "url": "https://github.com/trending"}
+       ]}
+    ]},
+    {"tema": "Otros relevantes", "clase": "otro", "noticias": [
+      {"titulo": "Trump firma la reforma de permisos BAAJA",
+       "resumen": "El presidente firmó la Ley Bipartidista de Asequibilidad y Empleo (BAAJA), aprobada con apoyo importante de demócratas, que agiliza permisos de proyectos de energía e infraestructura y simplifica revisiones ambientales. La Casa Blanca la llamó en X «el mayor logro bipartidista en décadas» y afirma que devolverá unos 1.300 $ al año a cada familia, una cifra del propio Gobierno.",
+       "conclusion": "Ya es ley: más rapidez para construir generación y redes eléctricas que necesitan los centros de datos de IA, aunque, como se reportó antes, también obliga a mineros y centros de datos a pagar el costo de la red que usen.",
+       "actualizacion": true,
+       "fuentes": [
+         {"nombre": "@WhiteHouse", "url": "https://x.com/WhiteHouse"},
+         {"nombre": "Casa Blanca: hoja informativa", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"},
+         {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"}
+       ]},
+      {"titulo": "La CFTC propone proteger a los pequeños inversionistas en los mercados de predicción",
+       "resumen": "El regulador de derivados de EE. UU. abrió a comentarios nuevas reglas sobre los programas de incentivos y la publicidad de las plataformas que supervisa, incluidos los mercados de predicción. Su presidente, Michael Selig, dice que el auge de contratos pequeños («minis») atrajo a muchos minoristas y que las reglas deben protegerlos sin imponer costos excesivos.",
+       "conclusion": "La CFTC apoya el crecimiento de los mercados de predicción, pero empieza a ponerles límites como a cualquier producto financiero dirigido al público.",
+       "actualizacion": false,
+       "fuentes": [
+         {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"},
+         {"nombre": "CoinDesk", "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"}
+       ]}
+    ]}
+  ],
+  "aprender": [
+    {"id": "2026-12-03-pm-1", "titulo": "Intercambio de claves híbrido (clásico + ML-KEM) contra «cosechar ahora, descifrar después»",
+     "tema": "Programación",
+     "por_que": "Tailscale muestra la receta práctica: añadir un intercambio ML-KEM-768 al saludo existente y derivar la clave de ambos, de modo que haya que romper los dos esquemas. Con retrocompatibilidad (si el otro extremo es viejo, se usa lo clásico) y sin tocar la autenticación todavía. Los comentarios en HN explican por qué el cifrado del tráfico es urgente y las firmas pueden esperar: lo grabado hoy se puede descifrar mañana, pero una firma no se «cosecha».",
+     "buscar": ["hybrid key exchange X25519MLKEM768", "harvest now decrypt later explained", "WireGuard post-quantum Rosenpass"],
+     "enlaces": [{"nombre": "Tailscale", "url": "https://tailscale.com/blog/pqc-key-exchange"}, {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50750276"}]},
+    {"id": "2026-12-03-pm-2", "titulo": "Validar el failover en producción con carga concentrada y aborto automático",
+     "tema": "Programación",
+     "por_que": "Uber construyó Muttloader para no depender de simulacros de toda la empresa: concentra tráfico real sobre un servicio para simular que otra región cayó, vigila su salud y aborta al primer signo de degradación. Llevan decenas de miles de pruebas en cinco años; una lección clave fue que un failover sobrecargó la región que quedaba. El staging nunca reproduce el tráfico real.",
+     "buscar": ["Uber Muttloader SREcon failover", "Uber Ballast adaptive load testing", "failover capacity testing in production"],
+     "enlaces": [{"nombre": "@UberEng", "url": "https://x.com/UberEng"}, {"nombre": "SREcon26 EMEA", "url": "https://www.usenix.org/conference/srecon26emea/presentation/mena"}, {"nombre": "Uber Ballast", "url": "https://www.uber.com/blog/introducing-ballast-an-adaptive-load-test-framework/"}]},
+    {"id": "2026-12-03-pm-3", "titulo": "Aprender cómo se entrena un LLM con modelos totalmente abiertos",
+     "tema": "IA",
+     "por_que": "Prelude 9B publica datos, código, configuración, registros de W&B y puntos de control antes y después del «annealing»: se puede ver cómo cambia un modelo durante el entrenamiento, no solo el resultado final. Para practicar a escala pequeña, minimind (en tendencia en GitHub) entrena un modelo de 64 millones de parámetros desde cero en unas dos horas.",
+     "buscar": ["Prelude 9B OpenEuroLLM checkpoints", "WSD learning rate schedule annealing", "minimind train small LLM from scratch"],
+     "enlaces": [{"nombre": "OpenEuroLLM", "url": "https://openeurollm.eu/blog/prelude-announcement"}, {"nombre": "minimind", "url": "https://github.com/jingyaogong/minimind"}, {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50749376"}]},
+    {"id": "2026-12-03-pm-4", "titulo": "Escribir para pensar: documentos de diseño en la era del «AI;DR»",
+     "tema": "Programación",
+     "por_que": "La cultura de los «seis páginas» de Amazon funciona porque redactar obliga a ordenar el razonamiento y los lectores lo cuestionan. Si la IA redacta y la IA resume, el documento existe pero nadie pensó. Vale la pena aprender a escribir buenos RFC o documentos de diseño y fijar reglas de equipo sobre qué parte puede asistir la IA (formato, revisión) y cuál no (decisión y alternativas).",
+     "buscar": ["Amazon six-pager narrative memo", "Steve Huynh death of Amazon writing culture", "how to write a design doc RFC"],
+     "enlaces": [{"nombre": "The Pragmatic Engineer", "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"}]},
+    {"id": "2026-12-03-pm-5", "titulo": "Sesiones persistentes para trabajar con agentes: multiplexores y terminales remotos",
+     "tema": "Programación",
+     "por_que": "Con agentes que corren durante horas, perder la sesión al cerrar el portátil es caro. El debate sobre Rex en HN resume las opciones: tmux o zellij sobre SSH, o terminales con multiplexor integrado que reconectan desde el escritorio o el teléfono. Dominar sesiones persistentes (y su seguridad, p. ej. por Tailscale en vez de puertos abiertos) es una habilidad básica del flujo de trabajo actual.",
+     "buscar": ["tmux persistent sessions remote agents", "Rex terminal multiplexer Superlogical", "zellij vs tmux"],
+     "enlaces": [{"nombre": "Superlogical", "url": "https://www.superlogical.com/updates/rex-available-to-everyone"}, {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50749139"}]}
+  ],
+  "fuentes_no_disponibles": [
+    "Blog de Uber Engineering (la descarga devolvió una página vacía); la publicación de @UberEng sobre Muttloader se complementó con la charla de SREcon26",
+    "@NetflixEng en X no tiene publicaciones; Netflix TechBlog sin entradas nuevas (última: 30 de noviembre)",
+    "Simon Willison y la sala de prensa de Anthropic sin entradas nuevas desde la corrida anterior",
+    "Artículos de CoinDesk y Bitcoin Magazine bloqueados por verificación de navegador; se usaron sus resúmenes RSS",
+    "Los cierres oficiales de Wall Street del jueves aún no estaban publicados a la hora de generar el resumen (el mercado cerró a las 15:00 de Guatemala): las cifras de índices son de media sesión y las de CrowdStrike, Palo Alto y Anthropic son aproximadas"
+  ]
+}

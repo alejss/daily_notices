@@ -1,0 +1,117 @@
+:root {
+  --bg: #f7f6f3; --surface: #ffffff; --text: #1d1d1f; --muted: #6b6b70;
+  --border: #e3e1dc; --accent: #2f5fd0; --accent-soft: #e8eefc;
+  --btc: #e8890c; --ia: #7a4fd6; --bolsa: #1f8a5b; --prog: #2f5fd0; --otro: #6b6b70;
+  --learn: #fff6dd; --learn-border: #e8c766;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141416; --surface: #1d1d21; --text: #ececf0; --muted: #9a9aa3;
+    --border: #2e2e34; --accent: #7fa2ff; --accent-soft: #1f2840;
+    --learn: #2a2414; --learn-border: #6b5a22;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141416; --surface: #1d1d21; --text: #ececf0; --muted: #9a9aa3;
+  --border: #2e2e34; --accent: #7fa2ff; --accent-soft: #1f2840;
+  --learn: #2a2414; --learn-border: #6b5a22;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+a { color: var(--accent); }
+header h1 { margin: 0 0 4px; font-size: 1.8rem; letter-spacing: -0.01em; }
+header .meta { color: var(--muted); font-size: .92rem; }
+nav.top { margin-bottom: 20px; font-size: .92rem; }
+h2 { margin: 36px 0 12px; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+h2 .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--otro); }
+h2.btc .dot { background: var(--btc); } h2.ia .dot { background: var(--ia); }
+h2.bolsa .dot { background: var(--bolsa); } h2.prog .dot { background: var(--prog); }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0;
+}
+.card h3 { margin: 0 0 6px; font-size: 1.08rem; line-height: 1.35; }
+.card p { margin: 6px 0; }
+.conclusion { border-left: 3px solid var(--accent); padding-left: 10px; color: var(--text); }
+.conclusion b { color: var(--accent); }
+.fuentes { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.fuentes a, .tag {
+  font-size: .8rem; text-decoration: none; padding: 2px 9px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+}
+.badge { font-size: .75rem; color: var(--muted); }
+.aprende {
+  background: var(--learn); border: 1px solid var(--learn-border); border-radius: 12px;
+  padding: 16px 20px; margin: 12px 0;
+}
+.aprende h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.aprende ul { margin: 6px 0; padding-left: 20px; }
+.tldr { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 20px; }
+.tldr ul { margin: 4px 0; padding-left: 20px; }
+footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+input[type=search] {
+  width: 100%; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 1rem;
+}
+.row { display: flex; gap: 12px; align-items: flex-start; }
+.row input[type=checkbox] { margin-top: 5px; width: 18px; height: 18px; flex: none; }
+.hecho { opacity: .5; }
+.hecho h3 { text-decoration: line-through; }
+.tabs { display: flex; gap: 8px; margin: 16px 0; flex-wrap: wrap; }
+.tabs button {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: .9rem;
+}
+.tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+@media (max-width: 560px) { .wrap { padding-top: 20px; } header h1 { font-size: 1.45rem; } }
+.actualizar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+.actualizar button {
+  background: var(--accent); color: #fff; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: .95rem; font-weight: 600; cursor: pointer;
+}
+.actualizar button:disabled { opacity: .55; cursor: default; }
+
+/* ---- Lector: leídas, guardadas y progreso ---- */
+.card { position: relative; scroll-margin-top: 90px; transition: opacity .2s, box-shadow .3s; }
+.card.leida { opacity: .55; }
+.card.leida:hover { opacity: 1; }
+.card.destacada { box-shadow: 0 0 0 3px var(--accent); }
+.acciones { display: flex; gap: 6px; justify-content: flex-end; margin-top: 12px; }
+.acciones button {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border);
+  background: transparent; color: var(--muted); border-radius: 999px; padding: 5px 12px;
+  font-size: .82rem; cursor: pointer;
+}
+.acciones button:hover { color: var(--text); border-color: var(--muted); }
+.acciones svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.btn-leida[aria-pressed="true"] { color: var(--bolsa); border-color: var(--bolsa); }
+.btn-leida[aria-pressed="true"] circle { fill: var(--bolsa); stroke: var(--bolsa); }
+.btn-leida[aria-pressed="true"] path { stroke: #fff; }
+.btn-guardar { padding: 5px 9px !important; }
+.btn-guardar[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.btn-guardar[aria-pressed="true"] path { fill: var(--accent); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.progreso {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: var(--bg); padding: 10px 0 12px; margin-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+.progreso-txt { font-size: .92rem; color: var(--muted); }
+.progreso-txt b { color: var(--text); }
+.progreso.completo .progreso-txt::after { content: " · ¡todo leído!"; color: var(--bolsa); }
+#pContinuar {
+  margin-left: auto; background: var(--accent); color: #fff; border: 0; border-radius: 999px;
+  padding: 6px 14px; font-size: .85rem; font-weight: 600; cursor: pointer;
+}
+.progreso-linea { flex-basis: 100%; height: 4px; border-radius: 4px; background: var(--border); overflow: hidden; }
+.progreso-linea span { display: block; height: 100%; width: 0; background: var(--bolsa); transition: width .3s; }
+.mini-progreso { font-size: .8rem; color: var(--muted); margin-left: 8px; }
+.mini-progreso.completo { color: var(--bolsa); }
+.aprende { position: relative; scroll-margin-top: 90px; transition: box-shadow .3s; }
+.aprende.destacada { box-shadow: 0 0 0 3px var(--learn-border); }
+.aprende .btn-guardar { padding: 5px 12px !important; }
+.sub-guardados { margin-top: 28px; }
+.sub-guardados .badge { font-weight: 400; }

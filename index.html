@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen de Noticias</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Resumen de Noticias</h1>
+    <div class="meta">Bitcoin · IA · Bolsa · Programación — se actualiza a las 8:00 AM y 8:00 PM (Guatemala)</div>
+  </header>
+
+  <div class="actualizar">
+    <button id="btnActualizar" type="button">Actualizar noticias ahora</button>
+    <span id="estadoAct" class="badge"></span>
+  </div>
+
+  <div class="tabs">
+    <button data-tab="resumenes" class="on">Resúmenes</button>
+    <button data-tab="aprender">Para aprender <span id="pend"></span></button>
+    <button data-tab="guardados">Guardados <span id="nGuard"></span></button>
+  </div>
+
+  <input type="search" id="q" placeholder="Buscar en resúmenes y temas para aprender…">
+
+  <section id="resumenes"></section>
+  <section id="aprender" hidden></section>
+  <section id="guardados" hidden></section>
+
+  <footer>Los archivos viven en Documentos/Resumen-Noticias. Las noticias leídas y guardadas se guardan en datos/marcas.json; los temas "Para aprender" vistos, en este navegador.</footer>
+</div>
+
+<script src="datos/indice.js"></script>
+<script src="datos/aprendizaje.js"></script>
+<script src="marcas.js"></script>
+<script>
+const INDICE = window.INDICE || [];
+const APRENDIZAJE = window.APRENDIZAJE || [];
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem('vistos') || '{}'); } catch { return {}; } },
+  set(v) { try { localStorage.setItem('vistos', JSON.stringify(v)); } catch {} }
+};
+let vistos = store.get();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const q = document.getElementById('q');
+
+function render() {
+  const t = q.value.trim().toLowerCase();
+  const match = o => !t || JSON.stringify(o).toLowerCase().includes(t);
+
+  const rs = [...INDICE].sort((a, b) => b.archivo.localeCompare(a.archivo)).filter(match);
+  const M = window.Marcas ? Marcas.datos : { leidas: {}, guardadas: {}, totales: {} };
+  const progreso = archivo => {
+    const total = M.totales[archivo];
+    const base = archivo.replace(/^resumenes\//, '').replace(/\.html$/, '') + '--';
+    const leidas = Object.keys(M.leidas).filter(id => id.startsWith(base)).length;
+    if (!total) return leidas ? `<span class="mini-progreso">${leidas} leídas</span>` : '<span class="mini-progreso">sin abrir</span>';
+    return `<span class="mini-progreso ${leidas >= total ? 'completo' : ''}">${leidas >= total ? '✓ leído' : `${leidas} de ${total} leídas`}</span>`;
+  };
+
+  document.getElementById('resumenes').innerHTML = rs.length ? rs.map(r => `
+    <div class="card">
+      <h3><a href="${esc(r.archivo)}">${esc(r.titulo)}</a></h3>
+      <div class="badge">${esc(r.fecha)}${progreso(r.archivo)}</div>
+      ${r.titulares ? `<ul>${r.titulares.map(h => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+      <div class="fuentes">${(r.temas || []).map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>
+    </div>`).join('') : '<p class="badge">Aún no hay resúmenes.</p>';
+
+  const ap = [...APRENDIZAJE].sort((a, b) => (vistos[a.id] ? 1 : 0) - (vistos[b.id] ? 1 : 0) || b.fecha.localeCompare(a.fecha)).filter(match);
+  const pendientes = APRENDIZAJE.filter(a => !vistos[a.id]).length;
+  document.getElementById('pend').textContent = pendientes ? `(${pendientes})` : '';
+  document.getElementById('aprender').innerHTML = ap.length ? ap.map(a => `
+    <div class="aprende row ${vistos[a.id] ? 'hecho' : ''}">
+      <input type="checkbox" data-id="${esc(a.id)}" ${vistos[a.id] ? 'checked' : ''} title="Marcar como visto">
+      <div>
+        <h3>${esc(a.titulo)}</h3>
+        <div class="badge">${esc(a.fecha)} · ${esc(a.tema)} · <a href="${esc(a.resumen)}">ver resumen</a></div>
+        <p>${esc(a.por_que)}</p>
+        ${a.buscar ? `<p><b>Buscar más:</b> ${a.buscar.map(s => `<a class="tag" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(s)}">${esc(s)}</a>`).join(' ')}</p>` : ''}
+        <div class="fuentes">${(a.enlaces || []).map(l => `<a target="_blank" href="${esc(l.url)}">${esc(l.nombre)}</a>`).join('')}</div>
+        <div class="acciones">${botonGuardar(idAp(a), 'data-guardar-ap="' + esc(a.id) + '"')}</div>
+      </div>
+    </div>`).join('') : '<p class="badge">Aún no hay temas para aprender.</p>';
+
+  const todas = Object.entries(M.guardadas).map(([id, g]) => ({ id, clase: 'noticia', ...g }))
+    .sort((a, b) => (b.guardada || '').localeCompare(a.guardada || ''));
+  document.getElementById('nGuard').textContent = todas.length ? `(${todas.length})` : '';
+  const seccion = (clase, titulo, vacio) => {
+    const total = todas.filter(g => g.clase === clase);
+    const gs = total.filter(match);
+    return `<h2 class="sub-guardados">${titulo} <span class="badge">${total.length}</span></h2>` + (gs.length ? gs.map(g => `
+      <div class="${clase === 'aprender' ? 'aprende' : 'card'}">
+        <h3><a href="${esc(g.archivo)}#${encodeURIComponent(g.id)}">${esc(g.titulo)}</a></h3>
+        <div class="badge">${clase === 'noticia' ? esc(g.tema) + ' · ' : ''}${esc(g.fecha)}${M.leidas[g.id] ? ' · ✓ leída' : ''}</div>
+        <p>${esc(clase === 'noticia' && g.extracto.length >= 280 ? g.extracto + '…' : g.extracto)}</p>
+        ${g.buscar?.length ? `<p><b>Buscar más:</b> ${g.buscar.map(s => `<a class="tag" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(s)}">${esc(s)}</a>`).join(' ')}</p>` : ''}
+        ${g.enlaces?.length ? `<div class="fuentes">${g.enlaces.map(l => `<a target="_blank" href="${esc(l.url)}">${esc(l.nombre)}</a>`).join('')}</div>` : ''}
+        <div class="acciones"><button type="button" data-quitar="${esc(g.id)}">Quitar de guardados</button></div>
+      </div>`).join('') : `<p class="badge">${total.length ? 'Nada coincide con la búsqueda.' : vacio}</p>`);
+  };
+  document.getElementById('guardados').innerHTML =
+    seccion('noticia', 'Noticias', 'Aún no guardas noticias. Usa el ícono de guardar en cualquier noticia de un resumen.') +
+    seccion('aprender', 'Para aprender', 'Aún no guardas temas. Usa "Guardar" en la pestaña Para aprender o dentro de un resumen.');
+}
+
+// Botón de guardar (mismo ícono que en los resúmenes)
+const ICONO_GUARDAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.4-6.5 4.4v-16a1 1 0 0 1 1-1z"/></svg>';
+function idAp(a) { return window.Marcas ? Marcas.idAprender(a.resumen, a.titulo) : a.id; }
+function botonGuardar(id, attrs) {
+  const g = !!(window.Marcas && Marcas.datos.guardadas[id]);
+  return `<button type="button" class="btn-guardar" aria-pressed="${g}" ${attrs} title="${g ? 'Quitar de guardados' : 'Guardar'}">${ICONO_GUARDAR}<span>${g ? 'Guardado' : 'Guardar'}</span></button>`;
+}
+
+document.addEventListener('click', async e => {
+  if (!window.Marcas) return;
+  const quitar = e.target.closest('[data-quitar]');
+  if (quitar) { await Marcas.cambiar({ tipo: 'guardada', id: quitar.dataset.quitar, valor: false }); render(); return; }
+  const btnAp = e.target.closest('[data-guardar-ap]');
+  if (btnAp) {
+    const a = APRENDIZAJE.find(x => x.id === btnAp.dataset.guardarAp);
+    if (!a) return;
+    const id = idAp(a);
+    const fecha = (INDICE.find(r => r.archivo === a.resumen)?.titulo || a.fecha).replace(/^Resumen de (la )?/i, '');
+    await Marcas.cambiar({ tipo: 'guardada', id, valor: !Marcas.datos.guardadas[id], meta: {
+      clase: 'aprender', titulo: a.titulo, tema: 'Para aprender', archivo: a.resumen, fecha,
+      extracto: a.por_que, buscar: a.buscar || [], enlaces: a.enlaces || [] } });
+    render();
+  }
+});
+
+document.addEventListener('change', e => {
+  if (e.target.dataset.id) { vistos[e.target.dataset.id] = e.target.checked; store.set(vistos); render(); }
+});
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+  for (const t of ['resumenes', 'aprender', 'guardados']) document.getElementById(t).hidden = b.dataset.tab !== t;
+});
+q.oninput = render;
+render();
+if (window.Marcas) Marcas.cargar().then(render);
+// Al volver a esta pestaña (después de leer un resumen), refresca el progreso
+window.addEventListener('pageshow', () => window.Marcas && Marcas.cargar().then(render));
+
+// Botón "Actualizar noticias ahora" (requiere el servidor local: node servidor.mjs)
+const btn = document.getElementById('btnActualizar');
+const estadoAct = document.getElementById('estadoAct');
+const enServidor = location.protocol.startsWith('http');
+const hora = iso => new Date(iso).toLocaleTimeString('es-GT', { hour: '2-digit', minute: '2-digit' });
+let sondeo = null;
+
+function pintarEstado(s) {
+  if (s.corriendo) {
+    btn.disabled = true; btn.textContent = 'Actualizando…';
+    estadoAct.textContent = `Empezó a las ${hora(s.inicio)}. Suele tardar varios minutos.`;
+  } else {
+    btn.disabled = false; btn.textContent = 'Actualizar noticias ahora';
+    estadoAct.innerHTML = s.fin
+      ? (s.codigo === 0 ? `Última corrida manual: ${hora(s.fin)}` : `La última corrida falló (${hora(s.fin)}). <a href="datos/ultima-corrida.log" target="_blank">Ver registro</a>`)
+      : '';
+  }
+}
+async function consultar() {
+  try {
+    const s = await (await fetch('/estado')).json();
+    pintarEstado(s);
+    if (s.corriendo && !sondeo) sondeo = setInterval(consultar, 5000);
+    if (!s.corriendo && sondeo) { clearInterval(sondeo); sondeo = null; if (s.codigo === 0) location.reload(); }
+  } catch { estadoAct.textContent = 'El servidor local no responde.'; btn.disabled = true; }
+}
+if (enServidor) {
+  btn.onclick = async () => {
+    btn.disabled = true;
+    try { await fetch('/actualizar', { method: 'POST' }); } catch {}
+    consultar();
+  };
+  consultar();
+} else {
+  btn.disabled = true;
+  estadoAct.innerHTML = 'Para usar el botón, abre <a href="http://localhost:8787">http://localhost:8787</a> (servidor local).';
+}
+</script>
+</body>
+</html>

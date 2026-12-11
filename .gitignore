@@ -1,0 +1,6 @@
+.DS_Store
+datos/*.log
+datos/servidor.pid
+node_modules/
+.env
+.env.*

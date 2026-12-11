@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-01 20:50 (Guatemala)",
+  "nota": "Complemento del resumen 2026-12-01-pm-2 (generado casi a la vez por otra corrida). Solo incluye lo que aquel no cubrió o desarrollos nuevos.",
+  "titulares": [
+    "GitLab se dispara entre un 15 % y un 28 % fuera de horario al elevar previsiones; MongoDB y Credo caen pese a buenos números.",
+    "Berkshire B cae ~1,1 % fuera de horario (567,90 $) tras la muerte de Buffett: el mercado lo toma con calma porque la sucesión ya estaba hecha.",
+    "NVIDIA anuncia Nemotron 4, su nueva familia de modelos abiertos para código y agentes, el mismo día que Amazon lanzó Ergo.",
+    "Trump Media pide 450 M$ prestados con su bitcoin como garantía para pagar la deuda con la que lo compró.",
+    "Neo4j rehace su base de datos de grafos en 10 semanas pensando en agentes; arranca Advent of Code 2026."
+  ],
+  "temas": [
+    {"tema": "Bolsa de valores", "clase": "bolsa", "noticias": [
+      {"titulo": "Resultados tras el cierre: GitLab se dispara; MongoDB y Credo caen",
+       "resumen": "GitLab subió entre un 15 % y un 28 % fuera de horario (según la fuente y la hora) tras elevar sus previsiones. MongoDB bajó entre un 6 % y un 10 % pese a superar estimaciones, y Credo Technology perdió entre un 7 % y un 10 % tras su segundo trimestre fiscal. Box subió tras crecer un 11 % hasta 333 millones de dólares en ingresos, por encima de los 329,2 millones esperados. Ooma y Cerence AI ganaron entre un 10 % y un 14 %. (La caída de Okta ya se cubrió en el resumen anterior).",
+       "conclusion": "Se repite el patrón de Okta: en software, superar lo esperado no basta si la guía no sorprende, y se premia a quien demuestra que la IA ya acelera sus ventas. Estos movimientos marcarán la apertura tecnológica del miércoles, junto con los resultados de Salesforce.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "Chartmill", "url": "https://www.chartmill.com/news/NAK/Chartmill-59365-After-Hours-Stock-Movers-Dec-1-2026-US-Session"}, {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"}, {"nombre": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}]},
+      {"titulo": "Berkshire cae ~1,1 % fuera de horario tras la muerte de Buffett",
+       "resumen": "Berkshire confirmó la noticia en un comunicado: Buffett murió en paz a los 96 años. La acción B cayó cerca de un 1,1 % fuera de horario, hasta 567,90 $ (18:01 Guatemala), tras cerrar alrededor de 574 $. Los analistas lo consideran una reacción moderada porque Greg Abel dirige la empresa desde enero. La semana pasada Buffett había donado unos 5.470 millones de dólares en acciones a cuatro fundaciones familiares, y su plan prevé repartir el resto de forma gradual hasta 2034.",
+       "conclusion": "La distribución gradual evita una venta masiva de acciones de Berkshire. Lo que queda por ver es si cambian las recompras, los dividendos o el uso de su enorme posición en efectivo sin la figura de Buffett.",
+       "actualizacion": true,
+       "fuentes": [{"nombre": "Business Wire (Berkshire)", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"}, {"nombre": "CBS News", "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"}, {"nombre": "Yahoo Finance (reacciones)", "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"}]}
+    ]},
+    {"tema": "IA", "clase": "ia", "noticias": [
+      {"titulo": "NVIDIA anuncia Nemotron 4, su nueva familia de modelos abiertos",
+       "resumen": "Según CNBC, NVIDIA presentó Nemotron 4, a la que llama su modelo frontera más reciente para código y agentes. Tendrá tres tamaños: Ultra (el mayor), Super (pensado para agentes) y Lightning (el más barato, para tareas de gran volumen). Super será el primero en salir, a principios de 2027. También anunció modelos para biotecnología, conducción autónoma, robótica y análisis de datos estructurados. Llega el mismo día que Amazon lanzó Ergo y mientras se habla de posibles restricciones a los modelos chinos.",
+       "conclusion": "NVIDIA quiere dominar también la capa de modelos abiertos estadounidenses, no solo el hardware. Si Washington restringe los modelos chinos, la competencia entre Amazon, NVIDIA y Meta por ese espacio se intensifica. Por ahora solo encontramos la nota de CNBC, sin comunicado oficial.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "CNBC (Nemotron 4)", "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"}, {"nombre": "CNBC (Ergo y China)", "url": "https://cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"}]},
+      {"titulo": "Contexto sobre Mercor: la venta de datos a laboratorios chinos ya se había reportado en noviembre",
+       "resumen": "La acusación anónima de esta noche contra Mercor (que cubrió el resumen anterior) llega sobre un antecedente: en noviembre, ChinaTalk y Forbes informaron que Mercor, Surge AI, AfterQuery y Turing venden a laboratorios chinos como Tencent, Alibaba y ByteDance datos de entrenamiento y entornos de aprendizaje por refuerzo por unos 500 millones de dólares al año. La afirmación nueva, que se venden trazas de modelos de OpenAI, Anthropic y Google, sigue sin pruebas públicas.",
+       "conclusion": "Que ya existiera esa relación comercial hace más creíble que el tema escale a los reguladores, aunque la acusación concreta no esté verificada.",
+       "actualizacion": true,
+       "fuentes": [{"nombre": "ChinaTalk", "url": "https://www.chinatalk.media/p/the-us-is-selling-rl-environments"}, {"nombre": "AI Weekly (Forbes)", "url": "https://aiweekly.co/alerts/forbes-surge-ai-mercor-afterquery-and-turing-sold-500myear-of-training-data-to"}, {"nombre": "@alexandr_wang", "url": "https://x.com/alexandr_wang"}]}
+    ]},
+    {"tema": "Bitcoin", "clase": "btc", "noticias": [
+      {"titulo": "Trump Media pide 450 M$ prestados con su bitcoin como garantía",
+       "resumen": "Trump Media pidió prestados 450 millones de dólares con su bitcoin como garantía para pagar la deuda que usó para comprar BTC. A las 20:38 (Guatemala) bitcoin cotizaba a 59.748 $, un 1 % menos en 24 horas, según CoinGecko.",
+       "conclusion": "Refinanciar deuda usando BTC como garantía en pleno mercado bajista aumenta el riesgo de ventas forzadas si el precio sigue cayendo. Es un patrón que conviene vigilar en las 'tesorerías de bitcoin' corporativas.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"}, {"nombre": "CoinGecko", "url": "https://www.coingecko.com/en/coins/bitcoin"}]},
+      {"titulo": "El mundo bitcoin despide a Buffett, su crítico más famoso",
+       "resumen": "Buffett fue uno de los críticos más conocidos de bitcoin: en 2018 lo llamó 'probablemente veneno para ratas al cuadrado'. Aun así, Michael Saylor lo despidió destacando su paciencia y su visión de largo plazo. Los medios cripto ya analizan qué significa su muerte para Berkshire, la bolsa y bitcoin. Además, el mercado da por hecha una subida de tipos de la Fed la próxima semana, según Motley Fool.",
+       "conclusion": "No tiene efecto directo en el precio, pero sí simbólico: se va la voz más influyente del 'value investing' clásico contra bitcoin. El factor que de verdad pesa en el precio a corto plazo es la Fed.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "@saylor", "url": "https://x.com/saylor"}, {"nombre": "Cryptonews", "url": "https://cryptonews.net/news/finance/33835430/"}, {"nombre": "Motley Fool", "url": "https://fool.com/investing/2026/12/01/why-bitcoin-is-bouncing-back-today"}]}
+    ]},
+    {"tema": "Programación", "clase": "prog", "noticias": [
+      {"titulo": "Neo4j rehace su base de datos de grafos en 10 semanas pensando en agentes",
+       "resumen": "Un artículo que llegó a la portada de Hacker News cuenta cómo Neo4j, tras 20 años de producto, construyó en 10 semanas un nuevo motor embebido, compatible con el lenguaje Cypher y con los protocolos Bolt/HTTP, orientado al ecosistema de agentes. En los comentarios hubo escepticismo sobre el encaje de mercado de las bases de grafos y se recordaron los problemas de pausas del recolector de basura de la versión clásica, que forzaban cambios de nodo maestro. Un ingeniero de Zep contó que ellos también construyeron su propio servicio de grafos en unas 10 semanas.",
+       "conclusion": "Con agentes de código, reescribir infraestructura compleja en semanas ya es plausible, y los proveedores apuestan por productos simples y abiertos para ganar a los desarrolladores de agentes. La pregunta es si la calidad y la operación a largo plazo acompañan esa velocidad.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "gdb-engines.com", "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/"}, {"nombre": "Hacker News", "url": "https://news.ycombinator.com/item?id=50611496"}]},
+      {"titulo": "Arranca Advent of Code 2026",
+       "resumen": "Advent of Code 2026 abrió su primer reto: un problema de programación diario hasta Navidad. El hilo en Hacker News suma 385 puntos y más de 500 comentarios, con debate sobre cómo encaja el reto en la era de los agentes de IA.",
+       "conclusion": "Es una de las mejores excusas del año para practicar algoritmos o aprender un lenguaje nuevo con problemas cortos y bien definidos.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "Advent of Code", "url": "https://adventofcode.com/2026"}, {"nombre": "Hacker News", "url": "https://news.ycombinator.com/item?id=50698717"}]}
+    ]},
+    {"tema": "Otros relevantes", "clase": "otro", "noticias": [
+      {"titulo": "Tesla: 4 millones de vehículos en Fremont y Cybercab en Miami",
+       "resumen": "Elon Musk felicitó a la fábrica de Tesla en Fremont por producir su vehículo número 4 millones y difundió la llegada del Cybercab, el robotaxi de Tesla, a Miami. Además, volvió a atacar a The New York Times por una columna sobre los recortes de ayuda humanitaria.",
+       "conclusion": "Son señales operativas positivas para Tesla, pero lo que el mercado vigila es el despliegue y la rentabilidad del robotaxi, no tanto el volumen de fábrica.",
+       "actualizacion": false,
+       "fuentes": [{"nombre": "@elonmusk", "url": "https://x.com/elonmusk"}]}
+    ]}
+  ],
+  "aprender": [
+    {"id": "2026-12-01-pm-3-1", "titulo": "Pausas del recolector de basura y elección de líder: cuando el GC tumba tu clúster", "tema": "Programación",
+     "por_que": "En el hilo de Neo4j, varios ingenieros cuentan que las pausas largas del recolector de basura (stop-the-world) de la JVM hacían que el clúster creyera caído al nodo maestro y promoviera a otro. Esto provocaba cambios de líder innecesarios e inestabilidad. Es una lección clásica de sistemas distribuidos: los timeouts de los latidos (heartbeats) deben tener en cuenta las pausas del runtime, y conviene usar recolectores de baja latencia (ZGC, Shenandoah) o lenguajes sin GC en el camino crítico.",
+     "buscar": ["JVM stop-the-world GC pause leader election failover", "ZGC vs G1 latency databases", "heartbeat timeout tuning distributed systems"],
+     "enlaces": [{"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50611496"}, {"nombre": "gdb-engines.com", "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/"}]},
+    {"id": "2026-12-01-pm-3-2", "titulo": "Advent of Code 2026 como entrenamiento diario", "tema": "Programación",
+     "por_que": "Advent of Code propone un reto de programación cada día hasta Navidad. Es ideal para practicar algoritmos y estructuras de datos (grafos, programación dinámica, parsing) o para aprender un lenguaje nuevo. En el hilo de HN (522 comentarios) se debate cómo usarlo en la era de los agentes de IA: resolverlo a mano para entrenar el razonamiento o usarlo para comparar flujos de trabajo con asistentes.",
+     "buscar": ["Advent of Code 2026", "advent of code tips graph search dynamic programming", "learn new language with advent of code"],
+     "enlaces": [{"nombre": "Advent of Code", "url": "https://adventofcode.com/2026"}, {"nombre": "HN", "url": "https://news.ycombinator.com/item?id=50698717"}]}
+  ],
+  "fuentes_no_disponibles": [
+    "CNBC Markets RSS (Access Denied 403); se usaron artículos de CNBC encontrados por búsqueda",
+    "Blog de Uber Engineering (respuesta vacía); @UberEng en X sin publicaciones nuevas visibles",
+    "@NetflixEng en X no muestra publicaciones; Netflix TechBlog sin entradas nuevas (última: GlowNet, 30 de noviembre)",
+    "The Pragmatic Engineer: sin publicaciones nuevas en el período",
+    "Nemotron 4: solo se encontró la nota de CNBC, sin comunicado oficial de NVIDIA",
+    "Temas con pocas novedades además del resumen pm-2: IA, Bitcoin y Otros tienen solo los desarrollos listados"
+  ]
+}

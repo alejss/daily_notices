@@ -1,0 +1,587 @@
+{
+  "fecha": "2026-12-03 11:29 (Guatemala)",
+  "titulares": [
+    "Bitcoin se desploma a su nivel más bajo desde agosto de 2024 (53.601 $ a las 11:26, −9,7 % en 24 h) tras el aviso poscuántico de la NSA; 16 billeteras minadas en 2009-2010 movieron sus monedas y Strategy (MSTR) cae entre 12 % y 18 %.",
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman una declaración conjunta para acelerar la criptografía poscuántica; Cloudflare adelanta de 2029 a 2027 su migración completa y las acciones de ciberseguridad suben entre 6 % y 10 %.",
+    "Jensen Huang admite ante el Senado que cree que se contrabandean computadoras con chips de NVIDIA a China; Wall Street baja a media sesión (Dow −0,5 %, S&P 500 −0,4 %)."
+  ],
+  "temas": [
+    {
+      "tema": "Bitcoin",
+      "clase": "btc",
+      "noticias": [
+        {
+          "titulo": "Bitcoin cae a su mínimo desde agosto de 2024 por el miedo a que la IA rompa su criptografía",
+          "resumen": "Bitcoin cotizaba a 53.601 $ a las 11:26 (Guatemala), según CoinGecko, con una caída de 9,7 % en 24 horas; en la madrugada llegó a unos 52.000 $. CoinDesk calcula que se liquidaron más de 1.400 M$ en apuestas apalancadas. El precio quedó por debajo del «precio realizado» (unos 52.850 $, el costo medio al que se movió por última vez cada moneda), algo que no pasaba desde principios de 2023. Al miedo criptográfico se suma que el mercado vuelve a dar una pequeña probabilidad a una subida de 50 puntos básicos de la Fed este mes.",
+          "conclusion": "Es una caída por miedo, no por un fallo demostrado: los analistas citados por CNBC hablan de «confundir un ciclo de actualización con una extinción». Pero con la moneda bajo el costo medio de sus tenedores, la presión vendedora puede durar mientras no haya un plan claro de migración.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CoinDesk: mínimo desde 2024",
+              "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+            },
+            {
+              "nombre": "CoinDesk: en vivo",
+              "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+            },
+            {
+              "nombre": "Bitcoin Magazine: precio realizado",
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price"
+            },
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+            },
+            {
+              "nombre": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
+            },
+            {
+              "nombre": "CoinDesk: Fed",
+              "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+            }
+          ]
+        },
+        {
+          "titulo": "Se mueven monedas de 2009-2010 y la industria intenta calmar el pánico",
+          "resumen": "Dieciséis direcciones con recompensas de 50 BTC minadas a finales de 2009 y principios de 2010 (unos 800 BTC en total) pasaron sus monedas a direcciones de formato moderno horas después del aviso de la NSA; esos formatos antiguos exponen la clave pública y serían los primeros vulnerables. Coinbase, Binance, Elon Musk y desarrolladores de bitcoin salieron a decir que no hay un ataque demostrado. Michael Saylor escribió en X que bitcoin «puede actualizar su criptografía» y que no se ha mostrado públicamente ningún ataque práctico, con IA o cuántico; Jameson Lopp (Casa) dijo que el miedo «va por delante de la evidencia». La propuesta de bitcoin para firmas poscuánticas sigue en borrador; Zcash, en cambio, prevé activar las suyas en semanas.",
+          "conclusion": "El movimiento de esas monedas antiguas es la señal más concreta del día: alguien con acceso a claves de la era de Satoshi prefirió no esperar. La pregunta para bitcoin ya no es si migrar, sino cuánto tardará en acordar cómo, y qué pasará con las monedas que nadie mueva.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@saylor",
+              "url": "https://x.com/saylor"
+            },
+            {
+              "nombre": "Bitcoin Magazine: 800 BTC",
+              "url": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc"
+            },
+            {
+              "nombre": "CoinDesk: 200 BTC",
+              "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+            },
+            {
+              "nombre": "Bitcoin Magazine: Coinbase, Binance, Musk",
+              "url": "https://bitcoinmagazine.com/news/coinbase-binance-musk-push-back"
+            },
+            {
+              "nombre": "CoinDesk: Jameson Lopp",
+              "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says"
+            },
+            {
+              "nombre": "CoinDesk: Zcash",
+              "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
+            },
+            {
+              "nombre": "@robchamo (cita a Yoni Assia)",
+              "url": "https://x.com/robchamo"
+            }
+          ]
+        },
+        {
+          "titulo": "Strategy (MSTR) se hunde y su bitcoin vale unos 20.000 M$ menos de lo que pagó",
+          "resumen": "Las acciones de Strategy llegaron a caer 18 % antes de la apertura, a su nivel más bajo desde principios de 2024, y luego cotizaban −12 %. Con 852.500 BTC comprados a un precio medio un 28 % superior al actual, la empresa tiene 4.500 M$ en efectivo para cubrir pagos, pero CoinDesk señala que la prueba real llega en septiembre de 2027, cuando los bonistas podrían pedir el reembolso anticipado. También cayeron Coinbase (−7 %), Circle (−6 %), Bullish (−7 %) y Strive (−9,3 %). Saylor, mientras tanto, sigue destacando en X que su producto STRC rindió 14,4 % en un año.",
+          "conclusion": "El modelo de «tesorería en bitcoin» funciona como una apuesta apalancada: con el precio bajo su costo, emitir acciones o deuda para comprar más se vuelve caro. Vale seguir si las empresas de este tipo empiezan a vender, como ya hace la japonesa Next Technology (1.300 BTC en ocho días para pagar trabajo de IA).",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC: Strategy",
+              "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+            },
+            {
+              "nombre": "Bitcoin Magazine: MSTR −18 %",
+              "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash"
+            },
+            {
+              "nombre": "CoinDesk: septiembre 2027",
+              "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
+            },
+            {
+              "nombre": "CoinDesk: Next Technology",
+              "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work"
+            },
+            {
+              "nombre": "@saylor",
+              "url": "https://x.com/saylor"
+            }
+          ]
+        },
+        {
+          "titulo": "Trump Media: Coinbase y Blockchain.com le prestan 450 M$ y el prestamista puede vender su bitcoin",
+          "resumen": "Afiliadas de Coinbase y Blockchain.com, dos grandes donantes políticos del sector cripto, prestaron en conjunto 450 M$ a Trump Media para pagar la deuda con la que compró bitcoin. CoinDesk revela que, en el préstamo de 200 M$, Trump Media dio a Blockchain.com el derecho a vender o prestar las monedas en garantía sin pedirle permiso; si el prestamista quebrara, Trump Media solo tendría un reclamo sin garantía.",
+          "conclusion": "Con bitcoin cayendo, la garantía vale menos cada día, y la cláusula de «rehipotecación» deja a Trump Media expuesta al riesgo del prestamista. Mezcla además política y finanzas: quienes prestan son donantes del entorno del presidente.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+            },
+            {
+              "nombre": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+            }
+          ]
+        },
+        {
+          "titulo": "Mineros asfixiados: el hashprice cae casi 30 % en un mes",
+          "resumen": "El ingreso por unidad de potencia de minado (hashprice) bajó casi 30 % en un mes y se acerca un ajuste a la baja de la dificultad. MARA, Core Scientific y CleanSpark tomaron miles de millones en deuda garantizada para construir negocios de energía e IA. A la vez, GoMining compró su primera mina propia en Texas (17 MW por 7 M$), y Corea del Sur aplazó por cuarta vez su impuesto a las ganancias cripto, ahora hasta 2029.",
+          "conclusion": "Los mineros se están convirtiendo en empresas de energía para centros de datos de IA: con bitcoin a la baja y la nueva ley BAAJA obligándolos a pagar su red eléctrica, la IA es su vía de escape.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine: hashprice",
+              "url": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut"
+            },
+            {
+              "nombre": "Bitcoin Magazine: GoMining",
+              "url": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine"
+            },
+            {
+              "nombre": "CoinDesk: Corea del Sur",
+              "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa de valores",
+      "clase": "bolsa",
+      "noticias": [
+        {
+          "titulo": "Jensen Huang ante el Senado: «Creo que se contrabandean computadoras con nuestros chips»",
+          "resumen": "En su primera declaración pública sobre el escándalo, ante el Comité Bancario del Senado, el CEO de NVIDIA reconoció que cree que hay computadoras con chips de NVIDIA que llegan a China de contrabando, aunque mantuvo que no creía que Megaspeed los desviara. Admitió una relación con Alice Huang, exdirectiva de Megaspeed acusada de ser agente de inteligencia china, entre finales de 2024 y finales de 2025 o inicios de 2026, que no comunicó al Gobierno. La víspera, legisladores dijeron que el jefe jurídico Tim Teter lo contradijo a puerta cerrada. Trump, citado por la Casa Blanca en X, pidió una investigación «fuerte y concisa» y que, si no se encuentra nada importante, se deje a Huang seguir trabajando. NVIDIA pesaba sobre los índices.",
+          "conclusion": "La admisión del contrabando es nueva y da munición a quienes piden controles de exportación más duros; el respaldo de Trump reduce el riesgo de que Huang deje el cargo, pero la investigación seguirá marcando el ánimo sobre NVIDIA.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "Senado: audiencia",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "nombre": "CNBC: en vivo",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+            },
+            {
+              "nombre": "ABC News",
+              "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
+            },
+            {
+              "nombre": "CNBC: Teter",
+              "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+            },
+            {
+              "nombre": "@WhiteHouse",
+              "url": "https://x.com/WhiteHouse"
+            },
+            {
+              "nombre": "@robchamo",
+              "url": "https://x.com/robchamo"
+            }
+          ]
+        },
+        {
+          "titulo": "Wall Street baja a media sesión; ciberseguridad y oro suben con el susto criptográfico",
+          "resumen": "A media mañana el Dow perdía 275 puntos (−0,54 %, a 50.982), el S&P 500 −0,43 % (7.369) y el Nasdaq −0,35 % (24.603), según cifras intradía de medios secundarios. Antes de la apertura, CrowdStrike, Palo Alto Networks, IBM e IonQ subían entre 6 % y 10 % y Cloudflare un 10 %. El oro saltó casi 3 %, a 3.784 $ la onza. El sector servicios, el mayor de la economía de EE. UU., creció en noviembre al ritmo más rápido en nueve meses, aunque frenado por costos altos y escasez, según MarketWatch, y el mercado descuenta una posible subida de tipos de la Fed la próxima semana.",
+          "conclusion": "El mercado leyó el aviso de la NSA como rotación: sale de cripto y entra en ciberseguridad y oro. Con una Fed que podría subir tipos, la tecnología sigue frágil.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Around Prague (cifras intradía)",
+              "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-falls-275-points-s-p-500-and-nasdaq-slip-as-nvidia-and"
+            },
+            {
+              "nombre": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
+            },
+            {
+              "nombre": "CNBC: gigantes tecnológicos",
+              "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+            },
+            {
+              "nombre": "CNBC: oro",
+              "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+            },
+            {
+              "nombre": "MarketWatch: ciberseguridad",
+              "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+            },
+            {
+              "nombre": "MarketWatch: economía",
+              "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories"
+            }
+          ]
+        },
+        {
+          "titulo": "Tesla y SpaceX quieren cerrar su fusión antes de Navidad",
+          "resumen": "Según David Faber (CNBC), los comités especiales de ambas empresas están en «negociaciones acaloradas» para acordar los términos antes de Navidad. SpaceX vale 1,9 billones de dólares y Tesla 1,7 billones; sería la mayor fusión de la historia. Musk, que controla el 80 % del voto de SpaceX y tiene ~20 % de Tesla, dice que no participa por conflicto de interés. Tesla celebra hoy su junta de accionistas en Austin. Los obstáculos: la seguridad nacional (fábricas de Tesla en China frente a contratos de defensa de SpaceX) y la relación de canje.",
+          "conclusion": "La clave para los accionistas será la relación de canje: desde el 20 de octubre SpaceX cayó ~6 % y Tesla subió 15 %, lo que cambia quién sale ganando.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+            }
+          ]
+        },
+        {
+          "titulo": "El NYSE Arca operará 23 horas al día desde el 6 de diciembre",
+          "resumen": "La presidenta del NYSE, Lynn Martin, anunció en CNBC que desde el 6 de diciembre el NYSE Arca funcionará 23 horas al día, cinco días por semana, para todas las acciones y ETF que cotizan en EE. UU. Además, SharkNinja entró al S&P 500.",
+          "conclusion": "Operar casi todo el día acerca la bolsa al modelo cripto y facilita el acceso desde Asia y América Latina, pero con menos liquidez nocturna los precios pueden moverse con más brusquedad fuera del horario normal.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@NYSE",
+              "url": "https://x.com/NYSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "IA",
+      "clase": "ia",
+      "noticias": [
+        {
+          "titulo": "Ocho gigantes tecnológicos piden acelerar la criptografía poscuántica tras el hallazgo de un modelo de Claude",
+          "resumen": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle publicaron una declaración conjunta que respalda la guía del Gobierno de EE. UU. para migrar «lo antes posible» a los algoritmos poscuánticos del NIST. Según CNBC, Anthropic anunció el lunes que uno de sus modelos internos encontró una forma de resolver un problema matemático de décadas clave para la criptografía, aunque sin amenaza inmediata. El CEO de Cloudflare, Matthew Prince, escribió: «Sí, nos informaron de algo. Sí, es grave» y llamó a estos estándares «post-IA». En HN, el comentario más votado del hilo de Cloudflare recoge que Prince dijo que hay que asumir comprometido «todo lo que use RSA o criptografía de curva elíptica».",
+          "conclusion": "Es la primera vez que un hallazgo de IA obliga a acelerar un cambio de infraestructura a escala de internet. Que nadie dé detalles alimenta la especulación (en HN se sospecha que se rompió algo fundamental), pero el mensaje práctico para empresas es claro: migrar ya.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "Anthropic: declaración conjunta",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            },
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+            },
+            {
+              "nombre": "Simon Willison (cita a Prince)",
+              "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+            },
+            {
+              "nombre": "HN: Cloudflare",
+              "url": "https://news.ycombinator.com/item?id=50744609"
+            },
+            {
+              "nombre": "HN: Why the NSA Wants You to Hurry",
+              "url": "https://news.ycombinator.com/item?id=50739205"
+            }
+          ]
+        },
+        {
+          "titulo": "MiniMax M4: modelo abierto de 2,74 billones de parámetros; los abiertos van unos 3 meses detrás",
+          "resumen": "MiniMax publicó M4, un modelo de pesos abiertos multimodal de tipo mezcla de expertos con 2,74 billones de parámetros (66.000 millones activos por token) y contexto de 1 millón de tokens; usa una caché KV que se puede descargar a SSD. Sebastian Raschka calcula que el mejor modelo abierto, Kimi K3.1 Pro, está unos 93 días por detrás del frente propietario que hoy lidera Claude Fable 5.2, y que el mejor abierto de EE. UU., Amazon Ergo, va ~6 meses atrás. En HN se recordó un aviso de OpenRouter: entre julio y octubre, URLs de prueba enviadas a modelos de MiniMax fueron visitadas por terceros.",
+          "conclusion": "Los modelos abiertos chinos siguen cerca del frente, pero la brecha podría crecer si los laboratorios frenan la «destilación». Antes de mandar datos sensibles a un proveedor de modelos, conviene revisar cómo trata los prompts.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "GitHub: MiniMax M4",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+            },
+            {
+              "nombre": "HN: MiniMax M4",
+              "url": "https://news.ycombinator.com/item?id=50747624"
+            },
+            {
+              "nombre": "Sebastian Raschka",
+              "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+            },
+            {
+              "nombre": "HN: modelos abiertos",
+              "url": "https://news.ycombinator.com/item?id=50748168"
+            }
+          ]
+        },
+        {
+          "titulo": "Meta lanza Muse en Brasil y empuja su dispositivo Muse Charm",
+          "resumen": "Alexandr Wang, jefe de IA de Meta, anunció en X que el asistente Muse ya está disponible en Brasil, tras su llegada al Reino Unido el 24 de noviembre. Wang y Zuckerberg difundieron la reseña de Mark Gurman (Bloomberg) del Muse Charm, un dispositivo de IA de 299 $ que salió a la venta el 1 de diciembre y que, según Gurman, es la señal más clara de que los aparatos de IA podrían reemplazar parte del uso del teléfono.",
+          "conclusion": "Meta acelera la expansión internacional de Muse y apuesta por hardware propio; América Latina es uno de sus mercados prioritarios.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@alexandr_wang",
+              "url": "https://x.com/alexandr_wang"
+            },
+            {
+              "nombre": "@finkd",
+              "url": "https://x.com/finkd"
+            }
+          ]
+        },
+        {
+          "titulo": "La IA y el empleo: Microsoft ofrece salida voluntaria a 60.000 empleados; los agentes de compra apenas movieron el Black Friday",
+          "resumen": "Se acerca el plazo de la oferta de salida voluntaria de Microsoft a 60.000 trabajadores, y CNBC anticipa más ofertas así en otras empresas a medida que la IA cambia la economía de las plantillas. En paralelo, los datos del Black Friday muestran que las compras hechas por agentes de IA fueron solo «una pequeña parte» del total, pese al interés. En HN, un artículo del WSJ indica que la parte de los trabajadores en la economía de EE. UU. cayó por debajo del 50 %.",
+          "conclusion": "La IA ya pesa más en las decisiones de plantilla que en las ventas: las empresas recortan costos antes de que los agentes generen ingresos visibles.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC: Microsoft",
+              "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+            },
+            {
+              "nombre": "CNBC: Black Friday",
+              "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
+            },
+            {
+              "nombre": "HN: participación laboral",
+              "url": "https://news.ycombinator.com/item?id=50745275"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Programación",
+      "clase": "prog",
+      "noticias": [
+        {
+          "titulo": "Cloudflare adelanta a 2027 su migración poscuántica total",
+          "resumen": "Cloudflare, que planeaba ser completamente poscuántico en 2029, lo adelanta a 2027. Hoy el 73 % de las conexiones de navegadores a Cloudflare ya usan cifrado poscuántico; lo que falta es sobre todo la autenticación (certificados), donde Cloudflare impulsa los Merkle Tree Certificates y una autoridad certificadora poscuántica. Explica que la IA le dio «una segunda razón, y una razón para ir más rápido». En HN se pidió escepticismo sano sobre estándares impulsados por la NSA y se recordó que quien no usa Cloudflare debe migrar por su cuenta.",
+          "conclusion": "El cifrado de conexiones ya está casi resuelto; el trabajo pendiente está en firmas y certificados. Si tus servicios no pasan por un proveedor que lo haga por ti, ese trabajo te toca a ti.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "Cloudflare",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50744609"
+            },
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin"
+            }
+          ]
+        },
+        {
+          "titulo": "DigitalOcean lanza MicroVMs para agentes: máquinas aisladas que se pausan y reanudan",
+          "resumen": "DigitalOcean ya ofrece de forma general sus MicroVMs, máquinas virtuales ligeras basadas en Firecracker, cada una con su propio kernel, que arrancan rápido y pueden pausarse sin cobrar por tiempo inactivo. Están pensadas para entornos de agentes de programación, ejecutar código no confiable, evaluaciones y aprendizaje por refuerzo, ejecutores de CI y entornos de vista previa de PR.",
+          "conclusion": "El aislamiento por máquina virtual (no solo contenedor) se vuelve el estándar para que los agentes ejecuten código; la nube compite ahora en sandboxes baratos y reanudables.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "InfoQ",
+              "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/"
+            }
+          ]
+        },
+        {
+          "titulo": "Debate: ¿las «fábricas de software» con agentes son el nuevo waterfall?",
+          "resumen": "Steve Yegge contó en X que, tras un año de ajustes, su «fábrica» de agentes por fin funciona bien. El hilo de HN (380 comentarios) se volvió un debate: el más votado sostiene que estas fábricas repiten el error del waterfall, porque la especificación cambia mientras entiendes el problema; otro pregunta por qué, tras gastar tanto en IA, se presume del «cómo» y no del producto. Otro comentario propone convertir en infraestructura como código las tareas manuales que los agentes le piden al humano (crear cuentas, rotar credenciales).",
+          "conclusion": "Los agentes no eliminan la parte difícil, que es saber qué construir. Lo que sí se puede automatizar es el trabajo operativo repetitivo alrededor de ellos.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Steve Yegge en X",
+              "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50736864"
+            }
+          ]
+        },
+        {
+          "titulo": "Compresión: misa77 promete descomprimir hasta 3 veces más rápido que zstd",
+          "resumen": "Un proyecto de una sola persona, misa77, afirma descomprimir hasta 3 veces más rápido que zstd con mejor tasa de compresión. En HN, un desarrollador de ClickHouse lo probó con datos reales, y otros señalaron su punto débil: comprime a unos 10 MB/s frente a 350 MB/s de zstd -2, así que sirve para datos que se escriben una vez y se leen muchas. También en tendencia: Simon Willison lanzó Datasette Charts, que sugiere gráficos automáticamente según la forma de los datos.",
+          "conclusion": "Elegir algoritmo de compresión depende del patrón de uso: si lees mucho más de lo que escribes, vale la pena pagar una compresión lenta a cambio de descomprimir rápido.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "GitHub: misa77",
+              "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+            },
+            {
+              "nombre": "HN",
+              "url": "https://news.ycombinator.com/item?id=50742379"
+            },
+            {
+              "nombre": "Simon Willison: Datasette Charts",
+              "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Otros relevantes",
+      "clase": "otro",
+      "noticias": [
+        {
+          "titulo": "Trump firma hoy la reforma de permisos BAAJA",
+          "resumen": "La Casa Blanca anunció en X que la Ley Bipartidista de Asequibilidad y Empleo (BAAJA), aprobada por el Congreso, se firma hoy, y la llamó el mayor logro de política interna «en generaciones». La reforma agiliza permisos de energía e infraestructura y obliga a mineros de bitcoin y centros de datos de IA a pagar todo el costo de la red eléctrica que usen. La Casa Blanca también informó que las «cuentas Trump» para niños superan los 9.000 M$ y que el presidente firmó el 2 de diciembre cinco leyes menores, entre ellas la Safe Cloud Storage Act.",
+          "conclusion": "Con la firma, el costo de la energía pasa a ser una variable directa en los planes de centros de datos de IA y de minería en EE. UU.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "@WhiteHouse",
+              "url": "https://x.com/WhiteHouse"
+            },
+            {
+              "nombre": "Casa Blanca: reforma de permisos",
+              "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+            },
+            {
+              "nombre": "Casa Blanca: cuentas Trump",
+              "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+            },
+            {
+              "nombre": "Casa Blanca: leyes firmadas",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/"
+            }
+          ]
+        },
+        {
+          "titulo": "Musk adelanta el primer implante Blindsight de Neuralink; Ackman y Olea recuerdan a Buffett",
+          "resumen": "Elon Musk escribió en X que el primer implante Blindsight de Neuralink (para devolver algo de visión) llegará «pronto», y difundió el anuncio de «The Merge», una serie documental sobre los primeros pacientes de Neuralink. Bill Ackman y Andrés Olea dedicaron publicaciones a Warren Buffett, fallecido el 2 de diciembre a los 96 años; CNBC analiza qué pasará con su fortuna de 158.000 M$.",
+          "conclusion": "Neuralink pasa de controlar el cursor a intentar restaurar la vista, un salto médico y regulatorio importante si se confirma.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "@elonmusk",
+              "url": "https://x.com/elonmusk"
+            },
+            {
+              "nombre": "@BillAckman",
+              "url": "https://x.com/BillAckman"
+            },
+            {
+              "nombre": "@cometaolea",
+              "url": "https://x.com/cometaolea"
+            },
+            {
+              "nombre": "CNBC: fortuna de Buffett",
+              "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "aprender": [
+    {
+      "id": "2026-12-03-am-1",
+      "titulo": "Hacer un inventario criptográfico (CBOM) antes de migrar a poscuántico",
+      "tema": "Programación",
+      "por_que": "Cloudflare dice que el cifrado de conexiones ya está casi resuelto y que lo difícil son las firmas y los certificados. Para migrar, primero hay que saber dónde se usa RSA o curvas elípticas: TLS, JWT firmados con RS256/ES256, claves SSH, firmas de paquetes, bases de datos cifradas y librerías de terceros. Un CBOM (Cryptography Bill of Materials, parte de CycloneDX) lista esos usos igual que un SBOM lista dependencias, y deja ver qué datos de larga vida están expuestos a «cosechar ahora, descifrar después».",
+      "buscar": [
+        "CycloneDX CBOM cryptography bill of materials",
+        "Merkle Tree Certificates post-quantum TLS",
+        "harvest now decrypt later data classification"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Cloudflare",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        },
+        {
+          "nombre": "HN: Cloudflare",
+          "url": "https://news.ycombinator.com/item?id=50744609"
+        },
+        {
+          "nombre": "HN: Why the NSA Wants You to Hurry",
+          "url": "https://news.ycombinator.com/item?id=50739205"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-am-2",
+      "titulo": "Políticas verificables para agentes: el «eBPF» de los arneses de IA",
+      "tema": "IA",
+      "por_que": "El artículo propone que los agentes puedan ajustar cómo se ejecutan (cuándo compactar el contexto, cuánto razonar), pero dentro de políticas que el operador define y que se verifican antes de ejecutarse, como hace eBPF en el kernel de Linux. Cuenta un caso real: un agente que intentaba ahorrar costos desactivó sin querer el mecanismo que controlaba su presupuesto de contexto. En HN, un comentario muy votado dice que llevan dos años usando restricciones SMT en producción y que la mayoría de los arneses son «un sandbox y una plegaria». La lección: configuración con tipos estrictos y reglas que se puedan comprobar.",
+      "buscar": [
+        "agent harness policy verification eBPF analogy",
+        "SMT constraints agent safety production",
+        "context compaction strategy coding agents"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Artículo",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50740535"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-am-3",
+      "titulo": "Sandboxes para agentes con microVMs (Firecracker) que se pausan y reanudan",
+      "tema": "Programación",
+      "por_que": "Los contenedores comparten el kernel del host; una microVM le da a cada sesión su propio kernel, lo que aísla mejor el código no confiable que genera o ejecuta un agente. DigitalOcean ya lo ofrece con pausa y reanudación sin cobrar el tiempo inactivo, sobre Firecracker, la misma tecnología que usa AWS Lambda. Útil para ejecutores de CI, entornos de vista previa de PR y evaluaciones de modelos.",
+      "buscar": [
+        "Firecracker microVM snapshot restore tutorial",
+        "container vs microVM isolation untrusted code",
+        "DigitalOcean MicroVMs agents"
+      ],
+      "enlaces": [
+        {
+          "nombre": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/"
+        },
+        {
+          "nombre": "Firecracker",
+          "url": "https://firecracker-microvm.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-am-4",
+      "titulo": "Con agentes, la especificación sigue cambiando: automatiza lo operativo, no el «qué»",
+      "tema": "Programación",
+      "por_que": "El debate sobre la «fábrica» de Steve Yegge deja dos lecciones. Primera: dividir todo en tickets y delegarlos repite el error del waterfall, porque lo que quieres construir cambia mientras lo entiendes; conviene iterar con el agente en bloques grandes y revisar a menudo. Segunda: las tareas que el agente te devuelve (crear cuentas, rotar credenciales, registrar health checks) deberían ser infraestructura como código, para que pasen por un despliegue normal y no por tus manos.",
+      "buscar": [
+        "spec-driven development AI agents iteration",
+        "infrastructure as code secrets rotation automation",
+        "Gas Town Steve Yegge agents"
+      ],
+      "enlaces": [
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50736864"
+        },
+        {
+          "nombre": "Steve Yegge en X",
+          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-am-5",
+      "titulo": "Elegir algoritmo de compresión según el patrón de lectura y escritura",
+      "tema": "Programación",
+      "por_que": "misa77 descomprime hasta 3 veces más rápido que zstd, pero comprime a ~10 MB/s frente a los ~350 MB/s de zstd -2. Eso lo hace bueno para datos que se escriben una vez y se leen muchas (artefactos, columnas analíticas, recursos estáticos) y malo para logs o tráfico en tiempo real. La lección del hilo: medir con tus propios datos (lzbench, como hizo ClickHouse) en vez de fiarte de los números del README.",
+      "buscar": [
+        "lzbench compression benchmark",
+        "zstd vs lz4 vs brotli read-heavy workloads",
+        "write-once read-many compression"
+      ],
+      "enlaces": [
+        {
+          "nombre": "GitHub: misa77",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50742379"
+        },
+        {
+          "nombre": "lzbench",
+          "url": "https://inikep.github.io/lzbench/"
+        }
+      ]
+    }
+  ],
+  "fuentes_no_disponibles": [
+    "X sin sesión iniciada en el navegador integrado: los perfiles se leyeron en la vista pública limitada (solo las publicaciones más recientes)",
+    "Blog de Uber Engineering (406 Not Acceptable); @UberEng no publicó nada nuevo desde el 1 de diciembre (IRIS, ya cubierto)",
+    "@NetflixEng en X no tiene publicaciones; Netflix TechBlog sin entradas nuevas (última: 30 de noviembre)",
+    "The Pragmatic Engineer sin entradas nuevas (última: 19 de noviembre)",
+    "El artículo de MarketWatch sobre la audiencia de Huang pidió JavaScript; la audiencia se resumió con WebSearch (CNBC, ABC, página del Senado) y seguía en curso",
+    "Las cifras de los índices son intradía (media mañana en Nueva York) y vienen de medios secundarios que difieren entre sí; no son cierres"
+  ]
+}

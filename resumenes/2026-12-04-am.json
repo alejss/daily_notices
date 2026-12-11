@@ -1,0 +1,452 @@
+{
+  "fecha": "2026-12-04 08:08 (Guatemala)",
+  "titulares": [
+    "El empleo de EE. UU. sorprende a la baja: en noviembre se perdieron 6.000 puestos (se esperaban +86.000), aunque el desempleo baja al 4 % porque se encoge la fuerza laboral; los rendimientos de los bonos caen con fuerza a cinco días de la decisión de la Fed.",
+    "Bitcoin toca 50.018 $, su mínimo en casi tres años, tras la «mayor capitulación de su historia» (4.000 M$ en pérdidas realizadas, según Glassnode); cotizaba a 51.900 $ a las 08:04 y Metaplanet abre la puerta a vender hasta el 15 % de sus BTC.",
+    "Según el WSJ, OpenAI cerró noviembre con unos 50.000 M$ de ingresos anualizados, casi un 20 % por debajo de su meta: antes de la apertura, los futuros del Nasdaq llegaron a caer 2,6 % y se hundieron neoclouds y chips (CoreWeave −7,5 %, ARM −7,3 %, NVIDIA −4 %).",
+    "Chrome dejará de confiar el 15 de marzo de 2027 en autoridades de certificación con claves ECDSA P-256; Let's Encrypt recomienda pasar a ECDSA de 384 bits y Bruce Schneier dice que una fuente fiable le confirmó que P-256 «está roto».",
+    "The New York Times: la NSA pidió a OpenAI y Anthropic pausar su investigación en criptografía; el FT añade que los hallazgos privados no comprometen RSA-2048. Trump dice que no vio «nada criminal» en el testimonio de Jensen Huang."
+  ],
+  "temas": [
+    {
+      "tema": "Bitcoin",
+      "clase": "btc",
+      "noticias": [
+        {
+          "titulo": "Bitcoin toca 50.018 $ tras la «mayor capitulación» de su historia",
+          "resumen": "Bitcoin bajó durante la madrugada hasta 50.018 $ (Coin Metrics), su nivel más bajo en casi tres años, y se recuperó hasta unos 52.413 $ a las 07:45 (hora de Guatemala) según CNBC; a las 08:04 marcaba 51.900 $ en Coinbase (−1,4 % en 24 h). Glassnode calificó el jueves como el «mayor día de capitulación» de bitcoin: los tenedores realizaron 4.000 M$ en pérdidas, por encima del récord de 3.200 M$ de junio de 2022, y hubo más de 2.700 M$ en liquidaciones en todo el mercado cripto. Los ETF al contado perdieron 715,6 M$ el jueves (IBIT 420,4 M$, FBTC 203,6 M$). Bitcoin cae alrededor de 15 % en la semana, va camino de su novena semana seguida a la baja (igualaría la racha récord de mayo de 2022) y cotiza por debajo de su «precio realizado» (~52.800 $). En X, Roberto Chamorro (@robchamo) citó a Peter Schiff, que pronostica un desplome mayor si se pierden los 49.500 $.",
+          "conclusion": "Que el precio esté por debajo del precio realizado significa que, en promedio, quien tiene bitcoin hoy está en pérdidas. Eso, sumado a las salidas de los ETF, muestra que el castigo viene más de las ventas forzadas y del miedo que de un daño técnico demostrado en la red. Los 50.000 $ son ahora la referencia psicológica, y el informe de empleo y la Fed (9 de diciembre) pueden sumar volatilidad.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+            },
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report"
+            },
+            {
+              "nombre": "Coinbase (precio 08:04)",
+              "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+            },
+            {
+              "nombre": "@robchamo",
+              "url": "https://x.com/robchamo"
+            }
+          ]
+        },
+        {
+          "titulo": "Metaplanet podría vender hasta el 15 % de sus bitcoins y abandona su meta de 100.000 BTC",
+          "resumen": "La japonesa Metaplanet, la segunda empresa cotizada con más bitcoin (44.000 BTC al 30 de septiembre), cambió el 4 de diciembre su política de capital: ahora «puede vender una parte» de sus bitcoins, por etapas, con un techo de alrededor del 15 % (unos 6.600 BTC, ~335 M$ a precios de hoy). Retiró la meta de llegar a 100.000 BTC a fines de 2026 y mantiene la de 210.000 BTC, pero sin la fecha de 2027. Dice que bitcoin seguirá siendo el 85-90 % de sus activos.",
+          "conclusion": "Es una de las primeras grandes «tesorerías de bitcoin» que contempla vender formalmente. El modelo de comprar bitcoin emitiendo acciones o deuda se tensa cuando la prima sobre el valor de sus activos (mNAV) se comprime, y una venta así añadiría oferta en un mercado ya débil.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin"
+            }
+          ]
+        },
+        {
+          "titulo": "La caída pone a prueba el préstamo de 200 M$ que Trump Media garantizó con bitcoin",
+          "resumen": "El lunes, Trump Media pidió 200 M$ a una filial de Blockchain.com y 250 M$ a una de Coinbase con bitcoin como garantía, para pagar 883,5 M$ en bonos convertibles. Según el análisis de CNBC, el préstamo de Blockchain.com se abrió con una relación préstamo/garantía del 74 % y permite liquidar la garantía sin previo aviso si llega al 87 %. El mínimo del viernes cayó dentro del rango en el que el prestamista podría vender. La acción de Trump Media (DJT) bajó 7,6 % el jueves, hasta 4,34 $.",
+          "conclusion": "Los préstamos con garantía en cripto sin llamada de margen convierten una caída del precio en ventas forzadas casi automáticas. Si varios prestatarios están en la misma situación, esas ventas pueden alimentar la propia caída.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+            }
+          ]
+        },
+        {
+          "titulo": "El debate pasa de «¿está roto?» a «¿cómo migrar?»: TD Cowen, Saylor y Musk",
+          "resumen": "El analista Lance Vitanza (TD Cowen) escribió que no hay pruebas públicas de que la criptografía de bitcoin esté rota ni de que los hallazgos que citan las agencias se refieran a bitcoin, y que el aviso «es mucho más grande que Bitcoin». El Bitcoin Security Consortium dijo que ningún resultado público muestra un ataque práctico contra secp256k1, la curva de bitcoin. Michael Saylor publicó que espera que bitcoin «elimine gradualmente las firmas vulnerables», proteja a los dueños legítimos y deje las monedas perdidas «permanentemente fuera de circulación». Elon Musk escribió que «no hay riesgo inmediato» para cuentas bancarias ni criptomonedas.",
+          "conclusion": "La frase de Saylor apunta a la discusión más delicada: qué hacer con las monedas cuya clave pública ya está expuesta y cuyos dueños no van a migrar (incluidas las de Satoshi). Congelarlas protegería la escasez, pero rompe el principio de que nadie puede tocar tus monedas. Esa decisión, más que el precio, marcará los próximos meses.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine (TD Cowen)",
+              "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken"
+            },
+            {
+              "nombre": "Bitcoin Magazine (Consortium)",
+              "url": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda"
+            },
+            {
+              "nombre": "@saylor",
+              "url": "https://x.com/saylor"
+            },
+            {
+              "nombre": "@elonmusk",
+              "url": "https://x.com/elonmusk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa de valores",
+      "clase": "bolsa",
+      "noticias": [
+        {
+          "titulo": "Sorpresa en el empleo: −6.000 puestos en noviembre y desempleo de 4 %",
+          "resumen": "La Oficina de Estadísticas Laborales (BLS) informó que en noviembre se perdieron 6.000 empleos, frente a la ganancia de 86.000 que esperaba el consenso de Dow Jones. Octubre se revisó a la baja hasta 144.000 y septiembre hasta apenas 3.000. El desempleo bajó a 4 % porque la fuerza laboral se redujo en 178.000 personas (participación de 61,8 %). Los salarios subieron 0,2 % en el mes y 3 % en el año, un poco por debajo de lo esperado. Tras el dato, los futuros quedaron mixtos y los rendimientos de los bonos del Tesoro cayeron con fuerza en casi todos los plazos.",
+          "conclusion": "Antes del dato, el mercado daba por hecha una subida de tasas de 0,25 puntos el 9 de diciembre, e incluso consideraba 0,50. Un mercado laboral que se enfría resta argumentos a una subida grande. La caída de los rendimientos indica que los inversionistas ya ajustan esa expectativa.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+            },
+            {
+              "nombre": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a"
+            }
+          ]
+        },
+        {
+          "titulo": "WSJ: OpenAI se queda 20 % por debajo de su meta de ingresos, y caen neoclouds y chips",
+          "resumen": "Según The Wall Street Journal, OpenAI terminó noviembre con unos 50.000 M$ de ingresos anualizados, casi lo mismo que a fines de septiembre y casi 20 % menos que su meta interna del cuarto trimestre, tras un lanzamiento poco brillante de GPT-6.2. Antes de la apertura, los futuros del Nasdaq llegaron a bajar 2,6 % y los del S&P 500, 1,3 %; CoreWeave caía 7,5 %, Nebius 7 %, Iren 6 %, ARM 7,3 %, AMD 5,7 % y NVIDIA 4 %. El FT ya había informado el martes que OpenAI redujo su ronda a 20.000 M$ con una valoración de 1,25 billones de dólares. En Hacker News (299 puntos), varios comentarios dicen que se está cerrando la ventana de crédito para toda la construcción de infraestructura de IA, no solo para OpenAI.",
+          "conclusion": "El mercado empieza a exigir ingresos y no solo promesas: si el mayor cliente de la cadena de IA crece menos, sufren primero quienes dependen de su gasto (neoclouds endeudadas y fabricantes de chips). Esto también complica una posible salida a bolsa de OpenAI en 2027, mientras Anthropic cerró el jueves en 121,04 $.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+            },
+            {
+              "nombre": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a"
+            },
+            {
+              "nombre": "Futurism",
+              "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+            },
+            {
+              "nombre": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50756365"
+            }
+          ]
+        },
+        {
+          "titulo": "Trump defiende a Huang: «No vi nada criminal»; un senador republicano lo ve «demasiado cercano» a China",
+          "resumen": "Antes de viajar a Arizona para visitar una fábrica de TSMC, Trump dijo que vio el testimonio de Jensen Huang en el Senado, que no encontró «nada criminal» y que quiere que el Congreso termine las audiencias para que el CEO «vuelva a trabajar». «No quiero perder a Babe Ruth», añadió, y afirmó que Huang «ciertamente» debe seguir como CEO. El senador republicano Kevin Cramer dijo a CNBC que Huang minimizó los riesgos de hacer negocios en China. El secretario de Comercio, Howard Lutnick, declarará bajo juramento ante el Comité Bancario del Senado el 17 de diciembre. En Hacker News, el hilo sobre la audiencia acumula 768 comentarios.",
+          "conclusion": "El respaldo de la Casa Blanca reduce el riesgo de que Huang deje el cargo, pero no frena las investigaciones del Congreso sobre el desvío de chips. Para NVIDIA, la presión política seguirá al menos hasta la audiencia de Lutnick, sumada ahora a las dudas por el gasto de OpenAI.",
+          "actualizacion": true,
+          "fuentes": [
+            {
+              "nombre": "CNBC (Trump)",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+            },
+            {
+              "nombre": "CNBC (Cramer)",
+              "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+            },
+            {
+              "nombre": "CNBC (qué sigue)",
+              "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+            },
+            {
+              "nombre": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50753804"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "IA",
+      "clase": "ia",
+      "noticias": [
+        {
+          "titulo": "La NSA pidió a OpenAI y Anthropic pausar su investigación en criptografía",
+          "resumen": "The New York Times informó que en las últimas semanas la NSA pidió a OpenAI y Anthropic que pausaran su investigación en criptografía y que cualquier trabajo futuro quedara en un equipo pequeño coordinado con la agencia. The Information ya había contado que OpenAI aisló internamente esa investigación. Según el Financial Times, lo que motivó el aviso de la NSA fueron hallazgos privados de ambas empresas (no los artículos publicados por Anthropic), y no comprometen RSA-2048. Ollie Whitehouse, director técnico del Centro Nacional de Ciberseguridad británico (NCSC), dijo al FT que «ha habido un descubrimiento, es nuevo y es válido», que afecta a «otros algoritmos en uso», pero que no es una amenaza inmediata. Bruce Schneier comentó que la pausa ayudará «unos meses, hasta que los modelos abiertos alcancen esas capacidades».",
+          "conclusion": "Es un precedente: un gobierno pide a laboratorios privados restringir una línea de investigación porque sus modelos se acercan a capacidades de seguridad nacional. Si Schneier tiene razón, la pausa solo compra tiempo, y la migración de algoritmos sigue siendo la única defensa duradera.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Bitcoin Magazine (NYT y FT)",
+              "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research"
+            },
+            {
+              "nombre": "Schneier on Security",
+              "url": "https://www.schneier.com/blog/archives/2026/12/"
+            },
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+            }
+          ]
+        },
+        {
+          "titulo": "Qwen4-35B-A3B: modelo abierto multimodal con solo 3.000 millones de parámetros activos",
+          "resumen": "Alibaba publicó Qwen4-35B-A3B, un modelo Mixture-of-Experts de 35.000 millones de parámetros, de los que solo 3.000 millones trabajan en cada token. Acepta imágenes y video. Según la ficha y Artificial Analysis, obtiene 61,8 en DeepSWE, 86,9 en GPQA Diamond y 25 en el índice de inteligencia de AA (Mistral Large 4: 26; Qwen3.8-Flash-Next: 28). En Hacker News (812 puntos) explican que usa «Engram» para guardar parte de los pesos en SSD o RAM en lugar de la VRAM. Simon Willison lo corre cuantizado (~36 GB) a unos 84 tokens por segundo en un MacBook Pro M5. Otros usuarios dicen que en tareas largas sigue peor las instrucciones que Qwen3.8-Flash-Next.",
+          "conclusion": "Los modelos medianos que corren en una laptop de gama alta siguen mejorando, lo que importa para trabajar sin conexión o sin enviar datos a terceros. El debate en los comentarios recuerda que los benchmarks no reemplazan probar el modelo con tus propias tareas.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Hugging Face",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            },
+            {
+              "nombre": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+            },
+            {
+              "nombre": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50755448"
+            }
+          ]
+        },
+        {
+          "titulo": "AWS Greenlight: políticas para agentes, verificadas formalmente y aplicadas fuera del modelo",
+          "resumen": "AWS lanzó en vista previa Greenlight, un servicio que redacta reglas para las herramientas que usa un agente de IA a partir de procedimientos, normativas y registros de ejecuciones, las revisa con razonamiento automatizado para encontrar huecos y conflictos, y las aplica fuera del agente (en Amazon Bedrock AgentCore Gateway o en una Strands Box). Nada se activa hasta que una persona aprueba las políticas, y se puede empezar en modo solo registro. Está disponible como extensión para Kiro, Claude Code y Codex. El ejemplo de AWS es una regla como «rechazar cualquier reembolso de más de 500 $», que ya no depende de un prompt que el modelo podría ignorar.",
+          "conclusion": "Confirma una tendencia: los límites duros de los agentes se sacan del prompt y se ponen en una capa determinista que se puede auditar. Es el mismo principio de autorización que ya se usa en APIs, aplicado a las llamadas a herramientas.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "InfoQ",
+              "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Programación",
+      "clase": "prog",
+      "noticias": [
+        {
+          "titulo": "Chrome dejará de confiar en CA con claves P-256; Let's Encrypt y Firefox también se mueven",
+          "resumen": "Google anunció que, a partir del 15 de marzo de 2027, Chrome dejará de confiar en autoridades de certificación (CA) con claves ECDSA P-256. Los sitios cuya cadena llegue a una de ellas verán una pantalla de advertencia completa. Google pide además migrar las claves de los servidores fuera de P-256 y activar el intercambio híbrido X25519MLKEM768, y dice que soportará Merkle Tree Certificates (MTC) a inicios de 2027. Let's Encrypt recomienda que los clientes ACME pidan por defecto ECDSA de 384 bits o RSA de 3072, y apunta a ofrecer MTC con ML-DSA en febrero de 2027. Mozilla dice que el 52 % de las conexiones TLS de Firefox ya son poscuánticas y que dará prioridad a P-384 cuando no haya opción híbrida. Schneier escribió que una fuente fiable le confirmó que P-256 «está roto», en el sentido criptográfico. En HN (357 puntos) critican que Google exija MTC para certificados poscuánticos y que el plazo de tres meses es muy corto.",
+          "conclusion": "Es la primera consecuencia concreta del aviso de la NSA para cualquier equipo que opere un sitio web: hay que revisar la cadena de certificados y la configuración TLS antes del 15 de marzo. Se ve en la sección «Para aprender».",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "Google Chrome",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+            },
+            {
+              "nombre": "Let's Encrypt",
+              "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms"
+            },
+            {
+              "nombre": "Mozilla",
+              "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+            },
+            {
+              "nombre": "Schneier on Security",
+              "url": "https://www.schneier.com/blog/archives/2026/12/"
+            },
+            {
+              "nombre": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50756729"
+            },
+            {
+              "nombre": "@elonmusk (cita de Grok sobre P-256)",
+              "url": "https://x.com/elonmusk"
+            }
+          ]
+        },
+        {
+          "titulo": "Azure HorizonDB, ya disponible: PostgreSQL con cómputo y almacenamiento separados, y funciones de IA",
+          "resumen": "Microsoft liberó Azure HorizonDB en 13 regiones, un año después de presentarlo en Ignite 2025. Es una base de datos compatible con PostgreSQL que separa cómputo y almacenamiento. Esta versión añade funciones de IA dentro de la base de datos y búsqueda híbrida (vectorial y de texto). También entra en vista previa una variante sin servidor para Fabric.",
+          "conclusion": "Los grandes proveedores convergen en el mismo diseño de Postgres (Aurora, AlloyDB, Neon y ahora HorizonDB): el almacenamiento escala aparte del cómputo y la búsqueda vectorial vive junto a los datos. Para muchos casos de búsqueda semántica ya no hace falta una base de datos vectorial separada.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "InfoQ",
+              "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/"
+            }
+          ]
+        },
+        {
+          "titulo": "CircleCI amplía sus «pruebas inteligentes» para el volumen de código que generan los agentes",
+          "resumen": "CircleCI amplió su función Smarter Testing, que elige y ordena qué pruebas correr según los cambios, para reducir el tiempo de los pipelines y el gasto en cómputo. La empresa lo justifica con el aumento de código producido por agentes de programación.",
+          "conclusion": "Si los agentes multiplican los cambios, el cuello de botella pasa a ser la integración continua. Seleccionar las pruebas según el impacto del cambio deja de ser una optimización y se vuelve necesario para no pagar el conjunto completo de pruebas en cada commit.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "InfoQ",
+              "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Otros relevantes",
+      "clase": "otro",
+      "noticias": [
+        {
+          "titulo": "Kaliningrado vuelve a ser foco de tensión entre Rusia y la OTAN",
+          "resumen": "Rusia acusó a gobiernos europeos de discutir un bloqueo y una posible anexión de Kaliningrado, su enclave militarizado entre Polonia y Lituania, y convocó a los embajadores británico y francés. La acusación se basa en la transcripción de una supuesta llamada entre el primer ministro británico Andy Burnham y Emmanuel Macron, que Londres y París califican de falsa. El secretario de Estado Marco Rubio advirtió que crece el riesgo de que la guerra en Ucrania se extienda a otros países.",
+          "conclusion": "Una transcripción supuestamente falsa basta para escalar la tensión diplomática en una de las fronteras más delicadas de la OTAN. Para los mercados, es otro factor de riesgo geopolítico que se suma a la guerra con Irán.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
+            }
+          ]
+        },
+        {
+          "titulo": "Indonesia dice haber hallado tierras raras por más de 200.000 M$",
+          "resumen": "El presidente Prabowo Subianto afirmó que en el último mes Indonesia descubrió reservas probadas de tierras raras por más de 200.000 M$, y reservas de cobre y oro por 300.000 M$ en una sola concesión. No dio la ubicación, el tamaño ni el método de valoración. También anunció planes para crear nuevos centros financieros internacionales.",
+          "conclusion": "Las tierras raras son clave para vehículos eléctricos, turbinas y defensa. Si se confirma, sería otra fuente fuera de China, pero las cifras aún no se pueden verificar.",
+          "actualizacion": false,
+          "fuentes": [
+            {
+              "nombre": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "aprender": [
+    {
+      "titulo": "Revisa tu cadena de certificados antes del 15 de marzo de 2027",
+      "tema": "Programación",
+      "por_que": "Chrome dejará de confiar en CA con claves ECDSA P-256, y Let's Encrypt recomienda pedir ECDSA de 384 bits o RSA de 3072. El trabajo concreto: listar cada dominio, ver con openssl s_client -showcerts qué algoritmo y curva usa cada certificado de la cadena (incluidos los intermedios), revisar en los registros de Transparencia de Certificados (crt.sh) qué emite tu CA y cambiar el tipo de clave por defecto en tu cliente ACME (certbot, lego, cert-manager). Para lo que viene, Let's Encrypt pide que los clientes ACME soporten perfiles, ML-DSA y certificados MTC. Y en el servidor, activa X25519MLKEM768 contra el «guardar ahora, descifrar después».",
+      "buscar": [
+        "openssl s_client showcerts check certificate chain key algorithm",
+        "certbot key-type ecdsa elliptic-curve secp384r1",
+        "ACME profiles Merkle Tree Certificates",
+        "nginx X25519MLKEM768 configuration"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Google Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "nombre": "Let's Encrypt",
+          "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms"
+        },
+        {
+          "nombre": "Mozilla",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50756729"
+        }
+      ],
+      "id": "2026-12-04-am-1"
+    },
+    {
+      "titulo": "Busca claves débiles: la lección del eMudhra con clave privada d=4",
+      "tema": "Programación",
+      "por_que": "Hanno Böck cuenta cómo varias CA intermedias de eMudhra usaban claves ECDSA P-384 con valores privados diminutos (uno era literalmente 4): fue el primer compromiso total de claves capaces de emitir certificados web de confianza. Su herramienta badkeys combina listas de claves conocidas (como las del fallo de OpenSSL en Debian), la factorización de Fermat para primos cercanos y el ataque de Wiener para exponentes RSA pequeños. Una propuesta de 2025 para detectar claves EC pequeñas habría encontrado el fallo. Según el informe del incidente, la causa fue un error en un script, procesos débiles y alertas ignoradas. Lecciones: validar automáticamente las claves que generas, no dejar que claves de prueba lleguen a producción y, como dice Böck, si puedes imaginar un fallo plausible, búscalo, porque probablemente existe.",
+      "buscar": [
+        "badkeys hanno böck",
+        "baby-step giant-step small private key ECDSA",
+        "Wiener attack small RSA private exponent",
+        "Debian OpenSSL weak keys 2008"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Blog de Hanno Böck",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50758376"
+        },
+        {
+          "nombre": "Informe del incidente (Bugzilla)",
+          "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2083449#c82"
+        }
+      ],
+      "id": "2026-12-04-am-2"
+    },
+    {
+      "titulo": "Modelo de actores: concurrencia sin estado compartido (y su costo al depurar)",
+      "tema": "Programación",
+      "por_que": "DbgOS es un sistema operativo hecho en Rust sin hilos: cada componente (teclado, red, ventanas) es un actor con su buzón, que solo se comunica por mensajes. Cada manejador debe terminar en una ventana de tiempo corta o el núcleo lo mata. Así desaparece la mayoría de los errores de concurrencia por memoria compartida. En los comentarios de HN aparecen los costos: depurar se vuelve un problema distribuido (Akka es difícil y los GenServer de Erlang/BEAM son más fáciles porque las transiciones de estado son explícitas), y hay que decidir qué pasa si un actor muere a medio escribir un archivo, lo que exige idempotencia y supervisión.",
+      "buscar": [
+        "actor model Hewitt 1973",
+        "Erlang OTP supervision tree GenServer",
+        "Rust actor framework actix tokio mailbox",
+        "let it crash philosophy"
+      ],
+      "enlaces": [
+        {
+          "nombre": "timdbg.com",
+          "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50758542"
+        }
+      ],
+      "id": "2026-12-04-am-3"
+    },
+    {
+      "titulo": "Una alerta de presupuesto no es un límite de gasto",
+      "tema": "Programación",
+      "por_que": "Un usuario de Reddit cuenta que una alerta de Vertex AI en GCP configurada para dispararse a los 20 minutos llegó 10 horas tarde y le dejó una factura de 76.000 $ (es un testimonio sin confirmar). El fondo técnico es conocido: en la mayoría de las nubes, las alertas de presupuesto solo notifican y los datos de facturación llegan con retraso. Para cortar el gasto de verdad hacen falta cuotas por API y por minuto, claves con límites de uso, proyectos separados para experimentar y una automatización que reaccione a la notificación (por ejemplo, Pub/Sub más una función que desactive la facturación). Es aún más importante con agentes que llaman a modelos en bucle.",
+      "buscar": [
+        "GCP budget Pub/Sub disable billing cloud function",
+        "Vertex AI quotas requests per minute",
+        "AWS budgets actions automatic stop",
+        "cloud cost anomaly detection"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Reddit r/googlecloud",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+        },
+        {
+          "nombre": "HN",
+          "url": "https://news.ycombinator.com/item?id=50760520"
+        }
+      ],
+      "id": "2026-12-04-am-4"
+    },
+    {
+      "titulo": "Delegar el código, no las decisiones técnicas",
+      "tema": "IA",
+      "por_que": "Dos hilos grandes de HN coinciden. En «Intellectual Debt After Generative AI» (257 puntos), el comentario más apoyado dice que está bien delegar la escritura del código, pero no las decisiones técnicas. Un revisor cuenta que rechazó su primer PR hecho con IA porque el autor no podía explicarlo, y otro propone subir primero el plan como un PR aparte. En «I quit big tech to build with AI» (698 puntos), un ingeniero mecánico construyó solo, con agentes, unas 300.000 líneas con un conjunto de pruebas del 75 % del tamaño del producto. Los modelos nuevos le dejaron obsoleto un pipeline de 89 pasos (lo redujo a 15) y el trabajo pasó a ser «una avalancha de decisiones difíciles». Práctica concreta: documento de diseño revisado antes de generar código, pruebas como especificación y un resumen del PR escrito por quien lo firma.",
+      "buscar": [
+        "design doc before implementation AI coding agents",
+        "spec-driven development tests as specification",
+        "intellectual debt Jonathan Zittrain",
+        "stacked PRs plan then implement"
+      ],
+      "enlaces": [
+        {
+          "nombre": "Noema",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+        },
+        {
+          "nombre": "HN (deuda intelectual)",
+          "url": "https://news.ycombinator.com/item?id=50757517"
+        },
+        {
+          "nombre": "drawsolve.com",
+          "url": "https://drawsolve.com/blog/building-with-ai"
+        },
+        {
+          "nombre": "HN (dejar big tech)",
+          "url": "https://news.ycombinator.com/item?id=50754860"
+        }
+      ],
+      "id": "2026-12-04-am-5"
+    }
+  ],
+  "fuentes_no_disponibles": [
+    "X no tenía sesión iniciada en el navegador integrado: se leyó la vista pública de los 11 perfiles, que puede omitir publicaciones o mostrarlas fuera de orden; @NetflixEng no tiene publicaciones. Sin novedades relevantes de @UberEng (Muttloader, ya cubierto), @NYSE (encendido del árbol y salida a bolsa de Quantum Space), @cometaolea, @alexandr_wang y @finkd (Muse Charm, ya cubierto), @BillAckman ni @WhiteHouse (BAAJA, ya cubierta)",
+    "Blog de Uber Engineering: la dirección /blog/engineering/ devolvió una página vacía, pero la versión /en-US/ sí cargó; sin entradas nuevas desde Muttloader (3 dic, ya cubierto)",
+    "Netflix TechBlog sin entradas nuevas (última: 30 de noviembre)",
+    "CoinDesk bloqueado por una verificación de navegador (Vercel); esta vez tampoco cargó su RSS",
+    "Artículos de MarketWatch: se usaron sus resúmenes RSS",
+    "Sin entradas nuevas desde la corrida anterior: blog de Cloudflare, noticias de OpenAI, sala de prensa de Anthropic y The Pragmatic Engineer; Simon Willison solo publicó el día 3 de su calendario de adviento de Datasette; whitehouse.gov solo repitió la firma de BAAJA (ya cubierta)",
+    "WebSearch no devolvió resultados de diciembre de 2026 (índice desactualizado): se usaron las fuentes primarias",
+    "La factura de 76.000 $ en GCP es un testimonio de Reddit sin confirmar"
+  ]
+}

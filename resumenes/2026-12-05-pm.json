@@ -1,0 +1,417 @@
+{
+ "fecha": "2026-12-06 01:50 (Guatemala)",
+ "titulares": [
+  "Anthropic y OpenAI confirman en una declaración conjunta que sus modelos sin publicar hallaron debilidades en parte de la criptografía de internet: dicen que «no son una amenaza inmediata», que no afectan a los estándares poscuánticos de NIST y adelantan su propia migración al primer semestre de 2027.",
+  "Bitcoin cae por debajo de 41.000 $ (40.906,74 $, mínimo desde enero de 2024 y −50 % en un mes), rebota hasta ~44.900 $ con la declaración conjunta y cotizaba a 43.745 $ a la 01:32 del domingo.",
+  "OpenSSH cambia su clave por defecto de Ed25519 a ECDSA P-384 y añade firmas compuestas ML-DSA-87 + P-384; la hipótesis más citada es que una curva de 256 bits bajaría de 128 a ~85 bits de seguridad."
+ ],
+ "temas": [
+  {
+   "tema": "IA",
+   "clase": "ia",
+   "noticias": [
+    {
+     "titulo": "Anthropic y OpenAI confirman los hallazgos criptográficos: «no son una amenaza inmediata»",
+     "actualizacion": true,
+     "resumen": "En una declaración conjunta publicada hacia las 11:21 (hora de Guatemala), Anthropic y OpenAI dicen que, al probar modelos aún no lanzados, sus investigadores encontraron por separado debilidades «en la matemática subyacente» de parte de la criptografía que protege internet. Aseguran que no afectan a los estándares poscuánticos de NIST ni tienen relación con los artículos recientes de Anthropic sobre retículos. También dicen que las reportaron al Gobierno (el aviso de la NSA del 2 de diciembre se refería a ellas) y que no publicarán métodos ni fechas. Ambas adelantan al primer semestre de 2027 la migración poscuántica de sus propios sistemas, que estaba prevista para dentro de varios años, y refuerzan las salvaguardas para que sus modelos no ayuden a crear nuevos ataques. La Casa Blanca compartió el texto, y un funcionario dijo a Axios que «las cuentas bancarias no se están vaciando». En Hacker News (950 puntos, 684 comentarios) el debate central fue el secreto: muchos piden saber qué algoritmos están afectados para poder priorizar.",
+     "conclusion": "Es la primera confirmación directa de los laboratorios y baja el tono del pánico, pero deja abierta la duda principal: qué curvas se debilitan y cuánto. Mientras no haya detalles, lo práctico sigue siendo lo que pide el Gobierno: acelerar la migración poscuántica. La discusión sobre quién decide qué se divulga de la investigación hecha con IA apenas empieza.",
+     "fuentes": [
+      {
+       "nombre": "Anthropic",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+       "nombre": "HN (950 puntos)",
+       "url": "https://news.ycombinator.com/item?id=50775641"
+      },
+      {
+       "nombre": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+      },
+      {
+       "nombre": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      }
+     ]
+    },
+    {
+     "titulo": "El escándalo de Jensen Huang pone nerviosos a los desarrolladores de modelos abiertos",
+     "actualizacion": false,
+     "resumen": "Tras las audiencias de esta semana en Washington, CNBC reporta preocupación en la comunidad de código abierto. Huang ha defendido mucho los modelos de pesos abiertos, y varios de los mejores salieron de China, entrenados con chips de NVIDIA. En la audiencia del jueves en el comité bancario del Senado, el senador Andy Kim acusó a China de hacer «destilación a escala industrial» de modelos estadounidenses; Huang respondió que «casi todas las empresas de modelos hacen alguna forma de destilación». Shuji Sado, de Open Source Group Japan, anticipa «tiempos muy difíciles» para los modelos abiertos en EE. UU. Una columna de MarketWatch describió a Huang como «gris, ordinario y humillado» ante los senadores.",
+     "conclusion": "El caso NVIDIA puede volverse un argumento para restringir los modelos abiertos o la venta de chips a China. Si tu trabajo depende de modelos abiertos (Qwen, DeepSeek y otros), esta discusión regulatoria importa tanto como los benchmarks.",
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+      },
+      {
+       "nombre": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3"
+      }
+     ]
+    },
+    {
+     "titulo": "Vuelve el debate sobre si Anthropic cumple sus propios ideales",
+     "actualizacion": false,
+     "resumen": "Un ensayo de Nate Soares (So8res) publicado en LessWrong el 19 de noviembre llegó hoy a la portada de Hacker News (310 puntos, 210 comentarios), en plena discusión sobre la declaración conjunta. Soares sostiene que los líderes de los laboratorios reconocen un riesgo considerable de que la superinteligencia destruya a la humanidad, y que quien asume la responsabilidad de construirla debe hacer todo lo posible por cambiar esas circunstancias. También critica la comunicación de Anthropic. En los comentarios hubo de todo: alguien canceló su suscripción, otros preguntaron «si no es Anthropic, ¿quién?» y varios compararon la carrera con el Proyecto Manhattan.",
+     "conclusion": "No es un hecho nuevo, pero refleja el clima: tras la salida a bolsa de Anthropic y los hallazgos criptográficos, crece el escrutinio sobre cómo equilibran los laboratorios la seguridad, el negocio y su relación con el Gobierno.",
+     "fuentes": [
+      {
+       "nombre": "LessWrong",
+       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50777628"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Bitcoin",
+   "clase": "btc",
+   "noticias": [
+    {
+     "titulo": "Bitcoin pierde los 41.000 $ y vale la mitad que hace un mes; rebota con la declaración conjunta",
+     "actualizacion": true,
+     "resumen": "Según Coin Metrics (vía CNBC), bitcoin cayó la madrugada del sábado hasta 40.906,74 $, su nivel más bajo desde enero de 2024 y cerca de 50 % por debajo del 4 de noviembre. Cuando Anthropic y OpenAI publicaron su declaración, subió de unos 43.300 $ a cerca de 44.700 $ en tres minutos y tocó ~44.900 $ hacia las 11:46 (hora de Guatemala), según Bitcoin Magazine. A la 01:32 del domingo cotizaba a 43.745 $ en Coinbase; en Kraken, el rango de 24 horas fue de 40.703 a 45.363 $. Strategy, la empresa de Michael Saylor, acumula −50 % en un mes y −21 % en la semana.",
+     "conclusion": "El mercado reacciona a cada titular sobre criptografía. La declaración frenó la caída pero no cambió la tendencia, porque no aclara si secp256k1, la curva de Bitcoin, está entre las afectadas. La volatilidad seguirá alta hasta que haya detalles técnicos o una propuesta concreta de migración.",
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+      },
+      {
+       "nombre": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+      },
+      {
+       "nombre": "Coinbase (precio)",
+       "url": "https://www.coinbase.com/price/bitcoin"
+      }
+     ]
+    },
+    {
+     "titulo": "¿Cuánto costaría atacar una clave de bitcoin? Las estimaciones van de 10 M$ a 1.000 M$",
+     "actualizacion": false,
+     "resumen": "El matemático John D. Cook resume la hipótesis más citada: un nuevo algoritmo reduciría la seguridad de una clave de curva elíptica de N bits de N/2 a N/3 bits, sin cambios para RSA. Así, una clave de 256 bits pasaría de 128 a unos 85 bits de seguridad, y romper una sola costaría entre 10 M$ y 1.000 M$ en energía según sus cálculos (unos 100 M$ como cifra central). Cook cita al investigador Justin Drake, que escribió que quien tenga menos de 10 M$ «no necesita hacer nada por ahora» y debe cuidarse de las estafas. En Hacker News, el hilo de OpenSSH derivó en si Bitcoin tendrá que bloquear las monedas antiguas cuya clave pública ya es visible.",
+     "conclusion": "Si la hipótesis es correcta, el riesgo se concentra en las direcciones con mucho saldo y clave pública visible (monedas antiguas, direcciones reutilizadas), no en las billeteras pequeñas. Ojo: es especulación sin un artículo público que la respalde. Para el usuario común, el riesgo más inmediato son las estafas que aprovechan el miedo.",
+     "fuentes": [
+      {
+       "nombre": "John D. Cook",
+       "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+      },
+      {
+       "nombre": "HN (hilo de OpenSSH)",
+       "url": "https://news.ycombinator.com/item?id=50772977"
+      }
+     ]
+    },
+    {
+     "titulo": "Saylor habla de «Déjà FUD»; Standard Chartered recorta a la mitad su previsión para 2027",
+     "actualizacion": false,
+     "resumen": "Michael Saylor respondió a la caída con un escueto «Déjà FUD». El día 4 había escrito que espera que Bitcoin elimine poco a poco las firmas vulnerables, proteja la capacidad de gastar de los dueños legítimos y deje fuera de circulación para siempre las monedas perdidas. Roberto Chamorro (@robchamo) compartió que bitcoin está en «su nivel de sobreventa más extremo de la historia», según Bitcoin Archive. En la otra punta, Standard Chartered, que ya había bajado su meta de fin de año a 60.000 $, recortó su previsión para 2027 de 200.000 $ a 100.000 $. El banco advierte que la gobernanza descentralizada dificulta coordinar la actualización, y CNBC recuerda que la última mejora de la red tardó tres años.",
+     "conclusion": "Ya no se discute si hay que migrar, sino cuánto tardará una red sin dueño y qué pasará con las monedas que nadie moverá. Esa incertidumbre sobre los plazos es lo que el mercado está descontando.",
+     "fuentes": [
+      {
+       "nombre": "@saylor",
+       "url": "https://x.com/saylor"
+      },
+      {
+       "nombre": "@robchamo",
+       "url": "https://x.com/robchamo"
+      },
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Programación",
+   "clase": "prog",
+   "noticias": [
+    {
+     "titulo": "OpenSSH cambia su clave por defecto: de Ed25519 a ECDSA P-384",
+     "actualizacion": false,
+     "resumen": "Un commit de Damien Miller del 3 de diciembre hace que `ssh-keygen` genere por defecto claves ECDSA en lugar de Ed25519, y sube su tamaño de 256 a 384 bits. El commit siguiente añade firmas compuestas ML-DSA-87 + ECDSA P-384, basadas en un borrador del IETF. En Hacker News (568 puntos, 291 comentarios) se preguntó por qué no RSA-4096 (respuesta: rendimiento) o P-521, y se recomendó probar las claves nuevas en los servidores más viejos antes de retirar las antiguas. En la misma línea, X Money anunció que ya está «preparado para lo poscuántico», con TLS 1.3, intercambio de claves X25519MLKEM768 y certificados P-384, y Elon Musk lo promovió.",
+     "conclusion": "Que OpenSSH abandone Ed25519, su opción por defecto desde 2023, es una señal fuerte de que la comunidad toma en serio el debilitamiento de las curvas de 256 bits. P-384 es un paso intermedio; el destino son las firmas híbridas poscuánticas.",
+     "fuentes": [
+      {
+       "nombre": "OpenSSH (commit)",
+       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+      },
+      {
+       "nombre": "HN (568 puntos)",
+       "url": "https://news.ycombinator.com/item?id=50772977"
+      },
+      {
+       "nombre": "@elonmusk / X Money",
+       "url": "https://x.com/elonmusk"
+      }
+     ]
+    },
+    {
+     "titulo": "«P-256 probablemente está cocinada»: lo que se sabe y lo que no",
+     "actualizacion": false,
+     "resumen": "El autor del blog int08h (241 puntos en HN) reconstruye la semana: el aviso de la NSA del 2 de diciembre, Matthew Prince (Cloudflare) sugiriendo que los estándares poscuánticos quizá deberían llamarse «post-IA», y Bruce Schneier contando que una fuente fiable le dijo que P-256 «fue roto», en el sentido criptográfico y no en el práctico. Su conclusión: no hay un artículo público, pero el consenso es que P-256 ofrece bastante menos de 128 bits de seguridad, y no se sabe si el problema alcanza a otras construcciones con curvas como FROST, VRF o las firmas BLS. Un comentario muy votado en HN lo resumió así: las curvas comunes (P-256, Curve25519) quedarían al nivel de RSA-1024, que se cree al alcance de un Estado aunque nunca se ha roto en público.",
+     "conclusion": "Para los equipos de software, la propia incertidumbre es el mensaje: hay que saber dónde se usan curvas elípticas (TLS, JWT con ES256, firmas de paquetes, SSH, billeteras) y poder cambiar de algoritmo sin reescribir los sistemas.",
+     "fuentes": [
+      {
+       "nombre": "int08h",
+       "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50775795"
+      },
+      {
+       "nombre": "HN (declaración conjunta)",
+       "url": "https://news.ycombinator.com/item?id=50775641"
+      }
+     ]
+    },
+    {
+     "titulo": "ESLint explica por qué no se reescribirá en Rust",
+     "actualizacion": false,
+     "resumen": "El equipo de ESLint respondió en GitHub a una pregunta recurrente (243 puntos y 220 comentarios en HN). El proyecto no tiene mantenedores de tiempo completo: los más activos le dedican unas 10 horas por semana. Una reescritura sería enorme incluso con IA y se sumaría al mantenimiento diario, y el equipo domina JavaScript y TypeScript, no Rust. En HN, un usuario contó que pasar a oxlint (escrito en Rust) les ahorró unas 150 horas de cómputo por semana en CI; otros defendieron que escribir la herramienta en el mismo lenguaje que analiza facilita el ecosistema de plugins.",
+     "conclusion": "Es un buen caso de decisión técnica honesta: la velocidad importa, pero la capacidad del equipo y el ecosistema pesan más. Muchos equipos combinan herramientas: oxlint para las reglas comunes y rápidas, ESLint para las reglas a medida.",
+     "fuentes": [
+      {
+       "nombre": "GitHub (ESLint)",
+       "url": "https://github.com/eslint/eslint/discussions/21626"
+      },
+      {
+       "nombre": "HN",
+       "url": "https://news.ycombinator.com/item?id=50773224"
+      }
+     ]
+    },
+    {
+     "titulo": "Cloudflare adopta QuePaxa, un consenso sin líder, y Google libera ABFS",
+     "actualizacion": false,
+     "resumen": "InfoQ reporta que Cloudflare introdujo QuePaxa, un algoritmo de consenso que no depende de un líder estable: los nodos siguen avanzando aunque el líder falle, lo que puede reducir las demoras de los esquemas con líder, como Raft o Multi-Paxos. Google publicó en GitHub ABFS (Another Build File Service), creado para acelerar las compilaciones de Android. Reduce los tiempos de checkout y de compilación en repositorios Git muy grandes, y se está extendiendo para funcionar con Bazel.",
+     "conclusion": "Son dos piezas de infraestructura a gran escala que se vuelven accesibles. El consenso sin líder interesa a quien opera sistemas distribuidos sensibles a la latencia de cola. ABFS ataca un problema que crece con el tamaño de los monorepos y el volumen de código.",
+     "fuentes": [
+      {
+       "nombre": "InfoQ (QuePaxa)",
+       "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/"
+      },
+      {
+       "nombre": "InfoQ (ABFS)",
+       "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Bolsa de valores",
+   "clase": "bolsa",
+   "noticias": [
+    {
+     "titulo": "Semana de la Fed: el mercado da casi por hecha un alza el miércoles 9",
+     "actualizacion": false,
+     "resumen": "La última reunión del año de la Reserva Federal termina el miércoles 9: la decisión se anuncia a las 13:00 (hora de Guatemala) junto con las proyecciones económicas actualizadas, y el IPC de noviembre sale el jueves 10 a las 7:30. Según CME FedWatch (vía CBS y Fox Business), el viernes la probabilidad de un alza de un cuarto de punto desde el rango actual de 3,75-4 % era de 92 a 97 %. Eso pese a que el empleo de noviembre (−6.000 puestos) siembra dudas sobre cuántas alzas más habrá en 2027. Trump dijo el viernes que la Fed debe «cambiar su forma de pensar» y bajar las tasas. Reuters señala que el S&P 500 cerró ~7 % por debajo de su récord del 6 de octubre, aunque sube ~7 % en el año; el Dow terminó la semana casi plano (−0,03 %, en 50.760,79). El sábado no hubo sesión.",
+     "conclusion": "El alza ya está descontada; lo que importa es el mensaje sobre 2027. Un tono duro podría reavivar la volatilidad de las acciones de IA, que ya cargan con NVIDIA y con las dudas sobre los ingresos de OpenAI. El dato de inflación del día siguiente completará la lectura.",
+     "fuentes": [
+      {
+       "nombre": "Reuters (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+      },
+      {
+       "nombre": "FinanceFeeds",
+       "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/"
+      }
+     ]
+    },
+    {
+     "titulo": "NVIDIA tiene hasta el 9 de diciembre para su 10-Q; la ciberseguridad sigue al alza",
+     "actualizacion": true,
+     "resumen": "NVIDIA dijo a la SEC que presentará su informe trimestral a más tardar el 9 de diciembre, el mismo día de la Fed, tras revelar «debilidades materiales» en su control interno; la acción cayó 7,8 % el viernes. CNBC resumió la semana así: las acciones de ciberseguridad siguieron subiendo (empujadas por la carrera poscuántica), NVIDIA recibió otra ronda de golpes y Salesforce no convenció. Broadcom y Adobe también reportan resultados esta semana.",
+     "conclusion": "El 10-Q es la prueba inmediata. Si llega a tiempo y sin sorpresas contables, podría aliviar parte de la presión; un nuevo retraso aumentaría la desconfianza en el líder del sector justo cuando el mercado cuestiona el gasto en IA.",
+     "fuentes": [
+      {
+       "nombre": "CNBC Investing Club",
+       "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+      },
+      {
+       "nombre": "CNBC (10-Q)",
+       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+      },
+      {
+       "nombre": "FourWeekMBA",
+       "url": "https://fourweekmba.com/ai-week-ahead-fed-broadcom-adobe-and-nvidias-10-q-on-wed/"
+      }
+     ]
+    },
+    {
+     "titulo": "Trump pone la primera piedra de la ampliación de TSMC en Arizona",
+     "actualizacion": true,
+     "resumen": "El presidente encabezó el inicio de obras de la expansión de TSMC Arizona. La Casa Blanca habla de una inversión récord de 365.000 M$, «la mayor inversión extranjera directa de la historia de EE. UU.», y de más de 100.000 empleos directos, incluidos 43.000 en construcción. La cifra supera los 265.000 M$ reportados el viernes, y el comunicado no explica la diferencia.",
+     "conclusion": "Refuerza la apuesta por fabricar chips avanzados en EE. UU., aunque el efecto en la oferta tardará años. Conviene tomar con cautela la cifra oficial hasta que TSMC confirme el monto.",
+     "fuentes": [
+      {
+       "nombre": "Casa Blanca",
+       "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/"
+      },
+      {
+       "nombre": "@WhiteHouse",
+       "url": "https://x.com/WhiteHouse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tema": "Otros relevantes",
+   "clase": "otro",
+   "noticias": [
+    {
+     "titulo": "Nidal Hasan, autor de la masacre de Fort Hood, es ejecutado por fusilamiento",
+     "actualizacion": false,
+     "resumen": "El Ejército de EE. UU. ejecutó por fusilamiento al exmayor Nidal Hasan el sábado a las 13:00 (hora de Guatemala) en Fort Hood, Texas, donde mató a 13 personas en 2009; la Corte Suprema negó su pedido de aplazamiento. La Casa Blanca lo llamó «uno de los asesinos más malvados de los tiempos modernos» y difundió un mensaje de Trump: EE. UU. «nunca será refugio para terroristas».",
+     "conclusion": "Cierra un caso de 17 años, y la Casa Blanca lo usa para reforzar su mensaje de mano dura contra el terrorismo. No tiene impacto en los mercados.",
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+      },
+      {
+       "nombre": "@WhiteHouse",
+       "url": "https://x.com/WhiteHouse"
+      }
+     ]
+    },
+    {
+     "titulo": "Qatar: la interrupción en Ormuz ya le cuesta «miles de millones»",
+     "actualizacion": false,
+     "resumen": "El ministro de Energía de Qatar, que también dirige QatarEnergy, dijo a CNBC que la interrupción en el estrecho de Ormuz le ha costado al país «miles y miles de millones de dólares». Además, retrasa ampliaciones clave porque no se puede enviar equipo a través del estrecho.",
+     "conclusion": "Recuerda que el riesgo energético sigue presente: más presión sobre el gas natural licuado podría alimentar la inflación que la Fed intenta contener.",
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aprender": [
+  {
+   "id": "2026-12-05-pm-1",
+   "titulo": "Rotar claves SSH sin quedarte fuera (y por qué conviene usar certificados SSH)",
+   "tema": "Programación",
+   "por_que": "OpenSSH acaba de cambiar su clave por defecto a ECDSA P-384 y vienen más cambios (firmas compuestas ML-DSA-87 + P-384). El consejo más práctico del hilo de HN: respalda tus claves, genera la nueva y agrégala a `authorized_keys` junto a la vieja. Luego pruébala en el servidor más antiguo de cada distribución, y solo entonces retira la anterior. Lo ideal es que un sistema de gestión de configuración sepa a quién pertenece cada clave pública, identificándola por la clave y no por el comentario. Otro comentario propone aprovechar para pasar a certificados SSH: una autoridad (CA) firma las claves con fecha de caducidad y los servidores confían en la CA (`TrustedUserCAKeys`). Así, una rotación futura no obliga a editar cada `authorized_keys`.",
+   "buscar": [
+    "ssh-keygen -s certificate authority TrustedUserCAKeys",
+    "OpenSSH composite ML-DSA-87 ECDSA P-384",
+    "rotate SSH keys authorized_keys configuration management"
+   ],
+   "enlaces": [
+    {
+     "nombre": "OpenSSH (commit)",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    },
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50772977"
+    },
+    {
+     "nombre": "man ssh-keygen (certificados)",
+     "url": "https://man.openbsd.org/ssh-keygen#CERTIFICATES"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-pm-2",
+   "titulo": "Claves débiles que sobreviven 20 años: revisa tus registros DKIM",
+   "tema": "Programación",
+   "por_que": "Un análisis de los registros DKIM del millón de dominios más visitados (lista Tranco) encontró 96 que todavía publican claves generadas con el fallo de OpenSSL en Debian (CVE-2008-0166). Esa versión solo podía producir 32.768 claves por arquitectura y tipo, así que cualquiera puede falsificar correo firmado en nombre de esos dominios. También aparecieron claves privadas publicadas por error en DNS. El autor usó badkeys, la herramienta de Hanno Böck que detecta claves vulnerables conocidas. La lección: una clave que nadie rota se vuelve deuda de seguridad, y revisar las claves públicas cuesta poco.",
+   "buscar": [
+    "badkeys DKIM scan",
+    "CVE-2008-0166 Debian OpenSSL weak keys",
+    "DKIM key rotation selector best practices"
+   ],
+   "enlaces": [
+    {
+     "nombre": "dreamstation.systems",
+     "url": "https://dreamstation.systems/personal/dkimdebian.html"
+    },
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50776787"
+    },
+    {
+     "nombre": "badkeys",
+     "url": "https://badkeys.info/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-pm-3",
+   "titulo": "Memoria para agentes: guarda el registro y busca, no resumas antes de tiempo",
+   "tema": "IA",
+   "por_que": "Hatchery comparó sistemas de memoria para agentes de IA. Dejar que el agente consulte su propio registro de eventos con SQL y búsqueda de texto completo (FTS5 de SQLite) iguala o supera a los sistemas especializados en los principales benchmarks, y funciona mejor cuanto más capaz es el modelo. La razón: comprimir o resumir al guardar pierde información que después puede ser relevante, mientras que buscar sobre el registro sin editar pospone la compresión hasta que se conoce la pregunta. En HN, varios coincidieron en que la memoria automática llena el contexto de ruido; otros pidieron probar también la búsqueda vectorial.",
+   "buscar": [
+    "SQLite FTS5 agent event log retrieval",
+    "sleep-time compute Letta memory consolidation",
+    "agentic search vs RAG memory benchmark"
+   ],
+   "enlaces": [
+    {
+     "nombre": "Hatchery",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50779419"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-pm-4",
+   "titulo": "¿Reescribir en otro lenguaje? Las preguntas del caso ESLint",
+   "tema": "Programación",
+   "por_que": "La respuesta de ESLint sirve como lista de verificación para cualquier reescritura. ¿Quién la mantendrá? (En ESLint son voluntarios con unas 10 horas por semana.) ¿El equipo domina el nuevo lenguaje? ¿Qué pasa con el ecosistema, por ejemplo los plugins escritos en JavaScript? ¿La mejora de velocidad justifica años de trabajo en paralelo? En HN llegó el contrapunto con datos: oxlint le ahorró a un equipo ~150 horas de cómputo semanales en CI. La lección: mide el costo real de la lentitud y considera opciones graduales (herramientas complementarias, optimizar los puntos calientes) antes de reescribir todo.",
+   "buscar": [
+    "oxlint vs eslint performance CI",
+    "eslint-plugin-oxlint run both linters",
+    "rewrite vs refactor decision framework"
+   ],
+   "enlaces": [
+    {
+     "nombre": "GitHub (ESLint)",
+     "url": "https://github.com/eslint/eslint/discussions/21626"
+    },
+    {
+     "nombre": "HN",
+     "url": "https://news.ycombinator.com/item?id=50773224"
+    },
+    {
+     "nombre": "Oxlint",
+     "url": "https://oxc.rs/docs/guide/usage/linter"
+    }
+   ]
+  }
+ ],
+ "fuentes_no_disponibles": [
+  "X no tenía sesión iniciada en el navegador integrado: se leyó la vista pública de los 11 perfiles, que puede omitir publicaciones o mostrarlas fuera de orden; @NetflixEng no tiene publicaciones. Sin novedades relevantes de @UberEng (Muttloader e IRIS, ya cubiertos), @NYSE (eventos y su resumen del viernes), @cometaolea (finanzas personales y homenaje a Buffett), @BillAckman (críticas a la cobertura de crímenes en los medios), @alexandr_wang y @finkd (Muse Charm y Spotify Wrapped); el nombramiento de Michael Waltz que celebró @WhiteHouse ya se había cubierto",
+  "Blog de Uber Engineering: respondió «Not Acceptable»",
+  "CoinDesk: bloqueado por una verificación de navegador (Vercel)",
+  "Sin entradas nuevas en el periodo: Netflix TechBlog, blog de Cloudflare y The Pragmatic Engineer; Anthropic y OpenAI solo publicaron la declaración conjunta; Simon Willison publicó el día 4 de su calendario de adviento (Datasette Agent) y una cita de la declaración",
+  "InfoQ: no se pudo extraer el texto completo de los artículos; se usaron sus resúmenes RSS",
+  "Sábado sin sesión bursátil: no hay cierres nuevos desde el viernes",
+  "WebSearch: los agregadores dieron cifras inconsistentes (por ejemplo, la caída semanal de NVIDIA); se priorizaron Reuters, CNBC y las fuentes primarias",
+  "Se descartó «Mistral Vibe» (344 puntos en HN): el cambio de nombre de Le Chat a Vibe se anunció en mayo de 2026",
+  "La corrida empezó a las 21:19 del 5 de diciembre y terminó después de medianoche (01:50 del 6, hora de Guatemala) por varias interrupciones técnicas"
+ ]
+}
